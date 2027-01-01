@@ -619,7 +619,7 @@ void function SurvivalPlayerMessageThink_Threaded( entity player )
 		{
 			if ( bannerMsgCreated )
 			{
-				NSEditStatusMessageOnPlayer( player, "", "旗幟已收集 " + string( bannerCount ) + " / " + string( deadPlayerCount ), SURVIVAL_BANNER_MESSAGE_ID ) // init health message
+				NSEditStatusMessageOnPlayer( player, "", LB_MG_Translate( player, "Banners collected ", "Bandeiras coletadas " ) + string( bannerCount ) + " / " + string( deadPlayerCount ), SURVIVAL_BANNER_MESSAGE_ID ) // init health message
 			}
 			else
 			{
@@ -643,7 +643,7 @@ void function SurvivalPlayerMessageThink_Threaded( entity player )
 			if ( !beaconMsgCreated )
 			{
 				NSDeleteStatusMessageOnPlayer( player, SURVIVAL_BEACON_MESSAGE_ID ) // defensive fix
-				NSCreateStatusMessageOnPlayer( player, "", "激活重生信標以重生友方玩家", SURVIVAL_BEACON_MESSAGE_ID )
+				NSCreateStatusMessageOnPlayer( player, "", LB_MG_Translate( player, "Activate the respawn beacon to respawn teammates.", "Ative o sinalizador de renascimento para reviver aliados." ), SURVIVAL_BEACON_MESSAGE_ID )
 				beaconMsgCreated = true
 			}
 		}
@@ -663,8 +663,8 @@ void function SurvivalGamemodeAnnouncement( entity player )
 	thread DelayedSendGamemodeMessage( player )
 
 	// TEMP NORIFICATION
-    Chat_ServerPrivateMessage( player, "本服务器对话与出怪机制未完工，目前在测试数据", false )
-    Chat_ServerPrivateMessage( player, "无复活，尽可能在NPC的攻击下存活。死亡的玩家会掉落旗帜卡，拾取后对重生信标使用以进行重生", false )
+    Chat_ServerPrivateMessage( player, LB_MG_Translate( player, "Server dialogues and NPC spawning are unfinished; currently testing data.", "Diálogos do servidor e surgimento de NPCs não concluídos; testando dados." ), false )
+    Chat_ServerPrivateMessage( player, LB_MG_Translate( player, "No respawns; survive NPC attacks as long as possible. Dead players drop banner cards. Collect one and use the respawn beacon to revive them.", "Sem renascimento; sobreviva aos ataques dos NPCs o máximo possível. Jogadores mortos soltam cartões de bandeira. Colete e use o sinalizador para revivê-los." ), false )
 }
 
 void function DelayedSendGamemodeMessage( entity player )
@@ -677,8 +677,8 @@ void function DelayedSendGamemodeMessage( entity player )
 
 	NSSendAnnouncementMessageToPlayer( 
 		player, 
-		"生存模式", 
-		"在時間結束前擊殺所有敵方NPC。通過重生信標復活友方。", 
+		LB_MG_Translate( player, "Survival Mode", "Modo Sobrevivência" ),
+		LB_MG_Translate( player, "Kill every enemy NPC before time runs out. Revive teammates with the respawn beacon.", "Elimine todos os NPCs inimigos antes do tempo acabar. Reviva aliados no sinalizador." ),
 		< 255, 255, 255 >, 
 		1, 
 		1 														// 1 means ANNOUNCEMENT_STYLE_QUICK
@@ -698,25 +698,25 @@ bool function IsPlayerUnableToReceiveAnnouncement( entity player )
 void function SendChatMessageForPlayerKilled( entity player, var damageInfo )
 {
 	if ( file.waveStarted )
-		Chat_ServerBroadcast( "\x1b[38;5;160m" + "玩家 " + player.GetPlayerName() + " 已死亡，回收其旗幟卡以進行重生" + "\x1b[0m" )
+		Chat_ServerBroadcast( "\x1b[38;5;160m" + "Player " + player.GetPlayerName() + " has died. Retrieve their banner card to respawn them." + "\x1b[0m" )
 }
 
 void function SendChatMessageForBannerCollection( entity collector, entity bannerOwner )
 {
-	Chat_ServerBroadcast( "\x1b[38;5;76m" + collector.GetPlayerName() + " 回收了 " + bannerOwner.GetPlayerName() + " 的旗幟卡" + "\x1b[0m" )
+	Chat_ServerBroadcast( "\x1b[38;5;76m" + collector.GetPlayerName() + " recovered " + bannerOwner.GetPlayerName() + "'s banner card" + "\x1b[0m" )
 }
 
 void function SendChatMessageForBeaconActivation( entity activator )
 {
-	Chat_ServerBroadcast( "\x1b[38;5;33m" + activator.GetPlayerName() + " 激活了重生信標" + "\x1b[0m" )
+	Chat_ServerBroadcast( "\x1b[38;5;33m" + activator.GetPlayerName() + " activated the respawn beacon" + "\x1b[0m" )
 }
 
 void function SurvivalWaveStartAnnouncement( entity player )
 {
 	NSSendAnnouncementMessageToPlayer( 
 		player, 
-		"回合開始！", 
-		"在時間結束前擊殺所有敵方NPC。通過重生信標復活友方。", 
+		LB_MG_Translate( player, "Round started!", "Rodada iniciada!" ),
+		LB_MG_Translate( player, "Kill every enemy NPC before time runs out. Revive teammates with the respawn beacon.", "Elimine todos os NPCs inimigos antes do tempo acabar. Reviva aliados no sinalizador." ),
 		< 255, 255, 255 >, 
 		1, 
 		1 														// 1 means ANNOUNCEMENT_STYLE_QUICK

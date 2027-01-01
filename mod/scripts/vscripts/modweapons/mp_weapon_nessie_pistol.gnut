@@ -250,7 +250,7 @@ void function GrenadesToDrones( entity nade )
 	//drone.kv.modelscale = 0.5
 	//drone.Hide() // this one can't show a title!
 	DispatchSpawn( drone )
-	drone.SetTitle( "小尼斯水怪" )
+	drone.SetTitle( "Small Nessie" )
 	drone.SetMaxHealth( 50 )
 	drone.SetHealth( drone.GetMaxHealth() )
 	//drone.SetOwner( owner )
@@ -308,7 +308,7 @@ void function GrenadesToGrunts( entity nade )
 	// remove useless behaviors
 	grunt.DisableNPCFlag( NPC_USE_SHOOTING_COVER | NPC_CROUCH_COMBAT )
 
-	grunt.SetTitle( "小尼斯水怪" )
+	grunt.SetTitle( "Small Nessie" )
 	grunt.SetMaxHealth( 1 )
 	grunt.SetHealth( grunt.GetMaxHealth() )
 	//grunt.SetOwner( owner )

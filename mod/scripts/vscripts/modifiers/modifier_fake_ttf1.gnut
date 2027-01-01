@@ -46,18 +46,18 @@ const string ANSI_COLOR_YELLOW = "\x1b[38;5;11m"
 
 const array<string> CONNECTING_NOTIFICATIONS = 
 [
-	ANSI_COLOR_YELLOW + "启用了仿照泰坦陨落1的泰坦血量机制" + ANSI_COLOR_END,
-	ANSI_COLOR_ORANGE + "泰坦在被拔去电池后可以被直接攻击电池舱，造成破盾伤害" + ANSI_COLOR_END,
-	ANSI_COLOR_ORANGE + "泰坦护盾自动恢复，但护盾仅提供减伤，无法完全免除伤害" + ANSI_COLOR_END,
-	ANSI_COLOR_ORANGE + "泰坦蓝血上限下降，黄血上限增加但会自动流失" + ANSI_COLOR_END,
-    ANSI_COLOR_ORANGE + "泰坦自带冲刺+1，快速冲刺恢复，核心获取加快（若装备涡轮引擎将替换为超级核心）" + ANSI_COLOR_END,
-    ANSI_COLOR_ORANGE + "泰坦获取电池或升级后不会立刻补满护盾，而是开始恢复护盾" + ANSI_COLOR_END,
-    //ANSI_COLOR_BLUE + "铁驭生命值为1.25倍，自带快速恢复血量（若已装备快速恢复将获得强力电池）" + ANSI_COLOR_END,
-    ANSI_COLOR_BLUE + "铁驭生命值为1.25倍，不可用快速恢复（若装备快速恢复将替换为强力电池）" + ANSI_COLOR_END,
-    ANSI_COLOR_BLUE + "铁驭反泰坦武器弹药无限" + ANSI_COLOR_END,
-    //ANSI_COLOR_RED + "北极星伤害与装填时间削弱" + ANSI_COLOR_END,
-    //ANSI_COLOR_RED + "帝王的装填时间削弱，能量盗取处决禁用" + ANSI_COLOR_END,
-    //ANSI_COLOR_RED + "剑核心拔刀动作和取枪BUG修复" + ANSI_COLOR_END,
+	ANSI_COLOR_YELLOW + "[LBMG:326]" + ANSI_COLOR_END,
+	ANSI_COLOR_ORANGE + "[LBMG:327]" + ANSI_COLOR_END,
+	ANSI_COLOR_ORANGE + "[LBMG:328]" + ANSI_COLOR_END,
+	ANSI_COLOR_ORANGE + "[LBMG:329]" + ANSI_COLOR_END,
+    ANSI_COLOR_ORANGE + "[LBMG:330]" + ANSI_COLOR_END,
+    ANSI_COLOR_ORANGE + "[LBMG:331]" + ANSI_COLOR_END,
+    // EN: ANSI_COLOR_BLUE + "Pilots have 1.25x health and Fast Regeneration (replaced by Power Cell if already equipped)" + ANSI_COLOR_END, | PT-BR: ANSI_COLOR_BLUE + "Pilotos têm 1,25x de vida e Regeneração Rápida (substituída por Célula de Energia se já equipada)" + ANSI_COLOR_END,
+    ANSI_COLOR_BLUE + "[LBMG:333]" + ANSI_COLOR_END,
+    ANSI_COLOR_BLUE + "[LBMG:334]" + ANSI_COLOR_END,
+    // EN: ANSI_COLOR_RED + "Northstar damage and reload nerfed" + ANSI_COLOR_END, | PT-BR: ANSI_COLOR_RED + "Dano e recarga de Northstar reduzidos" + ANSI_COLOR_END,
+    // EN: ANSI_COLOR_RED + "Monarch reload nerfed; Energy Thief execution disabled" + ANSI_COLOR_END, | PT-BR: ANSI_COLOR_RED + "Recarga de Monarch reduzida; execução Ladrão de Energia desativada" + ANSI_COLOR_END,
+    // EN: ANSI_COLOR_RED + "Sword Core draw and weapon pickup bug fixed" + ANSI_COLOR_END, | PT-BR: ANSI_COLOR_RED + "Corrigido bug de desembainhar e pegar arma no Núcleo de Espada" + ANSI_COLOR_END,
 ]
 
 // hard to control.. respawn almost didn't add any support for ttf1-like core meter
@@ -141,7 +141,7 @@ void function GameModifier_Fake_Titanfall1_Init()
 void function OnClientConnected( entity player )
 {
 	foreach ( string message in CONNECTING_NOTIFICATIONS )
-		Chat_ServerPrivateMessage( player, message, false, false )
+		Chat_ServerPrivateMessage( player, LB_MG_Render( player, message ) , false, false )
 }
 
 void function SetUpFakeTTF1ScoreEvent()

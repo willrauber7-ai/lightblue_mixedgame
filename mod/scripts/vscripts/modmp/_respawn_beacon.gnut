@@ -198,7 +198,7 @@ void function RespawnBeaconThink( entity beacon )
 {
     beacon.EndSignal( "OnDestroy" )
 
-    beacon.SetUsePrompts( "", "按住 %use% 提交旗幟卡" ) // this only needs "hold" prompts, but ttf don't have such a usage
+    beacon.SetUsePrompts( "", "Hold %use% to submit banner card" ) // this only needs "hold" prompts, but ttf don't have such a usage
     while ( true )
     {
         beacon.SetUsableByGroup( "pilot" )
@@ -219,7 +219,7 @@ void function PlayerAttemptUseRespawnBeacon( entity player, entity beacon )
 {
     if ( GetGameState() > eGameState.Playing )
     {
-        SendHudMessage( player, "不在可用時期", -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 )
+        SendHudMessage( player, LB_MG_Translate( player, "Not available at this time", "Não disponível no momento" ), -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 )
         return
     }
 
@@ -230,7 +230,7 @@ void function PlayerAttemptUseRespawnBeacon( entity player, entity beacon )
     array<entity> playersToRespawn = GetTeamActiveRespawnBanners( team ) //GetPlayerActiveBanners( player )
     if ( playersToRespawn.len() == 0 ) // no banners to recover
     {
-        SendHudMessage( player, "沒有可用旗幟", -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 )
+        SendHudMessage( player, LB_MG_Translate( player, "No available banners", "Nenhuma bandeira disponível" ), -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 )
         return
     }
 
@@ -321,7 +321,7 @@ void function TrackBeaconContinuousUse( entity player, entity useTarget, float u
         //player.HolsterWeapon()
         //player.Server_TurnOffhandWeaponsDisabledOn()
 
-        SendHudMessage( player, "正在使用重生信標 [ " + CreateProgressBarString( Time(), startTime, useTime ) + " ]", -1, -0.3, 255, 255, 100, 255, 0, 0.2, 0 )
+        SendHudMessage( player, LB_MG_Translate( player, "Using respawn beacon [ ", "Usando sinalizador de renascimento [ " ) + CreateProgressBarString( Time(), startTime, useTime ) + " ]", -1, -0.3, 255, 255, 100, 255, 0, 0.2, 0 )
 
 		if( player.ContextAction_IsActive() ) // being interupted by executions!
 			return
@@ -755,7 +755,7 @@ entity function CreatePlayerBanner( entity player )
     banner.kv.fadedist = 10000 // prevent it from fading out
     banner.SetUsable()
     banner.SetUsableByGroup( "friendlies pilot" )
-    banner.SetUsePrompts( "", "按下 %use% 撿起 " + player.GetPlayerName() + " 的旗幟" )
+    banner.SetUsePrompts( "", "Press %use% to pick up " + player.GetPlayerName() + "'s banner" )
     AddCallback_OnUseEntity( banner, OnUsePlayerBanner )
 
     int team = player.GetTeam()
@@ -827,7 +827,7 @@ void function PlayerCollectBanner( entity collector, entity bannerOwner, entity 
     banner.Signal( "PlayerCollectingRespawnBanner" )
     thread BannerWeaponAnimationThink( collector )
     
-    NSSendInfoMessageToPlayer( collector, "回收了 " + bannerOwner.GetPlayerName() + " 的旗幟" )
+    NSSendInfoMessageToPlayer( collector, LB_MG_Translate( collector, "Recovered ", "Recuperou " ) + bannerOwner.GetPlayerName() + LB_MG_Translate( collector, "'s banner", " e sua bandeira" ) )
 
     // run callbacks here
     foreach ( void functionref( entity, entity ) callbackFunc in file.playerBannerCollectedCallbacks )

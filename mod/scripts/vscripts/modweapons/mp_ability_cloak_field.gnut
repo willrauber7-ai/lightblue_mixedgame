@@ -17,7 +17,7 @@ var function OnWeaponPrimaryAttack_ability_cloak_field( entity weapon, WeaponPri
 
     entity deployable = ThrowDeployable( weapon, attackParams, DEPLOYABLE_THROW_POWER, OnDeployableCloakfieldPlanted )
     #if SERVER
-        SendHudMessage( ownerPlayer, "扔出隐身力场", -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
+        SendHudMessage( ownerPlayer, LB_MG_Translate( ownerPlayer, "Throw cloak field", "Lançar campo de camuflagem" ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
         thread ModdedCloakCooldownThink( weapon, CLOAK_FIELD_NO_REGEN_TIME )
     #endif
 

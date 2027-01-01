@@ -142,10 +142,13 @@ bool function OnWeaponAttemptOffhandSwitch_ability_grapple( entity weapon )
 	{
 		entity ownerPlayer = weapon.GetWeaponOwner()
 		#if SERVER
-		SendHudMessage(ownerPlayer, "需要完全充满以使用加长钩爪", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
+		SendHudMessage(ownerPlayer, "Fully charged required for extended grapple", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
 		#endif
 	}
-	*/
+
+// PT-BR equivalents for commented-out literals:
+// 789 Carga completa necessária para Arpéu Estendido
+*/
 
 	return allowSwitch
 }

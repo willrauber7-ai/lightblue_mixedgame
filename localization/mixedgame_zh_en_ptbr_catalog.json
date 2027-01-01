@@ -1,0 +1,7125 @@
+[
+  {
+    "id": 0,
+    "original": "//\ttitan.SetTitle( pilot.GetTitle() + \" 的自動泰坦\" )",
+    "english": "titan.SetTitle( pilot.GetTitle() + \" Auto-Titan\" )",
+    "portuguese_br": "titan.SetTitle( pilot.GetTitle() + \" Titã automático\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 1,
+    "original": "\" 的自動泰坦\"",
+    "english": " Auto-Titan",
+    "portuguese_br": " Titã automático",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 2,
+    "original": "\"正在使用 \"",
+    "english": "Using ",
+    "portuguese_br": "Usando ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 3,
+    "original": "\" 的配裝! \"",
+    "english": "'s loadout! ",
+    "portuguese_br": " e seu equipamento! ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 4,
+    "original": "\"配裝已更新! \"",
+    "english": "Loadout updated! ",
+    "portuguese_br": "Equipamento atualizado! ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 5,
+    "original": "\"現在起將使用 \"",
+    "english": "Now using ",
+    "portuguese_br": "A partir de agora usando ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 6,
+    "original": "\" 的配裝\"",
+    "english": "'s loadout",
+    "portuguese_br": " e seu equipamento",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 7,
+    "original": "//SendHudMessage( player, \"移速过低的玩家将受到惩罚\", -1, 0.4, 255, 255, 255, 255, 0.15, 3.0, 0.5 )",
+    "english": "SendHudMessage( player, \"Players moving too slowly will be penalized\", -1, 0.4, 255, 255, 255, 255, 0.15, 3.0, 0.5 )",
+    "portuguese_br": "SendHudMessage( player, \"Jogadores lentos demais serão penalizados\", -1, 0.4, 255, 255, 255, 255, 0.15, 3.0, 0.5 )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 8,
+    "original": "//SendHudMessage( player, \"移速过低！已受到生命限制\\n提高速度以恢复自身\", -1, 0.5, 255, 255, 255, 255, 0, 3.0, 0.5 )",
+    "english": "SendHudMessage( player, \"Too slow! Health limit applied\\nIncrease speed to recover\", -1, 0.5, 255, 255, 255, 255, 0.15, 3.0, 0.5 )",
+    "portuguese_br": "SendHudMessage( player, \"Lento demais! Vida limitada\\nAumente a velocidade para recuperar\", -1, 0.5, 255, 255, 255, 255, 0.15, 3.0, 0.5 )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 9,
+    "original": "\"生命值: [ \"",
+    "english": "Health: [ ",
+    "portuguese_br": "Vida: [ ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 10,
+    "original": "\"僵尸猎杀标记:\\n只有被标记者为人类玩家, 其余玩家作为僵尸配合人类尝试消灭敌方标记\"",
+    "english": "Zombie Marked for Death:\\nOnly marked players are human; the others are zombies helping their team's human eliminate the enemy mark.",
+    "portuguese_br": "Zumbis: Marcado para Morrer\\nApenas os marcados são humanos; os demais são zumbis que ajudam seu humano a eliminar o alvo inimigo.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 11,
+    "original": "// 这里是一代地图(这个模式是一代留下来的)",
+    "english": "These are Titanfall 1 maps (this mode originated in the first game).",
+    "portuguese_br": "Estes são mapas de Titanfall 1 (o modo veio do primeiro jogo).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 12,
+    "original": "// 下面的是二代地图",
+    "english": "These are Titanfall 2 maps.",
+    "portuguese_br": "Estes são mapas de Titanfall 2.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 13,
+    "original": "\"挂机时间过久，仍不复活将被踢出\"",
+    "english": "AFK for too long. You will be kicked if you do not respawn.",
+    "portuguese_br": "Inativo por tempo demais. Você será expulso se não renascer.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 14,
+    "original": "\"黑水運河\"",
+    "english": "Black Water Canal",
+    "portuguese_br": "Canal Black Water",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 15,
+    "original": "\"天使城\"",
+    "english": "Angel City",
+    "portuguese_br": "Angel City",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 16,
+    "original": "\"乾塢\"",
+    "english": "Drydock",
+    "portuguese_br": "Doca Seca",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 17,
+    "original": "\"伊甸\"",
+    "english": "Eden",
+    "portuguese_br": "Éden",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 18,
+    "original": "\"殖民地\"",
+    "english": "Colony",
+    "portuguese_br": "Colônia",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 19,
+    "original": "\"遺跡\"",
+    "english": "Relic",
+    "portuguese_br": "Relíquia",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 20,
+    "original": "\"新興城鎮\"",
+    "english": "Boomtown",
+    "portuguese_br": "Boomtown",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 21,
+    "original": "\"係外行星\"",
+    "english": "Exoplanet",
+    "portuguese_br": "Exoplaneta",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 22,
+    "original": "\"異常\"",
+    "english": "Glitch",
+    "portuguese_br": "Glitch",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 23,
+    "original": "\"家園\"",
+    "english": "Homestead",
+    "portuguese_br": "Homestead",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 24,
+    "original": "\"戰爭游戲\"",
+    "english": "War Games",
+    "portuguese_br": "Jogos de Guerra",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 25,
+    "original": "\"虎大前進基地\"",
+    "english": "Forwardbase Kodai",
+    "portuguese_br": "Base Avançada Kodai",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 26,
+    "original": "\"綜合設施\"",
+    "english": "Complex",
+    "portuguese_br": "Complexo",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 27,
+    "original": "\"崛起\"",
+    "english": "Rise",
+    "portuguese_br": "Ascensão",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 28,
+    "original": "\"墜機現場\"",
+    "english": "Crash Site",
+    "portuguese_br": "Local da Queda",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 29,
+    "original": "\"未知地圖\"",
+    "english": "Unknown map",
+    "portuguese_br": "Mapa desconhecido",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 30,
+    "original": "\"尝试发送悄悄话，但未指定玩家。请输入目标的玩家名关键部分\"",
+    "english": "Cannot whisper: no player specified. Enter part of the target player's name.",
+    "portuguese_br": "Não foi possível sussurrar: jogador não especificado. Digite parte do nome do destinatário.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 31,
+    "original": "\"尝试发送悄悄话，但目标字段 \"",
+    "english": "Cannot whisper: no available player matching ",
+    "portuguese_br": "Não foi possível sussurrar: nenhum jogador disponível com ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 32,
+    "original": "\" 未发现可用玩家\"",
+    "english": " was found",
+    "portuguese_br": " foi encontrado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 33,
+    "original": "\"尝试发送悄悄话，但目标为自己\"",
+    "english": "Cannot whisper to yourself",
+    "portuguese_br": "Não é possível sussurrar para si mesmo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 34,
+    "original": "\"尝试发送悄悄话，但发现了多名含有目标字段 \"",
+    "english": "Cannot whisper: multiple players match ",
+    "portuguese_br": "Não foi possível sussurrar: vários jogadores correspondem a ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 35,
+    "original": "\" 的玩家：\"",
+    "english": ": ",
+    "portuguese_br": ": ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 36,
+    "original": "\"尝试发送悄悄话，但目标玩家不可用\"",
+    "english": "Cannot whisper: target player unavailable",
+    "portuguese_br": "Não foi possível sussurrar: jogador indisponível",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 37,
+    "original": "\"尝试向 \"",
+    "english": "Cannot whisper to ",
+    "portuguese_br": "Não foi possível sussurrar para ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 38,
+    "original": "\" 发送悄悄话，但未输入实质内容\"",
+    "english": ": no message entered",
+    "portuguese_br": ": nenhuma mensagem digitada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 39,
+    "original": "\"向 \"",
+    "english": "To ",
+    "portuguese_br": "Para ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 40,
+    "original": "\" 发送：\"",
+    "english": ": ",
+    "portuguese_br": ": ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 41,
+    "original": "\"当前模式不可切换队伍\"",
+    "english": "Team switching is unavailable in this mode",
+    "portuguese_br": "Não é possível trocar de equipe neste modo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 42,
+    "original": "\"当前地图不可切换队伍\"",
+    "english": "Team switching is unavailable on this map",
+    "portuguese_br": "Não é possível trocar de equipe neste mapa",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 43,
+    "original": "\"作为泰坦复活途中，不可切换队伍\"",
+    "english": "Cannot switch teams while respawning as a Titan",
+    "portuguese_br": "Não é possível trocar de equipe ao renascer como Titã",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 44,
+    "original": "\"人数不足，不可切换队伍\"",
+    "english": "Not enough players to switch teams",
+    "portuguese_br": "Jogadores insuficientes para trocar de equipe",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 45,
+    "original": "\"队伍已平衡，不可切换队伍\"",
+    "english": "Teams are already balanced",
+    "portuguese_br": "As equipes já estão equilibradas",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 46,
+    "original": "\"已切换队伍\"",
+    "english": "Team switched",
+    "portuguese_br": "Equipe trocada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 47,
+    "original": "\"队伍当前不平衡，可通过聊天框输入 !switch 切换队伍。\"",
+    "english": "Teams are currently unbalanced. Enter !switch in chat to switch teams.",
+    "portuguese_br": "As equipes estão desequilibradas. Digite !switch no chat para trocar de equipe.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 48,
+    "original": "\"由于队伍人数不平衡，你已被重新分队\"",
+    "english": "You were reassigned because teams were unbalanced",
+    "portuguese_br": "Você foi transferido porque as equipes estavam desequilibradas",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 49,
+    "original": "\"由於隊伍人數不平衡，你已被重新分隊\"",
+    "english": "You were reassigned because teams were unbalanced",
+    "portuguese_br": "Você foi transferido porque as equipes estavam desequilibradas",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 50,
+    "original": "// 保护持续时间(为负值则为无限持续，即直至被手动取消会一直存在，为0则关闭)",
+    "english": "Protection duration (negative = infinite until cancelled manually; zero = disabled).",
+    "portuguese_br": "Duração da proteção (negativo = infinita até cancelamento manual; zero = desativada).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 51,
+    "original": "// 玩家最多能携带护盾移动多大半径，这里的单位是游戏内计量单位",
+    "english": "Maximum radius a player can move with the shield, in game units.",
+    "portuguese_br": "Raio máximo que o jogador pode percorrer com o escudo, em unidades do jogo.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 52,
+    "original": "// 保护期间其他玩家是否会与该玩家产生碰撞，子弹是否可穿过被保护的玩家(玩家本人仍会与其他玩家产生碰撞)",
+    "english": "Whether other players collide with the protected player and whether bullets pass through (the protected player still collides with others).",
+    "portuguese_br": "Se outros jogadores colidem com o protegido e se projéteis o atravessam (o protegido ainda colide com outros).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 53,
+    "original": "// 圆顶护罩是否有实质效果，若为否则只有视觉",
+    "english": "Whether the dome shield has a physical effect; otherwise visual only.",
+    "portuguese_br": "Se o escudo em domo tem efeito físico; caso contrário, apenas visual.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 54,
+    "original": "// 保护期间，玩家为武器充能是否会取消护盾(如镭射炮、能量吸收和电浆磁轨炮)",
+    "english": "Whether charging a weapon cancels protection (e.g. Laser Shot, Energy Siphon and Plasma Railgun).",
+    "portuguese_br": "Se carregar uma arma cancela a proteção (p. ex. Disparo Laser, Dreno de Energia e Canhão de Plasma).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 55,
+    "original": "// 开局多久后复活的玩家才会触发重生保护，单位为秒",
+    "english": "Seconds after the match begins before respawning players trigger respawn protection.",
+    "portuguese_br": "Segundos após o início da partida até os jogadores que renascem ativarem a proteção de renascimento.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 56,
+    "original": "// 是否在未切换至泰坦视角时就播放提示，这会覆写一些在泰坦降落过程中发出的提示，如titan_replace",
+    "english": "Whether to show the hint before switching to Titan view (overrides certain Titanfall hints such as titan_replace).",
+    "portuguese_br": "Se exibe a dica antes de mudar à visão do Titã (sobrepõe certas dicas de queda do Titã, como titan_replace).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 57,
+    "original": "// 保护时的文字提示(根据显示百分比的设置，将会转为显示玩家的剩余时间和距离)",
+    "english": "Protection hint (depending on percentage settings, it changes to remaining time/distance).",
+    "portuguese_br": "Dica da proteção (conforme as porcentagens, passa a mostrar tempo/distância restante).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 58,
+    "original": "\"启用重生保护：\\n你将在第一次攻击或为武器充电前保持无敌(不可近战或处决)，移动将取消保护\\n\"",
+    "english": "Respawn protection enabled:\\nYou stay invulnerable until your first attack or weapon charge (no melee/executions). Moving cancels protection.\\n",
+    "portuguese_br": "Proteção de renascimento ativa:\\nVocê fica invulnerável até atacar ou carregar a arma (sem corpo a corpo/execuções). Mover-se cancela a proteção.\\n",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 59,
+    "original": "// 文字提示被剩余时间替换前最少可以存在多久，可以让玩家在距离设定很低的情况下也看清提示，单位为秒",
+    "english": "Minimum display time before the hint changes to remaining time, so players can read it even at a small distance setting (seconds).",
+    "portuguese_br": "Tempo mínimo da dica antes de mudar ao tempo restante, para leitura mesmo com distância configurada pequena (segundos).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 60,
+    "original": "// 若保护时间达到了这个百分比，将显示\"保护时间剩余\"的提示",
+    "english": "When protection time reaches this percentage, show the remaining protection time hint.",
+    "portuguese_br": "Quando o tempo de proteção alcançar esta porcentagem, mostrar o aviso de tempo restante.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 61,
+    "original": "// 若移动距离达到了这个百分比，将显示\"保护距离剩余\"的提示",
+    "english": "When travelled distance reaches this percentage, show remaining protected distance.",
+    "portuguese_br": "Quando a distância percorrida atingir esta porcentagem, mostrar a distância protegida restante.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 62,
+    "original": "// 保护结束后，玩家还需等待多久才可以处决，单位为秒",
+    "english": "Seconds to wait after protection ends before executions are allowed.",
+    "portuguese_br": "Segundos de espera após a proteção acabar até permitir execuções.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 63,
+    "original": "// 是否允许保护期间自爆",
+    "english": "Whether self-destruct is allowed during protection.",
+    "portuguese_br": "Se a autodestruição é permitida durante a proteção.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 64,
+    "original": "// 若启用自爆，额外增加的文字提示",
+    "english": "Extra hint when self-destruct is enabled.",
+    "portuguese_br": "Dica adicional se a autodestruição estiver ativa.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 65,
+    "original": "\"若对重生点不满意或想要更换装备，长按 下机 可以自爆并重新复活\"",
+    "english": "If dissatisfied with the spawn point or you want to change your loadout, hold Disembark to self-destruct and respawn.",
+    "portuguese_br": "Se não gostar do local de renascimento ou quiser trocar de equipamento, segure Desembarcar para se autodestruir e renascer.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 66,
+    "original": "// 自爆所需的按键时长",
+    "english": "Time to hold the self-destruct button.",
+    "portuguese_br": "Tempo de pressionamento do botão de autodestruição.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 67,
+    "original": "// 是否在玩家尝试自爆时保持保护(开启：按住自爆时，超出时间或超出距离依然会保持护盾，以防玩家误触导致无法自爆)",
+    "english": "Maintain protection while self-destructing (when enabled, shield remains when holding self-destruct even if time or distance runs out, avoiding an accidental cancellation).",
+    "portuguese_br": "Manter proteção ao se autodestruir (se ativo, o escudo permanece enquanto o botão estiver pressionado apesar de ultrapassar tempo/distância, evitando cancelamento acidental).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 68,
+    "original": "// 开局多久后复活的玩家才可以选择自爆，单位为秒",
+    "english": "Seconds after match starts before respawning players can self-destruct.",
+    "portuguese_br": "Segundos após início da partida até jogadores que renascem poderem se autodestruir.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 69,
+    "original": "// 在这里写队友可以看到的护盾颜色，复活时随机抽取一个(格式为< R, G, B >)",
+    "english": "Shield colors visible to teammates; select one randomly on respawn (format < R, G, B >).",
+    "portuguese_br": "Cores do escudo visíveis aos aliados; uma aleatória por renascimento (formato < R, G, B >).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 70,
+    "original": "// 这是默认的友方蓝色，像这样用半角逗号分隔即可",
+    "english": "Default friendly blue; separate entries with ASCII commas as shown.",
+    "portuguese_br": "Azul aliado padrão; separe entradas por vírgulas ASCII como mostrado.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 71,
+    "original": "// 这是绿色，只是举个例子，可以删掉",
+    "english": "Green example; may be removed.",
+    "portuguese_br": "Exemplo verde; pode ser removido.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 72,
+    "original": "// 这是紫色，只是举个例子，可以删掉",
+    "english": "Purple example; may be removed.",
+    "portuguese_br": "Exemplo roxo; pode ser removido.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 73,
+    "original": "// 在这里写敌人可以看到的护盾颜色，复活时随机抽取一个(格式为< R, G, B >)",
+    "english": "Shield colors visible to enemies, randomly selected on respawn (< R, G, B >).",
+    "portuguese_br": "Cores do escudo visíveis aos inimigos, escolhidas aleatoriamente ao renascer (< R, G, B >).",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 74,
+    "original": "// 这是默认的敌对红色，像这样用半角逗号分隔即可",
+    "english": "Default enemy red; separate entries with ASCII commas.",
+    "portuguese_br": "Vermelho inimigo padrão; separe entradas por vírgulas ASCII.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 75,
+    "original": "\"重生保护已结束\"",
+    "english": "Respawn protection ended",
+    "portuguese_br": "Proteção de renascimento encerrada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 76,
+    "original": "\"保护时间剩余: \"",
+    "english": "Protection time remaining: ",
+    "portuguese_br": "Tempo restante de proteção: ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 77,
+    "original": "\"保护距离剩余: \"",
+    "english": "Protected distance remaining: ",
+    "portuguese_br": "Distância restante de proteção: ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 78,
+    "original": "\"正在进行自爆... [ \"",
+    "english": "Self-destructing... [ ",
+    "portuguese_br": "Autodestruição... [ ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 79,
+    "original": "\"突擊步兵\"",
+    "english": "Assault Grunt",
+    "portuguese_br": "Infantaria de Assalto",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 80,
+    "original": "\"以突擊步兵重生\"",
+    "english": "Respawn as Assault Grunt",
+    "portuguese_br": "Renascer como Infantaria de Assalto",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 81,
+    "original": "\"重裝步兵\"",
+    "english": "Heavy Grunt",
+    "portuguese_br": "Infantaria Pesada",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 82,
+    "original": "\"以重裝步兵重生\"",
+    "english": "Respawn as Heavy Grunt",
+    "portuguese_br": "Renascer como Infantaria Pesada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 83,
+    "original": "\"步槍兵\"",
+    "english": "Rifleman",
+    "portuguese_br": "Fuzileiro",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 84,
+    "original": "\"以步槍兵重生\"",
+    "english": "Respawn as Rifleman",
+    "portuguese_br": "Renascer como Fuzileiro",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 85,
+    "original": "\"霰彈步兵\"",
+    "english": "Shotgun Grunt",
+    "portuguese_br": "Infantaria de Escopeta",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 86,
+    "original": "\"以霰彈步兵重生\"",
+    "english": "Respawn as Shotgun Grunt",
+    "portuguese_br": "Renascer como Infantaria de Escopeta",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 87,
+    "original": "\"狙擊步兵\"",
+    "english": "Sniper Grunt",
+    "portuguese_br": "Infantaria de Precisão",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 88,
+    "original": "\"以狙擊步兵重生\"",
+    "english": "Respawn as Sniper Grunt",
+    "portuguese_br": "Renascer como Infantaria de Precisão",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 89,
+    "original": "\"工程師\"",
+    "english": "Engineer",
+    "portuguese_br": "Engenheiro",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 90,
+    "original": "\"以工程師重生：携帶一架炮臺\"",
+    "english": "Respawn as Engineer: carries a turret",
+    "portuguese_br": "Renascer como Engenheiro: carrega uma torreta",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 91,
+    "original": "\"特種步兵\"",
+    "english": "Special Forces Grunt",
+    "portuguese_br": "Infantaria Especial",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 92,
+    "original": "\"以特種步兵重生：可釋放兩架無人機\"",
+    "english": "Respawn as Special Forces Grunt: deploys two drones",
+    "portuguese_br": "Renascer como Infantaria Especial: pode lançar dois drones",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 93,
+    "original": "\"沒有無人機在場\"",
+    "english": "No drones deployed",
+    "portuguese_br": "Nenhum drone em campo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 94,
+    "original": "\"不可連續召喚\"",
+    "english": "Cannot summon repeatedly",
+    "portuguese_br": "Não é possível convocar consecutivamente",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 95,
+    "original": "\"盾牌隊長\"",
+    "english": "Shield Captain",
+    "portuguese_br": "Capitão de Escudo",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 96,
+    "original": "\"以盾牌隊長重生：擁有一面緩慢移動的護盾\"",
+    "english": "Respawn as Shield Captain: has a slow-moving shield",
+    "portuguese_br": "Renascer como Capitão de Escudo: possui um escudo de movimento lento",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 97,
+    "original": "\"電擊步兵\"",
+    "english": "Arc Grunt",
+    "portuguese_br": "Infantaria de Arco",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 98,
+    "original": "\"以電擊步兵重生：携帶一個電弧陷阱\"",
+    "english": "Respawn as Arc Grunt: carries an Arc Trap",
+    "portuguese_br": "Renascer como Infantaria de Arco: carrega uma Armadilha de Arco",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 99,
+    "original": "\"幽靈戰士\"",
+    "english": "Spectre",
+    "portuguese_br": "Espectro",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 100,
+    "original": "\"以幽靈戰士重生：可以二段跳躍\"",
+    "english": "Respawn as Spectre: can double jump",
+    "portuguese_br": "Renascer como Espectro: pode dar salto duplo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 101,
+    "original": "\"聲納步兵\"",
+    "english": "Sonar Grunt",
+    "portuguese_br": "Infantaria de Sonar",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 102,
+    "original": "\"以聲納步兵重生\"",
+    "english": "Respawn as Sonar Grunt",
+    "portuguese_br": "Renascer como Infantaria de Sonar",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 103,
+    "original": "\"忍者\"",
+    "english": "Ninja",
+    "portuguese_br": "Ninja",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 104,
+    "original": "\"以忍者重生：無主武器，生命較高，可以跑墻。携帶煙霧發射器，投擲物會自動回復\"",
+    "english": "Respawn as Ninja: no primary weapon, more health, can wall-run. Carries a smoke launcher; ordnance replenishes automatically.",
+    "portuguese_br": "Renascer como Ninja: sem arma primária, mais vida e pode correr na parede. Carrega lançador de fumaça; arremessáveis recarregam automaticamente.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 105,
+    "original": "//SendHudMessage( player, \"忍者不可以使用其他武器\",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )",
+    "english": "SendHudMessage( player, \"Ninja cannot use other weapons\",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )",
+    "portuguese_br": "SendHudMessage( player, \"Ninja não pode usar outras armas\",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 106,
+    "original": "\"馴獸師\"",
+    "english": "Beast Tamer",
+    "portuguese_br": "Domador",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 107,
+    "original": "\"以馴獸師重生：携帶一隻獵獸(每10s重生)，按 USE 召喚至指定位置。生命略高，可以二段跳躍。無主武器\"",
+    "english": "Respawn as Beast Tamer: has a Prowler (respawns every 10s); press USE to summon it to a location. Higher health, double jump, no primary weapon.",
+    "portuguese_br": "Renascer como Domador: possui um Prowler (renasce a cada 10s); pressione USE para convocá-lo a um local. Mais vida, salto duplo, sem arma primária.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 108,
+    "original": "\"獵獸已死亡\"",
+    "english": "Prowler has died",
+    "portuguese_br": "O Prowler morreu",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 109,
+    "original": "\"獵獸已重生\"",
+    "english": "Prowler has respawned",
+    "portuguese_br": "O Prowler renasceu",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 110,
+    "original": "//SendHudMessage( player, \"驯兽师不可以使用其他武器\",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )",
+    "english": "SendHudMessage( player, \"Beast Tamer cannot use other weapons\",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )",
+    "portuguese_br": "SendHudMessage( player, \"Domador não pode usar outras armas\",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 111,
+    "original": "\"機動兵\"",
+    "english": "Mobile Grunt",
+    "portuguese_br": "Infantaria Móvel",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 112,
+    "original": "\"以機動兵重生：可以部署一個跳板\"",
+    "english": "Respawn as Mobile Grunt: can deploy a jump pad",
+    "portuguese_br": "Renascer como Infantaria Móvel: pode instalar uma plataforma de salto",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 113,
+    "original": "\"相位兵\"",
+    "english": "Phase Grunt",
+    "portuguese_br": "Infantaria de Fase",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 114,
+    "original": "\"以相位兵重生：可使用一次長時間相位\"",
+    "english": "Respawn as Phase Grunt: one long-duration phase activation",
+    "portuguese_br": "Renascer como Infantaria de Fase: uma ativação de fase prolongada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 115,
+    "original": "\"亡靈\"",
+    "english": "Revenant",
+    "portuguese_br": "Revenant",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 116,
+    "original": "\"以亡靈重生：擁有更快的攀爬速度和更高的攀爬高度，下蹲行走不會減速\"",
+    "english": "Respawn as Revenant: climbs faster and higher, no slow-down when crouch-walking.",
+    "portuguese_br": "Renascer como Revenant: escala mais rápido e alto, sem reduzir a velocidade ao agachar-se.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 117,
+    "original": "\"虛空行者\"",
+    "english": "Voidwalker",
+    "portuguese_br": "Caminhante do Vazio",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 118,
+    "original": "\"以虛空行者重生：可放置一次傳送門，連接兩處地點\"",
+    "english": "Respawn as Voidwalker: can deploy one portal connecting two locations",
+    "portuguese_br": "Renascer como Caminhante do Vazio: pode criar um portal ligando dois locais",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 119,
+    "original": "\"重裝狙擊手\"",
+    "english": "Heavy Sniper",
+    "portuguese_br": "Atirador Pesado",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 120,
+    "original": "\"以重裝狙擊手重生\"",
+    "english": "Respawn as Heavy Sniper",
+    "portuguese_br": "Renascer como Atirador Pesado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 121,
+    "original": "\"奔跑者\"",
+    "english": "Runner",
+    "portuguese_br": "Corredor",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 122,
+    "original": "\"以奔跑者重生：可無限次使用長時間激素，消耗生命值\"",
+    "english": "Respawn as Runner: unlimited extended Stim at the cost of health.",
+    "portuguese_br": "Renascer como Corredor: estimulante prolongado ilimitado ao custo de vida.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 123,
+    "original": "\"造路人\"",
+    "english": "Pathfinder",
+    "portuguese_br": "Pathfinder",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 124,
+    "original": "\"以造路人重生：可使用一次滑索槍\"",
+    "english": "Respawn as Pathfinder: can use the zipline gun once.",
+    "portuguese_br": "Renascer como Pathfinder: pode usar uma vez a arma de tirolesa.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 125,
+    "original": "\"偵察兵\"",
+    "english": "Scout",
+    "portuguese_br": "Batedor",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 126,
+    "original": "\"以偵察兵重生：可使用兩次鈎爪\"",
+    "english": "Respawn as Scout: two grapple uses.",
+    "portuguese_br": "Renascer como Batedor: dois usos de arpéu.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 127,
+    "original": "\"飛鳥\"",
+    "english": "Bird",
+    "portuguese_br": "Pássaro",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 128,
+    "original": "\"以飛鳥重生：被動技能噴氣背包\"",
+    "english": "Respawn as Bird: passive jetpack.",
+    "portuguese_br": "Renascer como Pássaro: mochila a jato passiva.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 129,
+    "original": "\"刺客\"",
+    "english": "Assassin",
+    "portuguese_br": "Assassino",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 130,
+    "original": "\"以刺客重生\"",
+    "english": "Respawn as Assassin",
+    "portuguese_br": "Renascer como Assassino",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 131,
+    "original": "\"每次以随机的兵种重生\\n娱乐性质服务器，请多多包容其余玩家\\n由于npc数目过多，卡顿属正常现象\"",
+    "english": "Respawn as a random class each time\\nThis is a casual server, please be considerate of other players\\nThe large NPC count can cause lag.",
+    "portuguese_br": "Renasça em classe aleatória a cada vez\\nServidor casual, respeite os demais jogadores\\nO alto número de NPCs pode causar travamentos.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 132,
+    "original": "\"補給艙運送中! \"",
+    "english": "Supply pod incoming! ",
+    "portuguese_br": "Cápsula de suprimentos a caminho! ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 133,
+    "original": "\"補充重火力與武器彈藥，並獲取一把榴彈兵武器\"",
+    "english": "Replenish ordnance and weapon ammo and obtain a grenadier weapon",
+    "portuguese_br": "Reabasteça arremessáveis e munição e receba uma arma granadeira",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 134,
+    "original": "\"補充戰術技能、重火力與武器彈藥\"",
+    "english": "Replenish tactical ability, ordnance and weapon ammo",
+    "portuguese_br": "Reabasteça habilidade tática, arremessáveis e munição",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 135,
+    "original": "\"維修無人機\"",
+    "english": "Repair Drone",
+    "portuguese_br": "Drone de Reparo",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 136,
+    "original": "\"野牛\"",
+    "english": "Brute",
+    "portuguese_br": "Brute",
+    "status": [
+      "commented_code_bilingual",
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 137,
+    "original": "\"斯隆\"",
+    "english": "Slone",
+    "portuguese_br": "Slone",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 138,
+    "original": "\"肯恩\"",
+    "english": "Kane",
+    "portuguese_br": "Kane",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 139,
+    "original": "\"毒蛇\"",
+    "english": "Viper",
+    "portuguese_br": "Viper",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 140,
+    "original": "\"艾許\"",
+    "english": "Ash",
+    "portuguese_br": "Ash",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 141,
+    "original": "\"里赫特\"",
+    "english": "Richter",
+    "portuguese_br": "Richter",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 142,
+    "original": "\"布里斯克\"",
+    "english": "Blisk",
+    "portuguese_br": "Blisk",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 143,
+    "original": "\"傑克\"",
+    "english": "Jack",
+    "portuguese_br": "Jack",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 144,
+    "original": "\"莎拉\"",
+    "english": "Sarah",
+    "portuguese_br": "Sarah",
+    "status": [
+      "commented_code_bilingual",
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 145,
+    "original": "\"鐵馭\"",
+    "english": "Pilot",
+    "portuguese_br": "Piloto",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 146,
+    "original": "\"蓋茨\"",
+    "english": "Gates",
+    "portuguese_br": "Gates",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 147,
+    "original": "\"貝爾\"",
+    "english": "Bear",
+    "portuguese_br": "Bear",
+    "status": [
+      "commented_code_bilingual",
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 148,
+    "original": "\"拉斯提摩沙\"",
+    "english": "Lastimosa",
+    "portuguese_br": "Lastimosa",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 149,
+    "original": "\"安德森\"",
+    "english": "Anderson",
+    "portuguese_br": "Anderson",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 150,
+    "original": "\"德羅\"",
+    "english": "Droz",
+    "portuguese_br": "Droz",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 151,
+    "original": "\"戴維斯\"",
+    "english": "Davis",
+    "portuguese_br": "Davis",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 152,
+    "original": "\"菁英護衛\"",
+    "english": "Elite Guard",
+    "portuguese_br": "Guarda de Elite",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 153,
+    "original": "\"砲塔工程師\"",
+    "english": "Turret Engineer",
+    "portuguese_br": "Engenheiro de Torreta",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 154,
+    "original": "\"獲取武器\"",
+    "english": "Obtain weapon",
+    "portuguese_br": "Obter arma",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 155,
+    "original": "\"補充彈藥\"",
+    "english": "Replenish ammo",
+    "portuguese_br": "Reabastecer munição",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 156,
+    "original": "\"按住 %use% 以\"",
+    "english": "Hold %use% to ",
+    "portuguese_br": "Segure %use% para ",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 157,
+    "original": "\"按下 %use% 以\"",
+    "english": "Press %use% to ",
+    "portuguese_br": "Pressione %use% para ",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 158,
+    "original": "\"已獲取本次補給艙\\n請等待下一輪\"",
+    "english": "Supply pod already collected\\nWait for the next round.",
+    "portuguese_br": "Suprimentos já coletados\\nAguarde a próxima rodada.",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 159,
+    "original": "\"已從補給艙獲取武器\"",
+    "english": "Weapon obtained from supply pod",
+    "portuguese_br": "Arma obtida da cápsula de suprimentos",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 160,
+    "original": "\"已從補給艙補充彈藥\"",
+    "english": "Ammo replenished from supply pod",
+    "portuguese_br": "Munição reabastecida na cápsula de suprimentos",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 161,
+    "original": "\"的死神\"",
+    "english": "'s Reaper",
+    "portuguese_br": " e seu Reaper",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 162,
+    "original": "\"這裏啓用了全額隊友傷害，並且擊殺隊友是有分數的，見到人打就是了:(\"",
+    "english": "Full friendly fire is enabled and killing teammates awards score. Shoot anyone you see :(",
+    "portuguese_br": "Dano aliado integral ativo e eliminar aliados dá pontos. Atire em quem encontrar :(",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 163,
+    "original": "\"你可以登入任何一台無人泰坦，隊友的、NPC的、敵方的都可以。\"",
+    "english": "You can enter any unmanned Titan: friendly, NPC or enemy.",
+    "portuguese_br": "Você pode entrar em qualquer Titã desocupado: aliado, NPC ou inimigo.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 164,
+    "original": "\"子彈武器也可以對泰坦造成全額傷害。\"",
+    "english": "Bullet weapons also deal full damage to Titans.",
+    "portuguese_br": "Armas de projéteis também causam dano integral aos Titãs.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 165,
+    "original": "\"不用太在意輸贏，這裏太亂了我實在想不出來能穩定取勝的辦法，玩個樂呵就好:(\"",
+    "english": "Do not worry too much about winning or losing; everything is so chaotic that there is no reliable winning strategy. Have fun :(",
+    "portuguese_br": "Não ligue demais para ganhar ou perder; o caos é tão grande que não há estratégia garantida. Divirta-se :(",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 166,
+    "original": "\"電池可以防止電池倉直接被攻擊，但同時敵方玩家也可以多次拔下電池來造成傷害。\"",
+    "english": "Batteries prevent direct battery-compartment attacks, but enemy players may remove them repeatedly to deal damage.",
+    "portuguese_br": "Baterias impedem ataques diretos ao compartimento, mas inimigos podem removê-las repetidamente para causar dano.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 167,
+    "original": "\"馴牛時，若目標有多個電池剩餘，將會多次嘗試拔取其電池直至消耗完畢。\"",
+    "english": "When rodeoing a Titan with multiple batteries remaining, you repeatedly remove batteries until all are gone.",
+    "portuguese_br": "Ao montar em um Titã com várias baterias restantes, você as retira repetidamente até acabarem.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 168,
+    "original": "\"拔光泰坦的電池后，你將可以直接攻擊電池倉，造成更多傷害，或者按下近戰向電池倉投擲手雷。\"",
+    "english": "Once all Titan batteries are removed, attack the battery compartment directly for more damage, or press melee to throw a grenade into it.",
+    "portuguese_br": "Depois de retirar todas as baterias do Titã, ataque o compartimento para causar mais dano ou pressione corpo a corpo para lançar uma granada nele.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 169,
+    "original": "\"至尊泰坦通常會被替換為一些奇怪的泰坦。\"",
+    "english": "Prime Titans are often replaced with unusual Titans.",
+    "portuguese_br": "Titãs Prime geralmente são substituídos por Titãs incomuns.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 170,
+    "original": "\"可以不用特別在意馬文們在做神魔，反正他們不會打人。\"",
+    "english": "Do not worry about what the MRVNs are doing; they will not attack anyone.",
+    "portuguese_br": "Não se preocupe com o que os MRVNs estão fazendo; não atacam ninguém.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 171,
+    "original": "\"爬至泰坦最高點后，不分敵友，按下使用可以安裝電池，按下近戰可以拔取電池或投擲手雷。\"",
+    "english": "After climbing to the Titan's highest point, press Use to install a battery or melee to remove one or throw a grenade, regardless of team.",
+    "portuguese_br": "Após subir ao topo do Titã, pressione Usar para instalar bateria ou corpo a corpo para retirar uma ou lançar granada, independentemente da equipe.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 172,
+    "original": "\"旗幟已收集 \"",
+    "english": "Banners collected ",
+    "portuguese_br": "Bandeiras coletadas ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 173,
+    "original": "\"激活重生信標以重生友方玩家\"",
+    "english": "Activate the respawn beacon to respawn teammates.",
+    "portuguese_br": "Ative o sinalizador de renascimento para reviver aliados.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 174,
+    "original": "\"本服务器对话与出怪机制未完工，目前在测试数据\"",
+    "english": "Server dialogues and NPC spawning are unfinished; currently testing data.",
+    "portuguese_br": "Diálogos do servidor e surgimento de NPCs não concluídos; testando dados.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 175,
+    "original": "\"无复活，尽可能在NPC的攻击下存活。死亡的玩家会掉落旗帜卡，拾取后对重生信标使用以进行重生\"",
+    "english": "No respawns; survive NPC attacks as long as possible. Dead players drop banner cards. Collect one and use the respawn beacon to revive them.",
+    "portuguese_br": "Sem renascimento; sobreviva aos ataques dos NPCs o máximo possível. Jogadores mortos soltam cartões de bandeira. Colete e use o sinalizador para revivê-los.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 176,
+    "original": "\"生存模式\"",
+    "english": "Survival Mode",
+    "portuguese_br": "Modo Sobrevivência",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 177,
+    "original": "\"在時間結束前擊殺所有敵方NPC。通過重生信標復活友方。\"",
+    "english": "Kill every enemy NPC before time runs out. Revive teammates with the respawn beacon.",
+    "portuguese_br": "Elimine todos os NPCs inimigos antes do tempo acabar. Reviva aliados no sinalizador.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 178,
+    "original": "\"玩家 \"",
+    "english": "Player ",
+    "portuguese_br": "Jogador ",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 179,
+    "original": "\" 已死亡，回收其旗幟卡以進行重生\"",
+    "english": " has died. Retrieve their banner card to respawn them.",
+    "portuguese_br": " morreu. Recupere seu cartão de bandeira para revivê-lo.",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 180,
+    "original": "\" 回收了 \"",
+    "english": " recovered ",
+    "portuguese_br": " recuperou ",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 181,
+    "original": "\" 的旗幟卡\"",
+    "english": "'s banner card",
+    "portuguese_br": " e seu cartão de bandeira",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 182,
+    "original": "\" 激活了重生信標\"",
+    "english": " activated the respawn beacon",
+    "portuguese_br": " ativou o sinalizador de renascimento",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 183,
+    "original": "\"回合開始！\"",
+    "english": "Round started!",
+    "portuguese_br": "Rodada iniciada!",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 184,
+    "original": "\"村规PVP服务器，禁用了部分可能引起争议的装备\"",
+    "english": "PVP server with house rules; some controversial gear is disabled.",
+    "portuguese_br": "Servidor PvP com regras próprias; alguns equipamentos controversos foram desativados.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 185,
+    "original": "\"武器禁用：\"",
+    "english": "Disabled weapons:",
+    "portuguese_br": "Armas desativadas:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 186,
+    "original": "\"长弓DMR、喷火枪、G2、冷战榴弹、近战\"",
+    "english": "DMR Longbow, Spitfire, G2, Cold War grenadier, melee",
+    "portuguese_br": "DMR Longbow, Spitfire, G2, Cold War, corpo a corpo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 187,
+    "original": "\"技能禁用：\"",
+    "english": "Disabled abilities:",
+    "portuguese_br": "Habilidades desativadas:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 188,
+    "original": "\"隐身、A盾\"",
+    "english": "Cloak, A-Wall",
+    "portuguese_br": "Camuflagem, A-Wall",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 189,
+    "original": "\"重火力禁用：\"",
+    "english": "Disabled ordnance:",
+    "portuguese_br": "Arremessáveis desativados:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 190,
+    "original": "\"破片手雷、重力星、炸药包\"",
+    "english": "Frag Grenade, Gravity Star, Satchel",
+    "portuguese_br": "Granada de Fragmentação, Estrela Gravitacional, Carga Explosiva",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 191,
+    "original": "\"强化卡禁用：\"",
+    "english": "Disabled Boosts:",
+    "portuguese_br": "Impulsos desativados:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 192,
+    "original": "\"智慧手枪、铁驭哨兵\"",
+    "english": "Smart Pistol, Pilot Sentry",
+    "portuguese_br": "Pistola Inteligente, Torreta de Piloto",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 193,
+    "original": "\" 已被替換至 \"",
+    "english": " has been replaced by ",
+    "portuguese_br": " foi substituído por ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 194,
+    "original": "//ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"擊殺敵人來獲取加速\\\", \\\"隨機突變已選取\\\" )\" )",
+    "english": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Kill enemies to gain speed\\\", \\\"Random mutator selected\\\" )\" )",
+    "portuguese_br": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Elimine inimigos para ganhar velocidade\\\", \\\"Mutador aleatório selecionado\\\" )\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 195,
+    "original": "\"擊殺敵人以獲取加速\"",
+    "english": "Kill enemies to gain speed",
+    "portuguese_br": "Elimine inimigos para ganhar velocidade",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 196,
+    "original": "\"隨機突變已選取\"",
+    "english": "Random mutator selected",
+    "portuguese_br": "Mutador aleatório selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 197,
+    "original": "//ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"擊殺敵人后交換位置與速度\\\", \\\"隨機突變已選取\\\" )\" )",
+    "english": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Swap position and speed after a kill\\\", \\\"Random mutator selected\\\" )\" )",
+    "portuguese_br": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Troque posição e velocidade após eliminar\\\", \\\"Mutador aleatório selecionado\\\" )\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 198,
+    "original": "\"擊殺敵人后交換位置\"",
+    "english": "Swap positions after killing enemies",
+    "portuguese_br": "Troque de posição após eliminar inimigos",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 199,
+    "original": "//ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"擊殺敵人以奪取其裝備\\\", \\\"隨機突變已選取\\\" )\" )",
+    "english": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Kill enemies to steal their loadout\\\", \\\"Random mutator selected\\\" )\" )",
+    "portuguese_br": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Elimine inimigos para roubar equipamento\\\", \\\"Mutador aleatório selecionado\\\" )\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 200,
+    "original": "\"擊殺敵人后奪取其裝備\"",
+    "english": "Steal enemy loadout after killing them",
+    "portuguese_br": "Roube o equipamento do inimigo após eliminá-lo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 201,
+    "original": "//ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"在室外得到低重力\\\", \\\"隨機突變已選取\\\" )\" )",
+    "english": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Gain low gravity outdoors\\\", \\\"Random mutator selected\\\" )\" )",
+    "portuguese_br": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Gravidade reduzida ao ar livre\\\", \\\"Mutador aleatório selecionado\\\" )\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 202,
+    "original": "\"在室外獲得低重力\"",
+    "english": "Gain low gravity outdoors",
+    "portuguese_br": "Gravidade reduzida ao ar livre",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 203,
+    "original": "//ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"空速受限，速度低時降低生命\\\", \\\"隨機突變已選取\\\" )\" )",
+    "english": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Air speed limited; lose health at low speed\\\", \\\"Random mutator selected\\\" )\" )",
+    "portuguese_br": "ClientCommand( player, \"script_client AnnouncementMessage( GetLocalClientPlayer(), \\\"Velocidade aérea limitada; perca vida em baixa velocidade\\\", \\\"Mutador aleatório selecionado\\\" )\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 204,
+    "original": "\"速度低時降低生命\"",
+    "english": "Lose health at low speed",
+    "portuguese_br": "Perca vida em baixa velocidade",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 205,
+    "original": "\"所有玩家同時使用隨機一名玩家的配裝\"",
+    "english": "All players use a randomly selected player's loadout",
+    "portuguese_br": "Todos os jogadores usam o equipamento de um jogador aleatório",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 206,
+    "original": "\"獲得兩種重火力, 無戰術技能\"",
+    "english": "Gain two ordnance types, no tactical ability",
+    "portuguese_br": "Receba dois tipos de arremessáveis, sem habilidade tática",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 207,
+    "original": "\"獲得兩種戰術技能, 無重火力\"",
+    "english": "Gain two tactical abilities, no ordnance",
+    "portuguese_br": "Receba duas habilidades táticas, sem arremessáveis",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 208,
+    "original": "\"隱形\"",
+    "english": "Cloak",
+    "portuguese_br": "Camuflagem",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 209,
+    "original": "\"鈎爪\"",
+    "english": "Grapple",
+    "portuguese_br": "Arpéu",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 210,
+    "original": "\"興奮藥劑\"",
+    "english": "Stim",
+    "portuguese_br": "Estimulante",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 211,
+    "original": "\"幻影鐡馭\"",
+    "english": "Holo Pilot",
+    "portuguese_br": "Piloto Holográfico",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 212,
+    "original": "\"瞬間轉移\"",
+    "english": "Phase Shift",
+    "portuguese_br": "Mudança de Fase",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 213,
+    "original": "\"脈衝刀\"",
+    "english": "Pulse Blade",
+    "portuguese_br": "Lâmina de Pulso",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 214,
+    "original": "\"A障壁\"",
+    "english": "A-Wall",
+    "portuguese_br": "A-Wall",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 215,
+    "original": "\"炸彈包\"",
+    "english": "Satchel",
+    "portuguese_br": "Carga Explosiva",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 216,
+    "original": "\"電子煙幕手榴彈\"",
+    "english": "Electric Smoke Grenade",
+    "portuguese_br": "Granada de Fumaça Elétrica",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 217,
+    "original": "\"電弧手榴彈\"",
+    "english": "Arc Grenade",
+    "portuguese_br": "Granada de Arco",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 218,
+    "original": "\"重力星\"",
+    "english": "Gravity Star",
+    "portuguese_br": "Estrela Gravitacional",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 219,
+    "original": "\"破片手榴彈\"",
+    "english": "Frag Grenade",
+    "portuguese_br": "Granada de Fragmentação",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 220,
+    "original": "\"飛火星\"",
+    "english": "Firestar",
+    "portuguese_br": "Estrela de Fogo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 221,
+    "original": "\"未知武器\"",
+    "english": "Unknown weapon",
+    "portuguese_br": "Arma desconhecida",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 222,
+    "original": "\"当前装备：\\n\"",
+    "english": "Current equipment:\\n",
+    "portuguese_br": "Equipamento atual:\\n",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 223,
+    "original": "\"暴走轻机枪\"",
+    "english": "Rampage LMG",
+    "portuguese_br": "ML Rampage",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 224,
+    "original": "\"强化P2016\"",
+    "english": "Amped P2016",
+    "portuguese_br": "P2016 Amplificada",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 225,
+    "original": "\"强化小帮手\"",
+    "english": "Amped Wingman",
+    "portuguese_br": "Wingman Amplificada",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 226,
+    "original": "\"强化RE-45\"",
+    "english": "Amped RE-45",
+    "portuguese_br": "RE-45 Amplificada",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 227,
+    "original": "\"消音小帮手精英\"",
+    "english": "Suppressed Wingman Elite",
+    "portuguese_br": "Wingman Elite Silenciada",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 228,
+    "original": "\"智慧手枪\"",
+    "english": "Smart Pistol",
+    "portuguese_br": "Pistola Inteligente",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 229,
+    "original": "\"和平克莱博\"",
+    "english": "Peacekeeper Kraber",
+    "portuguese_br": "Kraber Peacekeeper",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 230,
+    "original": "\"双管霰弹枪\"",
+    "english": "Double-barrel shotgun",
+    "portuguese_br": "Escopeta de Cano Duplo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 231,
+    "original": "\"兴奋剂\"",
+    "english": "Stim",
+    "portuguese_br": "Estimulante",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 232,
+    "original": "\"钩爪\"",
+    "english": "Grapple",
+    "portuguese_br": "Arpéu",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 233,
+    "original": "\"幻影铁驭\"",
+    "english": "Holo Pilot",
+    "portuguese_br": "Piloto Holográfico",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 234,
+    "original": "\"相位移动\"",
+    "english": "Phase Shift",
+    "portuguese_br": "Mudança de Fase",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 235,
+    "original": "\"脉冲刀\"",
+    "english": "Pulse Blade",
+    "portuguese_br": "Lâmina de Pulso",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 236,
+    "original": "\"悬浮\"",
+    "english": "Hover",
+    "portuguese_br": "Pairar",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 237,
+    "original": "\"相位冲刺\"",
+    "english": "Phase Dash",
+    "portuguese_br": "Impulso de Fase",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 238,
+    "original": "\"声呐突波\"",
+    "english": "Sonar Pulse",
+    "portuguese_br": "Pulso de Sonar",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 239,
+    "original": "\"燃烧陷阱\"",
+    "english": "Incendiary Trap",
+    "portuguese_br": "Armadilha Incendiária",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 240,
+    "original": "\"能量场\"",
+    "english": "Energy Field",
+    "portuguese_br": "Campo de Energia",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 241,
+    "original": "\"斥力星\"",
+    "english": "Repulsor Star",
+    "portuguese_br": "Estrela Repulsora",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 242,
+    "original": "\"火墙\"",
+    "english": "Firewall",
+    "portuguese_br": "Parede de Fogo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 243,
+    "original": "\"镭射炮\"",
+    "english": "Laser Shot",
+    "portuguese_br": "Disparo Laser",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 244,
+    "original": "\"涡旋护盾\"",
+    "english": "Vortex Shield",
+    "portuguese_br": "Escudo de Vórtice",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 245,
+    "original": "\"镭射拌线\"",
+    "english": "Laser Tripwire",
+    "portuguese_br": "Fio Laser",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 246,
+    "original": "\"电弧波\"",
+    "english": "Arc Wave",
+    "portuguese_br": "Onda de Arco",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 247,
+    "original": "\"火箭弹群\"",
+    "english": "Rocket Salvo",
+    "portuguese_br": "Salva de Foguetes",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 248,
+    "original": "\"武装\"",
+    "english": "Rearm",
+    "portuguese_br": "Rearmar",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 249,
+    "original": "\"隐身\"",
+    "english": "Cloak",
+    "portuguese_br": "Camuflagem",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 250,
+    "original": "\"电弧陷阱\"",
+    "english": "Arc Trap",
+    "portuguese_br": "Armadilha de Arco",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 251,
+    "original": "\"炸蛛\"",
+    "english": "Tick",
+    "portuguese_br": "Tick",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 252,
+    "original": "\"拌索陷阱\"",
+    "english": "Tether Trap",
+    "portuguese_br": "Armadilha de Laço",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 253,
+    "original": "\"枪盾\"",
+    "english": "Gun Shield",
+    "portuguese_br": "Escudo de Arma",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 254,
+    "original": "\"未知技能\"",
+    "english": "Unknown ability",
+    "portuguese_br": "Habilidade desconhecida",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 255,
+    "original": "\"动力跳板\"",
+    "english": "Jump Pad",
+    "portuguese_br": "Plataforma de Salto",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 256,
+    "original": "\"动力小子兴奋剂\"",
+    "english": "Octane Stim",
+    "portuguese_br": "Estimulante de Octane",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 257,
+    "original": "\"B印子相位\"",
+    "english": "Phase Shift (B)",
+    "portuguese_br": "Mudança de Fase (B)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 258,
+    "original": "\"相位回溯\"",
+    "english": "Phase Recall",
+    "portuguese_br": "Retorno de Fase",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 259,
+    "original": "\"传送门\"",
+    "english": "Portal",
+    "portuguese_br": "Portal",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 260,
+    "original": "\"圆顶护罩\"",
+    "english": "Dome Shield",
+    "portuguese_br": "Escudo em Domo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 261,
+    "original": "\"移动护盾\"",
+    "english": "Mobile Shield",
+    "portuguese_br": "Escudo Móvel",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 262,
+    "original": "\"幻影转移\"",
+    "english": "Holo Shift",
+    "portuguese_br": "Mudança Holográfica",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 263,
+    "original": "\"毒气陷阱\"",
+    "english": "Gas Trap",
+    "portuguese_br": "Armadilha de Gás",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 264,
+    "original": "\"加长爆炸钩爪(按住以蓄力)\"",
+    "english": "Extended explosive grapple (hold to charge)",
+    "portuguese_br": "Arpéu explosivo estendido (segure para carregar)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 265,
+    "original": "\"滑索枪\"",
+    "english": "Zipline Gun",
+    "portuguese_br": "Arma de Tirolesa",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 266,
+    "original": "\"隐身力场\"",
+    "english": "Cloak Field",
+    "portuguese_br": "Campo de Camuflagem",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 267,
+    "original": "\"隐身无人机\"",
+    "english": "Cloak Drone",
+    "portuguese_br": "Drone de Camuflagem",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 268,
+    "original": "\"空袭标记\"",
+    "english": "Airstrike Marker",
+    "portuguese_br": "Marcador de Ataque Aéreo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 269,
+    "original": "\"电击奇点\"",
+    "english": "Arc Singularity",
+    "portuguese_br": "Singularidade de Arco",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 270,
+    "original": "\"重力电梯\"",
+    "english": "Gravity Lift",
+    "portuguese_br": "Elevador Gravitacional",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 271,
+    "original": "\"脉冲刀发射器\"",
+    "english": "Pulse Blade Launcher",
+    "portuguese_br": "Lançador de Lâmina de Pulso",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 272,
+    "original": "\"飞火星发射器\"",
+    "english": "Firestar Launcher",
+    "portuguese_br": "Lançador de Estrela de Fogo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 273,
+    "original": "\"核爆北极星发射器\"",
+    "english": "Nuclear Northstar Launcher",
+    "portuguese_br": "Lançador Northstar Nuclear",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 274,
+    "original": "\"集束飞弹发射器\"",
+    "english": "Cluster Missile Launcher",
+    "portuguese_br": "Lançador de Mísseis de Fragmentação",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 275,
+    "original": "\"雷电球发射器\"",
+    "english": "Thunderball Launcher",
+    "portuguese_br": "Lançador de Esfera Elétrica",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 276,
+    "original": "\"电子烟雾发射器\"",
+    "english": "Electric Smoke Launcher",
+    "portuguese_br": "Lançador de Fumaça Elétrica",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 277,
+    "original": "\"重力星发射器\"",
+    "english": "Gravity Star Launcher",
+    "portuguese_br": "Lançador de Estrela Gravitacional",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 278,
+    "original": "\"三联装榴弹发射器\"",
+    "english": "Triple Grenade Launcher",
+    "portuguese_br": "Lançador Triplo de Granadas",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 279,
+    "original": "\"随机垒球\"",
+    "english": "Random Softball",
+    "portuguese_br": "Softball Aleatória",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 280,
+    "original": "\"电弧手榴弹发射器\"",
+    "english": "Arc Grenade Launcher",
+    "portuguese_br": "Lançador de Granada de Arco",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 281,
+    "original": "\"原版垒球\"",
+    "english": "Original Softball",
+    "portuguese_br": "Softball Original",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 282,
+    "original": "\"未知垒球\"",
+    "english": "Unknown Softball",
+    "portuguese_br": "Softball Desconhecida",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 283,
+    "original": "\"烟雾发射器\"",
+    "english": "Smoke Launcher",
+    "portuguese_br": "Lançador de Fumaça",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 284,
+    "original": "\"火箭跳能源炮\"",
+    "english": "Rocket-jump EPG",
+    "portuguese_br": "EPG para Salto com Foguete",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 285,
+    "original": "\"火箭跳垒球\"",
+    "english": "Rocket-jump Softball",
+    "portuguese_br": "Softball para Salto com Foguete",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 286,
+    "original": "\"大尼斯水怪\"",
+    "english": "Big Nessie",
+    "portuguese_br": "Nessie Gigante",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 287,
+    "original": "\"射手飞弹\"",
+    "english": "Archer Missile",
+    "portuguese_br": "Míssil Archer",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 288,
+    "original": "\"无限弹射克莱博\"",
+    "english": "Infinite Ricochet Kraber",
+    "portuguese_br": "Kraber de Ricochete Infinito",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 289,
+    "original": "\"爆炸手枪\"",
+    "english": "Explosive Pistol",
+    "portuguese_br": "Pistola Explosiva",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 290,
+    "original": "\"拌线部署器\"",
+    "english": "Tripwire Deployer",
+    "portuguese_br": "Instalador de Fio de Armadilha",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 291,
+    "original": "\"只滋不崩\"",
+    "english": "Beam Only",
+    "portuguese_br": "Somente Feixe",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 292,
+    "original": "\"飞弹步枪\"",
+    "english": "Missile Rifle",
+    "portuguese_br": "Rifle de Mísseis",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 293,
+    "original": "\"副手武器：精英\"",
+    "english": "Sidearm: Elite",
+    "portuguese_br": "Arma Secundária: Elite",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 294,
+    "original": "\"副手武器：原版\"",
+    "english": "Sidearm: Original",
+    "portuguese_br": "Arma Secundária: Original",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 295,
+    "original": "\"流血倒地PVP\"",
+    "english": "Bleedout PVP",
+    "portuguese_br": "PvP com Sangramento",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 296,
+    "original": "\"玩家拥有125生命和100护盾\"",
+    "english": "Players have 125 health and 100 shields",
+    "portuguese_br": "Jogadores têm 125 de vida e 100 de escudo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 297,
+    "original": "\"装备依照高TTK进行平衡，反泰坦武器增加了反铁驭能力。辅助瞄准禁用\"",
+    "english": "Equipment balanced for a high TTK; anti-Titan weapons have increased anti-Pilot capability. Aim assist is disabled.",
+    "portuguese_br": "Equipamento equilibrado para TTK elevado; armas antititã têm maior eficácia antipiloto. Assistência de mira desativada.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 298,
+    "original": "\"血量归零后不会立即死亡而是会倒地等待救助。期间按住开火使用击倒护盾，在倒地玩家的背后按下E键进行处决\"",
+    "english": "At zero health you are knocked down instead of dying, waiting for rescue. Hold fire to deploy the knockdown shield; press E behind a downed player to execute.",
+    "portuguese_br": "Ao chegar a zero de vida, o jogador fica caído aguardando resgate em vez de morrer. Segure disparar para usar o escudo de derrubada; pressione E atrás de um caído para executar.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 299,
+    "original": "\"击杀敌人或助攻以获取护盾电池，可回满护盾。处决击杀和救助队友也可恢复最大80护盾\"",
+    "english": "Kill or assist to gain a shield battery that fully restores shields. Executions and reviving allies restore up to 80 shields.",
+    "portuguese_br": "Elimine ou obtenha assistências para receber uma bateria que recarrega todo o escudo. Execuções e reviver aliados restauram até 80 de escudo.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 300,
+    "original": "\"请尊重其他玩家，勿卖弱、嘲讽等\"",
+    "english": "Respect other players; no feigning weakness or taunting.",
+    "portuguese_br": "Respeite os outros jogadores; não finja fraqueza nem provoque.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 301,
+    "original": "\"當前裝備: 原版技能組\\n按下 近戰 切換至僞apex技能組\"",
+    "english": "Current loadout: Original abilities\\nPress Melee to switch to pseudo-Apex abilities",
+    "portuguese_br": "Equipamento atual: habilidades originais\\nPressione Corpo a Corpo para mudar às habilidades pseudo-Apex",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 302,
+    "original": "\"当前装备: 僞apex技能組\\n按下 近戰 切換至原版技能組\"",
+    "english": "Current loadout: Pseudo-Apex abilities\\nPress Melee to switch to original abilities",
+    "portuguese_br": "Equipamento atual: habilidades pseudo-Apex\\nPressione Corpo a Corpo para voltar às originais",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 303,
+    "original": "\"處決一名敵人, 已回復\"",
+    "english": "Enemy executed. Restored ",
+    "portuguese_br": "Inimigo executado. Restaurou ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 304,
+    "original": "\"點護盾! \"",
+    "english": " shield points! ",
+    "portuguese_br": " pontos de escudo! ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 305,
+    "original": "\"护盾受击\"",
+    "english": "Shield hit",
+    "portuguese_br": "Escudo atingido",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 306,
+    "original": "\"护盾损坏\"",
+    "english": "Shield broken",
+    "portuguese_br": "Escudo quebrado",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 307,
+    "original": "\"按下 強化 按鍵\\n使用護盾電池\"",
+    "english": "Press Boost\\nUse shield battery",
+    "portuguese_br": "Pressione Impulso\\nUse bateria de escudo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 308,
+    "original": "\"復活一名隊友, 已回復\"",
+    "english": "Teammate revived. Restored ",
+    "portuguese_br": "Aliado revivido. Restaurou ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 309,
+    "original": "\"当前装备: 伪apex技能\\n按 近战 切换至原版\"",
+    "english": "Current loadout: pseudo-Apex abilities\\nPress Melee to switch to original",
+    "portuguese_br": "Equipamento atual: habilidades pseudo-Apex\\nPressione Corpo a Corpo para voltar ao original",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 310,
+    "original": "\"当前装备: 原版\\n按 近战 切换至伪apex技能\"",
+    "english": "Current loadout: original\\nPress Melee to switch to pseudo-Apex abilities",
+    "portuguese_br": "Equipamento atual: original\\nPressione Corpo a Corpo para voltar às habilidades pseudo-Apex",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 311,
+    "original": "\"護盾\"",
+    "english": "Shield",
+    "portuguese_br": "Escudo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 312,
+    "original": "\"血量\"",
+    "english": "Health",
+    "portuguese_br": "Vida",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 313,
+    "original": "\" (倒地)\"",
+    "english": " (Downed)",
+    "portuguese_br": " (Caído)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 314,
+    "original": "\"護盾電池可用，按下 強化 回復護盾\"",
+    "english": "Shield battery available. Press Boost to restore shield.",
+    "portuguese_br": "Bateria disponível. Pressione Impulso para restaurar escudo.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 315,
+    "original": "\"剩餘護盾值: \"",
+    "english": "Remaining shield: ",
+    "portuguese_br": "Escudo restante: ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 316,
+    "original": "//NSSendPopUpMessageToPlayer( attacker, \"擊倒 \" + ent.GetPlayerName() )",
+    "english": "NSSendPopUpMessageToPlayer( attacker, \"Knocked down \" + ent.GetPlayerName() )",
+    "portuguese_br": "NSSendPopUpMessageToPlayer( attacker, \"Derrubou \" + ent.GetPlayerName() )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 317,
+    "original": "//NSSendPopUpMessageToPlayer( ent, \"被 \" + attacker.GetPlayerName() + \" 擊倒\" )",
+    "english": "NSSendPopUpMessageToPlayer( ent, \"Knocked down by \" + attacker.GetPlayerName() )",
+    "portuguese_br": "NSSendPopUpMessageToPlayer( ent, \"Derrubado por \" + attacker.GetPlayerName() )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 318,
+    "original": "//SendHudMessage( attacker, \"擊倒\" + ent.GetPlayerName(), -1, -0.3, 0, 255, 255, 255, 0.2, 1.0, 0.5 )",
+    "english": "SendHudMessage( attacker, \"Knocked down \" + ent.GetPlayerName(), -1, -0.3, 0, 255, 255, 255, 0.2, 1.0, 0.5 )",
+    "portuguese_br": "SendHudMessage( attacker, \"Derrubou \" + ent.GetPlayerName(), -1, -0.3, 0, 255, 255, 255, 0.2, 1.0, 0.5 )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 319,
+    "original": "//SendHudMessage( ent, \"被 \" + attacker.GetPlayerName() + \" 擊倒\", -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 )",
+    "english": "SendHudMessage( ent, \"Knocked down by \" + attacker.GetPlayerName(), -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 )",
+    "portuguese_br": "SendHudMessage( ent, \"Derrubado por \" + attacker.GetPlayerName(), -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 320,
+    "original": "\"在目標身後按住 %use% 進行處決\"",
+    "english": "Hold %use% behind the target to execute",
+    "portuguese_br": "Segure %use% atrás do alvo para executar",
+    "status": [
+      "shared_label_english"
+    ]
+  },
+  {
+    "id": 321,
+    "original": "\"在目標身後按下 %use% 進行處決\"",
+    "english": "Press %use% behind the target to execute",
+    "portuguese_br": "Pressione %use% atrás do alvo para executar",
+    "status": [
+      "shared_label_english"
+    ]
+  },
+  {
+    "id": 322,
+    "original": "//NSCreateStatusMessageOnPlayer( player, \"\", \"擊倒護盾 \" + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID ) // init incap shield message",
+    "english": "NSCreateStatusMessageOnPlayer( player, \"\", \"Knockdown Shield \" + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID ) // init incap shield message",
+    "portuguese_br": "NSCreateStatusMessageOnPlayer( player, \"\", \"Escudo de Derrubada \" + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID ) // iniciar mensagem de escudo",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 323,
+    "original": "\"擊倒護盾不可用\"",
+    "english": "Knockdown Shield unavailable",
+    "portuguese_br": "Escudo de Derrubada indisponível",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 324,
+    "original": "//\tNSEditStatusMessageOnPlayer( player, \"\", \"擊倒護盾 \" + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )",
+    "english": "NSEditStatusMessageOnPlayer( player, \"\", \"Knockdown Shield \" + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )",
+    "portuguese_br": "NSEditStatusMessageOnPlayer( player, \"\", \"Escudo de Derrubada \" + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 325,
+    "original": "\"擊倒護盾 \"",
+    "english": "Knockdown Shield ",
+    "portuguese_br": "Escudo de Derrubada ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 326,
+    "original": "\"启用了仿照泰坦陨落1的泰坦血量机制\"",
+    "english": "Titan health mechanics inspired by Titanfall 1 are enabled.",
+    "portuguese_br": "Mecânicas de vida dos Titãs inspiradas em Titanfall 1 estão ativas.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 327,
+    "original": "\"泰坦在被拔去电池后可以被直接攻击电池舱，造成破盾伤害\"",
+    "english": "After removing a Titan's battery, attack the battery compartment directly to deal shield-breaking damage.",
+    "portuguese_br": "Após retirar a bateria do Titã, ataque o compartimento diretamente para causar dano de quebra de escudo.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 328,
+    "original": "\"泰坦护盾自动恢复，但护盾仅提供减伤，无法完全免除伤害\"",
+    "english": "Titan shield regenerates automatically, but only reduces damage; it does not block it completely.",
+    "portuguese_br": "O escudo do Titã regenera automaticamente, mas apenas reduz o dano, sem bloquear totalmente.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 329,
+    "original": "\"泰坦蓝血上限下降，黄血上限增加但会自动流失\"",
+    "english": "Titan normal health cap decreased, doomed health cap increased but decays automatically.",
+    "portuguese_br": "O limite de vida normal do Titã diminui; o limite de vida em estado condenado aumenta, mas diminui automaticamente.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 330,
+    "original": "\"泰坦自带冲刺+1，快速冲刺恢复，核心获取加快（若装备涡轮引擎将替换为超级核心）\"",
+    "english": "Titans have +1 dash, faster dash recovery and faster core gain (Turbo Engine is replaced by Super Core if equipped).",
+    "portuguese_br": "Os Titãs têm +1 impulso, recarga de impulso e núcleo mais rápidas (Motor Turbo vira Supernúcleo se equipado).",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 331,
+    "original": "\"泰坦获取电池或升级后不会立刻补满护盾，而是开始恢复护盾\"",
+    "english": "Gaining batteries or upgrading Titans starts shield regeneration instead of replenishing it instantly.",
+    "portuguese_br": "Obter baterias ou melhorias do Titã inicia regeneração do escudo em vez de completá-lo instantaneamente.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 332,
+    "original": "//ANSI_COLOR_BLUE + \"铁驭生命值为1.25倍，自带快速恢复血量（若已装备快速恢复将获得强力电池）\" + ANSI_COLOR_END,",
+    "english": "ANSI_COLOR_BLUE + \"Pilots have 1.25x health and Fast Regeneration (replaced by Power Cell if already equipped)\" + ANSI_COLOR_END,",
+    "portuguese_br": "ANSI_COLOR_BLUE + \"Pilotos têm 1,25x de vida e Regeneração Rápida (substituída por Célula de Energia se já equipada)\" + ANSI_COLOR_END,",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 333,
+    "original": "\"铁驭生命值为1.25倍，不可用快速恢复（若装备快速恢复将替换为强力电池）\"",
+    "english": "Pilots have 1.25x health. Fast Regeneration unavailable (replaced by Power Cell if equipped).",
+    "portuguese_br": "Pilotos têm 1,25x de vida. Regeneração Rápida indisponível (substituída por Célula de Energia se equipada).",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 334,
+    "original": "\"铁驭反泰坦武器弹药无限\"",
+    "english": "Pilots have unlimited anti-Titan weapon ammo.",
+    "portuguese_br": "Pilotos têm munição ilimitada para armas antititã.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 335,
+    "original": "//ANSI_COLOR_RED + \"北极星伤害与装填时间削弱\" + ANSI_COLOR_END,",
+    "english": "ANSI_COLOR_RED + \"Northstar damage and reload nerfed\" + ANSI_COLOR_END,",
+    "portuguese_br": "ANSI_COLOR_RED + \"Dano e recarga de Northstar reduzidos\" + ANSI_COLOR_END,",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 336,
+    "original": "//ANSI_COLOR_RED + \"帝王的装填时间削弱，能量盗取处决禁用\" + ANSI_COLOR_END,",
+    "english": "ANSI_COLOR_RED + \"Monarch reload nerfed; Energy Thief execution disabled\" + ANSI_COLOR_END,",
+    "portuguese_br": "ANSI_COLOR_RED + \"Recarga de Monarch reduzida; execução Ladrão de Energia desativada\" + ANSI_COLOR_END,",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 337,
+    "original": "//ANSI_COLOR_RED + \"剑核心拔刀动作和取枪BUG修复\" + ANSI_COLOR_END,",
+    "english": "ANSI_COLOR_RED + \"Sword Core draw and weapon pickup bug fixed\" + ANSI_COLOR_END,",
+    "portuguese_br": "ANSI_COLOR_RED + \"Corrigido bug de desembainhar e pegar arma no Núcleo de Espada\" + ANSI_COLOR_END,",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 338,
+    "original": "\"仅可以使用滑铲进行地面移动！\"",
+    "english": "Ground movement only by sliding!",
+    "portuguese_br": "Movimento no chão somente deslizando!",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 339,
+    "original": "\"反泰坦武器替换为榴弹跳垒球\"",
+    "english": "Anti-Titan weapon replaced by grenade-jump Softball",
+    "portuguese_br": "Arma antititã substituída pela Softball para salto com granada",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 340,
+    "original": "\"将在下次重生时恢复装备\"",
+    "english": "Loadout will be restored at next respawn",
+    "portuguese_br": "Equipamento será restaurado no próximo renascimento",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 341,
+    "original": "\"将在下次重生时应用装备\"",
+    "english": "Loadout will apply at next respawn",
+    "portuguese_br": "Equipamento será aplicado no próximo renascimento",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 342,
+    "original": "\"开启了苦无模式，再次输入 kunaimode 以关闭\"",
+    "english": "Kunai mode enabled; enter kunaimode again to disable.",
+    "portuguese_br": "Modo Kunai ativado; digite kunaimode novamente para desativar.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 343,
+    "original": "\"关闭了苦无模式\"",
+    "english": "Kunai mode disabled",
+    "portuguese_br": "Modo Kunai desativado",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 344,
+    "original": "\"开启了手枪模式，再次输入 pistolmode 以关闭\"",
+    "english": "Pistol mode enabled; enter pistolmode again to disable.",
+    "portuguese_br": "Modo Pistola ativado; digite pistolmode novamente para desativar.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 345,
+    "original": "\"关闭了手枪模式\"",
+    "english": "Pistol mode disabled",
+    "portuguese_br": "Modo Pistola desativado",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 346,
+    "original": "//ANSI_COLOR_YELLOW + \"克莱博混战服务器\" + ANSI_COLOR_END,",
+    "english": "ANSI_COLOR_YELLOW + \"Kraber deathmatch server\" + ANSI_COLOR_END,",
+    "portuguese_br": "ANSI_COLOR_YELLOW + \"Servidor de mata-mata Kraber\" + ANSI_COLOR_END,",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 347,
+    "original": "\"不只是克莱博的混战服务器\"",
+    "english": "Not just a Kraber deathmatch server",
+    "portuguese_br": "Servidor de mata-mata não só de Kraber",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 348,
+    "original": "//ANSI_COLOR_BLUE + \"武器可用：\" + ANSI_COLOR_END + \"克莱博、电能步枪\",",
+    "english": "ANSI_COLOR_BLUE + \"Available weapons:\" + ANSI_COLOR_END + \"Kraber, Charge Rifle\",",
+    "portuguese_br": "ANSI_COLOR_BLUE + \"Armas disponíveis:\" + ANSI_COLOR_END + \"Kraber, Rifle de Carga\",",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 349,
+    "original": "\"武器可用：\"",
+    "english": "Available weapons:",
+    "portuguese_br": "Armas disponíveis:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 350,
+    "original": "\"克莱博、电能步枪(充电入侵)、能源炮、垒球榴弹\"",
+    "english": "Kraber, Charge Rifle (Charge Hack), EPG, Softball",
+    "portuguese_br": "Kraber, Rifle de Carga (Hack de Carga), EPG, Softball",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 351,
+    "original": "\"技能可用：\"",
+    "english": "Available abilities:",
+    "portuguese_br": "Habilidades disponíveis:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 352,
+    "original": "\"幻影铁驭、兴奋剂、钩爪(不会勾中玩家)、脉冲刀\"",
+    "english": "Holo Pilot, Stim, Grapple (cannot hook players), Pulse Blade",
+    "portuguese_br": "Piloto Holográfico, Estimulante, Arpéu (não fisga jogadores), Lâmina de Pulso",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 353,
+    "original": "\"重火力可用：\"",
+    "english": "Available ordnance:",
+    "portuguese_br": "Arremessáveis disponíveis:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 354,
+    "original": "\"重力星(无引力)、炸药包、破片手雷\"",
+    "english": "Gravity Star (no gravity), Satchel, Frag Grenade",
+    "portuguese_br": "Estrela Gravitacional (sem gravidade), Carga Explosiva, Granada de Fragmentação",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 355,
+    "original": "\"克莱博和电能步枪弹匣无限\"",
+    "english": "Kraber and Charge Rifle have unlimited magazines.",
+    "portuguese_br": "Kraber e Rifle de Carga têm carregadores ilimitados.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 356,
+    "original": "\"能源炮与垒球榴弹仅在直击时伤害敌对目标，可击退自身\"",
+    "english": "EPG and Softball damage enemies only on direct hits and can knock the user back.",
+    "portuguese_br": "EPG e Softball causam dano inimigo somente em acertos diretos e podem impulsionar o usuário.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 357,
+    "original": "//ANSI_COLOR_ORANGE + \"生命回复延迟加大，重生在无战斗区域会获得加速\" + ANSI_COLOR_END,",
+    "english": "ANSI_COLOR_ORANGE + \"Increased health regeneration delay; spawning outside combat gives speed\" + ANSI_COLOR_END,",
+    "portuguese_br": "ANSI_COLOR_ORANGE + \"Atraso maior na regeneração; renascer fora do combate dá velocidade\" + ANSI_COLOR_END,",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 358,
+    "original": "//ANSI_COLOR_ORANGE + \"钩爪不会勾中玩家，重力星不会产生引力\" + ANSI_COLOR_END,",
+    "english": "ANSI_COLOR_ORANGE + \"Grapple cannot hook players; Gravity Star does not attract\" + ANSI_COLOR_END,",
+    "portuguese_br": "ANSI_COLOR_ORANGE + \"Arpéu não fisga jogadores; Estrela Gravitacional não atrai\" + ANSI_COLOR_END,",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 359,
+    "original": "\"电能步枪自带充电入侵\"",
+    "english": "Charge Rifle includes Charge Hack.",
+    "portuguese_br": "Rifle de Carga possui Hack de Carga.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 360,
+    "original": "\"重火力充能一次，仅对自身造成伤害用于加速，满血时不会致死\"",
+    "english": "Ordnance can be charged once; damages only its user for acceleration and is not lethal at full health.",
+    "portuguese_br": "Arremessáveis carregam uma vez; causam dano apenas ao usuário para acelerar e não matam com vida cheia.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 361,
+    "original": "\"除默认允许的武器外，有以下装备可选(在聊天框输入，偏弱)：\"",
+    "english": "Besides default weapons, the following weaker equipment can be selected in chat:",
+    "portuguese_br": "Além das armas padrão, os equipamentos mais fracos a seguir podem ser selecionados no chat:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 362,
+    "original": "\"!kunaimode 或 !km          \"",
+    "english": "!kunaimode or !km          ",
+    "portuguese_br": "!kunaimode ou !km          ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 363,
+    "original": "\" 战术技能替换为 苦无。无主武器\"",
+    "english": " Tactical replaced by Kunai. No primary weapon.",
+    "portuguese_br": " Habilidade tática substituída por Kunai. Sem arma primária.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 364,
+    "original": "//ANSI_COLOR_YELLOW + \"!pistolmode 或 !pm         \" + ANSI_COLOR_END + ANSI_COLOR_BLUE + \" 主武器替换为 极低伤害的消音RE-45，可以击退目标\" + ANSI_COLOR_END,",
+    "english": "ANSI_COLOR_YELLOW + \"!pistolmode or !pm         \" + ANSI_COLOR_END + ANSI_COLOR_BLUE + \" Primary is a very low-damage suppressed RE-45 that knocks targets back\" + ANSI_COLOR_END,",
+    "portuguese_br": "ANSI_COLOR_YELLOW + \"!pistolmode ou !pm         \" + ANSI_COLOR_END + ANSI_COLOR_BLUE + \" Primária é RE-45 silenciada de baixo dano, que empurra alvos\" + ANSI_COLOR_END,",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 365,
+    "original": "//\"可以在聊天框使用 \" + ANSI_COLOR_YELLOW + \"!private/!pc <玩家名关键字> <消息内容>\" + ANSI_COLOR_END + \" 指令与特定玩家进行私聊，私聊消息将显示为\" + ANSI_COLOR_YELLOW + \"[WHISPER]\" + ANSI_COLOR_END,",
+    "english": "\"Use \" + ANSI_COLOR_YELLOW + \"!private/!pc <player name fragment> <message>\" + ANSI_COLOR_END + \" in chat to whisper to a player. Messages display as \" + ANSI_COLOR_YELLOW + \"[WHISPER]\" + ANSI_COLOR_END,",
+    "portuguese_br": "\"Use \" + ANSI_COLOR_YELLOW + \"!private/!pc <parte do nome do jogador> <mensagem>\" + ANSI_COLOR_END + \" no chat para sussurrar. Mensagens são exibidas como \" + ANSI_COLOR_YELLOW + \"[WHISPER]\" + ANSI_COLOR_END,",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 366,
+    "original": "//\"(例：\" + ANSI_COLOR_YELLOW + \"!pc 123 nihao \" + ANSI_COLOR_END + \" 将对名字内含有123字符的玩家发送\\\"nihao\\\")\"",
+    "english": "\"(Example: \" + ANSI_COLOR_YELLOW + \"!pc 123 nihao \" + ANSI_COLOR_END + \" sends \\\"nihao\\\" to a player whose name contains 123)\"",
+    "portuguese_br": "\"(Exemplo: \" + ANSI_COLOR_YELLOW + \"!pc 123 nihao \" + ANSI_COLOR_END + \" envia \\\"nihao\\\" a jogador cujo nome contém 123)\"",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 367,
+    "original": "\"本服务器为娱乐服务器，请多多包容其余玩家。\"",
+    "english": "This is a casual server. Please be considerate of other players.",
+    "portuguese_br": "Servidor casual. Respeite os demais jogadores.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 368,
+    "original": "\"目前不保证平衡性，稳定性正在测试\"",
+    "english": "Balance not guaranteed; stability is being tested.",
+    "portuguese_br": "Equilíbrio não garantido; estabilidade em testes.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 369,
+    "original": "\"使用至尊泰坦以切换至mod泰坦，帝王装备边境帝王皮肤以切换，共七种mod泰坦\"",
+    "english": "Use Prime Titans to switch to modded Titans; use Monarch's Frontier skin to switch it. Seven modded Titans are available.",
+    "portuguese_br": "Use Titãs Prime para mudar aos Titãs modificados; Monarch usa a skin Frontier. Sete Titãs modificados disponíveis.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 370,
+    "original": "\"泰坦死亡或被处决后其武器会掉落在地面，可以拾取以切换至对应技能组。拾取到的帝王技能组不可以升级\"",
+    "english": "Titan weapons drop on death or execution; pick them up to switch to their kit. Monarch kits obtained this way cannot upgrade.",
+    "portuguese_br": "Armas dos Titãs caem ao morrer ou serem executados; pegue-as para mudar ao conjunto correspondente. Conjunto Monarch assim obtido não evolui.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 371,
+    "original": "\"在使用mod泰坦时，可以在聊天框输入\"",
+    "english": "When using a modded Titan, enter ",
+    "portuguese_br": "Ao usar um Titã modificado, digite ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 372,
+    "original": "\"来获取该泰坦的简介，或输入\"",
+    "english": " for its overview, or enter ",
+    "portuguese_br": " para sua descrição, ou digite ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 373,
+    "original": "\"查询泰坦简介目录\"",
+    "english": " to list Titan overviews",
+    "portuguese_br": " para listar as descrições de Titãs",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 374,
+    "original": "\"在聊天框输入\"",
+    "english": "Enter in chat ",
+    "portuguese_br": "Digite no chat ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 375,
+    "original": "\"获取更多游戏模式介绍\"",
+    "english": " for more game mode information",
+    "portuguese_br": " para mais informações dos modos",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 376,
+    "original": "\"基本玩法：\"",
+    "english": "Gameplay basics:",
+    "portuguese_br": "Fundamentos de jogo:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 377,
+    "original": "\"拾取武器时，主武器弹药继承地面武器剩余量，技能组各槽位继承冷却，离子能量继承于剩余冷却最长的技能\"",
+    "english": "Picking up a weapon inherits remaining ammo and each kit slot's cooldown. Ion energy inherits the longest remaining ability cooldown.",
+    "portuguese_br": "Ao pegar uma arma, herda munição restante e recarga de cada habilidade. A energia de Ion herda a recarga restante mais longa.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 378,
+    "original": "\"部分泰坦（如野牛与假BT）不可拾取武器，也不会掉落武器\"",
+    "english": "Some Titans (such as Brute and fake BT) cannot pick up or drop weapons.",
+    "portuguese_br": "Alguns Titãs (como Brute e BT falso) não podem pegar nem derrubar armas.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 379,
+    "original": "\"帝王的能量盗取处决禁用\"",
+    "english": "Monarch's Energy Thief execution is disabled.",
+    "portuguese_br": "Execução Ladrão de Energia de Monarch desativada.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 380,
+    "original": "\"剑核心拔刀动作和取枪BUG修复\"",
+    "english": "Sword Core draw and weapon pickup bug fixed.",
+    "portuguese_br": "Corrigido bug de desembainhar e pegar arma no Núcleo de Espada.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 381,
+    "original": "\"在使用不同机种泰坦的技能组时，会出现第三人称动画不符的情况，高级机种技能组不会更新血条长度，不影响实际表现\"",
+    "english": "When using other Titans' kits, third-person animations may mismatch. Advanced kits do not update health bar length; actual performance unaffected.",
+    "portuguese_br": "Ao usar conjuntos de outros Titãs, animações em terceira pessoa podem não coincidir. Kits avançados não atualizam a barra de vida; desempenho real não muda.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 382,
+    "original": "\"可用聊天框命令：\"",
+    "english": "Available chat commands:",
+    "portuguese_br": "Comandos disponíveis no chat:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 383,
+    "original": "\"显示mod泰坦\"",
+    "english": "Show modded Titan",
+    "portuguese_br": "Mostrar Titã modificado",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 384,
+    "original": "\" 天图(替换至尊强力) \"",
+    "english": " Atlas (replaces Prime Tone) ",
+    "portuguese_br": " Atlas (substitui Tone Prime) ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 385,
+    "original": "\"的简介\"",
+    "english": " overview",
+    "portuguese_br": " descrição",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 386,
+    "original": "\" 巨妖(替换至尊军团) \"",
+    "english": " Kraken (replaces Prime Legion) ",
+    "portuguese_br": " Kraken (substitui Legion Prime) ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 387,
+    "original": "\" 游侠(替换至尊浪人) \"",
+    "english": " Ranger (replaces Prime Ronin) ",
+    "portuguese_br": " Ranger (substitui Ronin Prime) ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 388,
+    "original": "\" 野牛(替换至尊烈焰) \"",
+    "english": " Brute (replaces Prime Scorch) ",
+    "portuguese_br": " Brute (substitui Scorch Prime) ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 389,
+    "original": "\" 执政官(替换至尊离子) \"",
+    "english": " Archon (replaces Prime Ion) ",
+    "portuguese_br": " Archon (substitui Ion Prime) ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 390,
+    "original": "\" 野兽(替换至尊北极星) \"",
+    "english": " Beast (replaces Prime Northstar) ",
+    "portuguese_br": " Beast (substitui Northstar Prime) ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 391,
+    "original": "\" 假BT(替换边境帝王皮肤) \"",
+    "english": " Fake BT (replaces Frontier Monarch skin) ",
+    "portuguese_br": " BT Falso (substitui skin Frontier Monarch) ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 392,
+    "original": "\"当前没有在场的泰坦\"",
+    "english": "No Titan currently on the field",
+    "portuguese_br": "Nenhum Titã atualmente em campo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 393,
+    "original": "\"当前未使用mod泰坦\"",
+    "english": "Not currently using a modded Titan",
+    "portuguese_br": "Não está usando um Titã modificado",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 394,
+    "original": "\"泰坦：\"",
+    "english": "Titan: ",
+    "portuguese_br": "Titã: ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 395,
+    "original": "\"天图(替换至尊强力)\"",
+    "english": "Atlas (replaces Prime Tone)",
+    "portuguese_br": "Atlas (substitui Tone Prime)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 396,
+    "original": "\"特性：\"",
+    "english": "Features:",
+    "portuguese_br": "Características:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 397,
+    "original": "\"- 第一人称登机\"",
+    "english": "- First-person embark",
+    "portuguese_br": "- Entrada em primeira pessoa",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 398,
+    "original": "\"- 一代处决动画\"",
+    "english": "- Titanfall 1 execution animations",
+    "portuguese_br": "- Animações de execução de Titanfall 1",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 399,
+    "original": "\"- 无c键电烟\"",
+    "english": "- No C-key Electric Smoke",
+    "portuguese_br": "- Sem Fumaça Elétrica na tecla C",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 400,
+    "original": "\"装备：\"",
+    "english": "Equipment:",
+    "portuguese_br": "Equipamento:",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 401,
+    "original": "\"- 主武器：40mm机炮\"",
+    "english": "- Primary: 40mm Cannon",
+    "portuguese_br": "- Primária: Canhão 40 mm",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 402,
+    "original": "\"   直接造成伤害的泰坦机炮，暴击伤害高\"",
+    "english": "   Direct-damage Titan cannon with high critical damage",
+    "portuguese_br": "   Canhão de Titã de dano direto, com alto dano crítico",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 403,
+    "original": "\"- 防御技能：涡旋防护罩\"",
+    "english": "- Defensive: Vortex Shield",
+    "portuguese_br": "- Defesa: Escudo de Vórtice",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 404,
+    "original": "\"   阻挡来袭的攻击并反射。每次吸收攻击都会减少持续时间，仅在充满后可用\"",
+    "english": "   Blocks and reflects incoming attacks. Each absorbed attack reduces duration. Only available when fully charged.",
+    "portuguese_br": "   Bloqueia e reflete ataques recebidos. Cada ataque absorvido reduz a duração. Disponível apenas com carga completa.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 405,
+    "original": "\"- 战术技能：电子烟雾\"",
+    "english": "- Tactical: Electric Smoke",
+    "portuguese_br": "- Tática: Fumaça Elétrica",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 406,
+    "original": "\"   释放一团电子烟雾，阻隔视野并造成范围伤害，可充能\"",
+    "english": "   Releases electric smoke that obscures vision and deals area damage; chargeable.",
+    "portuguese_br": "   Libera fumaça elétrica que bloqueia a visão e causa dano em área; carregável.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 407,
+    "original": "\"- 重火力：锁定飞弹\"",
+    "english": "- Ordnance: Lock-on Missiles",
+    "portuguese_br": "- Arremessável: Mísseis Teleguiados",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 408,
+    "original": "\"   锁定敌人，并发射一群自引导飞弹\"",
+    "english": "   Locks onto enemies and fires a salvo of homing missiles.",
+    "portuguese_br": "   Trava a mira em inimigos e dispara uma salva de mísseis guiados.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 409,
+    "original": "\"- 近战：巨人重拳\"",
+    "english": "- Melee: Titan Punch",
+    "portuguese_br": "- Corpo a Corpo: Soco de Titã",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 410,
+    "original": "\"   向攻击方向冲刺，造成强力的击飞\"",
+    "english": "   Dashes toward the attack direction and delivers a powerful knockback.",
+    "portuguese_br": "   Avança na direção do ataque e aplica forte repulsão.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 411,
+    "original": "\"- 核心：破坏核心\"",
+    "english": "- Core: Damage Core",
+    "portuguese_br": "- Núcleo: Núcleo de Dano",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 412,
+    "original": "\"   启用期间大幅度增加伤害输出\"",
+    "english": "   Greatly increases damage output while active.",
+    "portuguese_br": "   Aumenta bastante o dano causado enquanto ativo.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 413,
+    "original": "\"泰坦：巨妖(替换至尊军团)\"",
+    "english": "Titan: Kraken (replaces Prime Legion)",
+    "portuguese_br": "Titã: Kraken (substitui Legion Prime)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 414,
+    "original": "\"- 主武器：三连环榴弹\"",
+    "english": "- Primary: Triple Grenade Launcher",
+    "portuguese_br": "- Primária: Lançador Triplo de Granadas",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 415,
+    "original": "\"   发射横向三个一组的磁性榴弹，瞄准状态将纵向发射\"",
+    "english": "   Fires three magnetic grenades horizontally; vertically while aiming.",
+    "portuguese_br": "   Dispara três granadas magnéticas na horizontal; na vertical ao mirar.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 416,
+    "original": "\"- 防御技能：火焰护盾\"",
+    "english": "- Defensive: Flame Shield",
+    "portuguese_br": "- Defesa: Escudo de Chamas",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 417,
+    "original": "\"   阻挡来袭的攻击，并对护盾范围内的敌人造成伤害\"",
+    "english": "   Blocks incoming attacks and damages enemies within shield range.",
+    "portuguese_br": "   Bloqueia ataques recebidos e causa dano aos inimigos no alcance do escudo.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 418,
+    "original": "\"- 战术技能：声呐突波\"",
+    "english": "- Tactical: Sonar Pulse",
+    "portuguese_br": "- Tática: Pulso de Sonar",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 419,
+    "original": "\"   发射一枚声呐，扫描碰撞处附近的敌人\"",
+    "english": "   Launches a sonar that scans enemies near the impact point.",
+    "portuguese_br": "   Lança um sonar que rastreia inimigos próximos ao impacto.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 420,
+    "original": "\"- 重火力：同步弹头\"",
+    "english": "- Ordnance: Multi-Target Missiles",
+    "portuguese_br": "- Arremessável: Mísseis Multialvo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 421,
+    "original": "\"   自动锁定，向锁定目标发射4组3枚追踪导弹。可透过墙壁锁定声呐扫描的目标\"",
+    "english": "   Automatically locks on and fires four groups of three tracking missiles. Sonar-marked targets can be locked through walls.",
+    "portuguese_br": "   Trava automaticamente e dispara quatro grupos de três mísseis guiados. Alvos detectados por sonar podem ser travados através de paredes.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 422,
+    "original": "\"- 核心：护盾核心\"",
+    "english": "- Core: Shield Core",
+    "portuguese_br": "- Núcleo: Núcleo de Escudo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 423,
+    "original": "\"   启用期间大幅增加护盾上限，回满护盾，并获得未受伤时自动回复护盾的能力。在核心结束后保留剩余护盾(不超出原有护盾上限)\"",
+    "english": "   Greatly increases maximum shields and refills them; shields regenerate when not taking damage. Retains remaining shields after core ends, up to the original maximum.",
+    "portuguese_br": "   Aumenta muito o limite de escudo e o restaura; escudo regenera sem receber dano. Mantém o escudo restante após terminar o núcleo, até o limite original.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 424,
+    "original": "\"游侠(替换至尊浪人)\"",
+    "english": "Ranger (replaces Prime Ronin)",
+    "portuguese_br": "Ranger (substitui Ronin Prime)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 425,
+    "original": "\"- 主武器：XO-16\"",
+    "english": "- Primary: XO-16",
+    "portuguese_br": "- Primária: XO-16",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 426,
+    "original": "\"   高精度泰坦步枪\"",
+    "english": "   High-accuracy Titan rifle.",
+    "portuguese_br": "   Rifle de Titã de alta precisão.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 427,
+    "original": "\"- 防御技能：圆顶护罩\"",
+    "english": "- Defensive: Dome Shield",
+    "portuguese_br": "- Defesa: Escudo em Domo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 428,
+    "original": "\"   可以短暂阻隔所有伤害的护罩。开火、近战或冲刺将取消护罩，随时间逐渐衰减耐久\"",
+    "english": "   Briefly blocks all damage; firing, melee or dashing cancels it. Durability gradually decays.",
+    "portuguese_br": "   Bloqueia brevemente todo dano; disparar, ataque corpo a corpo ou impulso cancelam o escudo. Durabilidade diminui gradualmente.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 429,
+    "original": "\"- 战术技能：镭射绊线\"",
+    "english": "- Tactical: Laser Tripwire",
+    "portuguese_br": "- Tática: Fio Laser",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 430,
+    "original": "\"   部署三个一组的激光绊线，触发后产生爆炸\"",
+    "english": "   Deploys three laser tripwires that explode when triggered.",
+    "portuguese_br": "   Instala três fios laser que explodem ao serem acionados.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 431,
+    "original": "\"- 重火力：火焰波\"",
+    "english": "- Ordnance: Flame Wave",
+    "portuguese_br": "- Arremessável: Onda de Fogo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 432,
+    "original": "\"   使用大剑发射一轮火焰，造成伤害\"",
+    "english": "   Uses the sword to send a damaging wave of fire.",
+    "portuguese_br": "   Usa a espada para lançar uma onda de fogo que causa dano.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 433,
+    "original": "\"- 核心：冲刺核心\"",
+    "english": "- Core: Dash Core",
+    "portuguese_br": "- Núcleo: Núcleo de Impulso",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 434,
+    "original": "\"   启用期间大幅度增加冲刺回复速率\"",
+    "english": "   Greatly increases dash regeneration while active.",
+    "portuguese_br": "   Aumenta bastante a regeneração do impulso enquanto ativo.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 435,
+    "original": "\"野牛(替换至尊烈焰)\"",
+    "english": "Brute (replaces Prime Scorch)",
+    "portuguese_br": "Brute (substitui Scorch Prime)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 436,
+    "original": "\"- 无主武器，不可拾取武器\"",
+    "english": "- No primary weapon; cannot pick up weapons",
+    "portuguese_br": "- Sem arma primária; não pode pegar armas",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 437,
+    "original": "\"- 冲刺恢复速率大幅增加\"",
+    "english": "- Greatly increased dash regeneration",
+    "portuguese_br": "- Regeneração de impulso muito aumentada",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 438,
+    "original": "\"- 10%减伤\"",
+    "english": "- 10% damage reduction",
+    "portuguese_br": "- Redução de dano de 10%",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 439,
+    "original": "\"- 不受暴击伤害\"",
+    "english": "- Immune to critical damage",
+    "portuguese_br": "- Imune a dano crítico",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 440,
+    "original": "\"- 不可被处决\"",
+    "english": "- Cannot be executed",
+    "portuguese_br": "- Não pode sofrer execução",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 441,
+    "original": "\"- 近战：狂暴拳\"",
+    "english": "- Melee: Berserk Punch",
+    "portuguese_br": "- Corpo a Corpo: Soco Berserker",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 442,
+    "original": "\"   向攻击方向冲刺，造成近战伤害。不会被泰坦近战招架，不可处决泰坦。对毁灭状态的泰坦伤害增加\"",
+    "english": "   Dashes in attack direction and deals melee damage. Cannot be parried by Titan melee or execute Titans. Increased damage to doomed Titans.",
+    "portuguese_br": "   Avança na direção do ataque, causando dano corpo a corpo. Ataques corpo a corpo de Titãs não o apararam; não executa Titãs. Causa mais dano aos Titãs condenados.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 443,
+    "original": "\"- 防御技能：融化圆顶\"",
+    "english": "- Defensive: Melting Dome",
+    "portuguese_br": "- Defesa: Domo Derretente",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 444,
+    "original": "\"   可以短暂阻隔所有伤害的圆顶护罩。开火、近战或冲刺将取消护罩，护罩被取消或摧毁时恢复一次冲刺\"",
+    "english": "   Briefly blocks all damage. Firing, melee or dashing cancels it; restores one dash when cancelled or destroyed.",
+    "portuguese_br": "   Bloqueia brevemente todo dano. Disparo, ataque corpo a corpo ou impulso o cancela; restaura um impulso ao cancelar ou destruir.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 445,
+    "original": "\"- 战术技能：泰坦钩爪\"",
+    "english": "- Tactical: Titan Grapple",
+    "portuguese_br": "- Tática: Arpéu de Titã",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 446,
+    "original": "\"   拉动自身，或将敌对目标拉近并造成伤害。单次钩爪最多使用0.8s\"",
+    "english": "   Pulls the user or pulls an enemy closer and damages it. Each grapple lasts at most 0.8s.",
+    "portuguese_br": "   Puxa o usuário ou aproxima um inimigo e causa dano. Cada uso dura no máximo 0,8s.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 447,
+    "original": "\"- 重火力：双集束炸弹\"",
+    "english": "- Ordnance: Twin Cluster Bombs",
+    "portuguese_br": "- Arremessável: Bombas Duplas de Fragmentação",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 448,
+    "original": "\"   发射两枚集束炸弹，在接触后持续释出子雷造成伤害\"",
+    "english": "   Fires two cluster bombs that release damaging bomblets continuously on contact.",
+    "portuguese_br": "   Dispara duas bombas de fragmentação que liberam cargas menores ao contato continuamente.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 449,
+    "original": "\"- 核心：震地核心\"",
+    "english": "- Core: Ground Slam Core",
+    "portuguese_br": "- Núcleo: Núcleo de Impacto",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 450,
+    "original": "\"   向攻击方向快速冲刺，减免伤害并猛击地面，对周遭敌人造成大量穿盾伤害并造成眩晕\"",
+    "english": "   Rapidly dashes in the attack direction, reduces damage, and slams the ground, dealing heavy shield-piercing damage and stunning nearby enemies.",
+    "portuguese_br": "   Avança rapidamente na direção do ataque, reduz dano recebido e golpeia o chão, causando alto dano que atravessa escudos e atordoa inimigos próximos.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 451,
+    "original": "\"执政官(替换至尊离子)\"",
+    "english": "Archon (replaces Prime Ion)",
+    "portuguese_br": "Archon (substitui Ion Prime)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 452,
+    "original": "\"- 主武器：风暴发射器\"",
+    "english": "- Primary: Storm Launcher",
+    "portuguese_br": "- Primária: Lançador de Tempestade",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 453,
+    "original": "\"   发射一枚风暴球，在飞行过程中对范围内的敌人造成伤害，直击造成更多伤害\"",
+    "english": "   Fires a storm sphere dealing damage to enemies in range during flight, with higher damage on direct impact.",
+    "portuguese_br": "   Dispara uma esfera de tempestade que causa dano aos inimigos no alcance durante o voo, com mais dano em impacto direto.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 454,
+    "original": "\"- 防御技能：手持护盾\"",
+    "english": "- Defensive: Handheld Shield",
+    "portuguese_br": "- Defesa: Escudo de Mão",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 455,
+    "original": "\"   阻挡来袭的攻击，不会反射。每次举起会消耗一定充能，可在充能足够的任意时刻使用\"",
+    "english": "   Blocks incoming attacks without reflecting; each activation consumes charge. Available whenever sufficiently charged.",
+    "portuguese_br": "   Bloqueia ataques recebidos sem refletir; cada ativação consome carga. Pode ser usado com carga suficiente.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 456,
+    "original": "\"- 战术技能：电弧爆炸\"",
+    "english": "- Tactical: Arc Blast",
+    "portuguese_br": "- Tática: Explosão de Arco",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 457,
+    "original": "\"   发射一枚粘性电弧手榴弹，眩晕范围内的目标并大量伤害其护盾。对泰坦可造成致盲\"",
+    "english": "   Fires a sticky Arc Grenade that stuns nearby targets and heavily damages shields; can blind Titans.",
+    "portuguese_br": "   Dispara uma Granada de Arco adesiva que atordoa alvos próximos e causa grande dano aos escudos; pode cegar Titãs.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 458,
+    "original": "\"- 重火力：能量激光\"",
+    "english": "- Ordnance: Energy Laser",
+    "portuguese_br": "- Arremessável: Laser de Energia",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 459,
+    "original": "\"   发射一束伤害激光\"",
+    "english": "   Fires a damaging laser beam.",
+    "portuguese_br": "   Dispara um feixe laser que causa dano.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 460,
+    "original": "\"- 近战：泰坦拳\"",
+    "english": "- Melee: Titan Punch",
+    "portuguese_br": "- Corpo a Corpo: Soco de Titã",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 461,
+    "original": "\"- 核心：特斯拉核心\"",
+    "english": "- Core: Tesla Core",
+    "portuguese_br": "- Núcleo: Núcleo Tesla",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 462,
+    "original": "\"   强化风暴发射器，大幅增加其范围伤害，弹容加大，装填加快。自身附带电弧场，对附近的敌人造成眩晕\"",
+    "english": "   Upgrades the Storm Launcher: greatly increases area damage, magazine capacity and reload speed. Arc field stuns nearby enemies.",
+    "portuguese_br": "   Aprimora o Lançador de Tempestade: aumenta muito dano em área, capacidade e velocidade de recarga. Campo de arco atordoa inimigos próximos.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 463,
+    "original": "\"野兽(替换至尊北极星)\"",
+    "english": "Beast (replaces Prime Northstar)",
+    "portuguese_br": "Beast (substitui Northstar Prime)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 464,
+    "original": "\"- 主武器：四段火箭\"",
+    "english": "- Primary: Quad Rocket",
+    "portuguese_br": "- Primária: Quad Rocket",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 465,
+    "original": "\"   发射四枚旋转的火箭，瞄准状态下发射单枚直射火箭\"",
+    "english": "   Fires four rotating rockets; fires a single straight rocket while aiming.",
+    "portuguese_br": "   Dispara quatro foguetes giratórios; ao mirar, dispara um único foguete reto.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 466,
+    "original": "\"- 战术技能：悬浮\"",
+    "english": "- Tactical: Hover",
+    "portuguese_br": "- Tática: Pairar",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 467,
+    "original": "\"   短暂离开地面，躲避威胁或提供更多视野\"",
+    "english": "   Briefly leaves the ground to evade threats or gain visibility.",
+    "portuguese_br": "   Sai brevemente do chão para evitar ameaças ou obter melhor visão.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 468,
+    "original": "\"- 重火力：火箭弹群\"",
+    "english": "- Ordnance: Rocket Salvo",
+    "portuguese_br": "- Arremessável: Salva de Foguetes",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 469,
+    "original": "\"   发射一群无引导的火箭\"",
+    "english": "   Fires a group of unguided rockets.",
+    "portuguese_br": "   Dispara um grupo de foguetes não guiados.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 470,
+    "original": "\"- 核心：飞行核心\"",
+    "english": "- Core: Flight Core",
+    "portuguese_br": "- Núcleo: Núcleo de Voo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 471,
+    "original": "\"   离开地面并使用高伤害飞弹发射器攻击\"",
+    "english": "   Lifts off the ground and attacks with a high-damage missile launcher.",
+    "portuguese_br": "   Decola e ataca com lançador de mísseis de alto dano.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 472,
+    "original": "\"假BT SB-7274(替换边境帝王皮肤)\"",
+    "english": "Fake BT SB-7274 (replaces Frontier Monarch skin)",
+    "portuguese_br": "BT Falso SB-7274 (substitui skin Frontier Monarch)",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 473,
+    "original": "\"- 三组泰坦装备(略弱于常规装备)，使用数字键切换。暂不支持手柄切换装备\"",
+    "english": "- Three Titan loadouts (slightly weaker than normal); switch with numeric keys. Controllers not currently supported.",
+    "portuguese_br": "- Três conjuntos de Titã (ligeiramente mais fracos); troque com teclas numéricas. Controle ainda não suportado.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 474,
+    "original": "//\"- 隐身自动弹射(若不能弹射且进入了毁灭状态，持续流血)\", // we've reworked fakeBT, they can be executed by default",
+    "english": "\"- Automatic cloaked eject (if unable to eject and doomed, health decays)\", // we've reworked fakeBT, they can be executed by default",
+    "portuguese_br": "\"- Ejeção automática camuflada (se não puder ejetar e estiver condenado, perde vida)\", // BT falso retrabalhado; executável por padrão",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 475,
+    "original": "\"- 不可拾取武器\"",
+    "english": "- Cannot pick up weapons",
+    "portuguese_br": "- Não pode pegar armas",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 476,
+    "original": "\"- 不会掉落武器\"",
+    "english": "- Does not drop weapons",
+    "portuguese_br": "- Não derruba armas",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 477,
+    "original": "//\"- 不可被处决\", // we've reworked fakeBT, they can be executed by default",
+    "english": "\"- Cannot be executed\", // we've reworked fakeBT, they can be executed by default",
+    "portuguese_br": "\"- Não pode ser executado\", // BT falso retrabalhado; executável por padrão",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 478,
+    "original": "\"- 核心：爆发核心\"",
+    "english": "- Core: Burst Core",
+    "portuguese_br": "- Núcleo: Núcleo de Rajada",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 479,
+    "original": "\"   使用强化的电弧xo16连射，造成大量单体伤害\"",
+    "english": "   Uses upgraded Arc XO-16 rapid fire to deal heavy single-target damage.",
+    "portuguese_br": "   Usa rajadas do XO-16 de Arco aprimorado para causar alto dano a alvo único.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 480,
+    "original": "\"在死亡后可以\"",
+    "english": "After dying you can ",
+    "portuguese_br": "Após morrer você pode ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 481,
+    "original": "\"立刻选择复活\"",
+    "english": "respawn immediately",
+    "portuguese_br": "renascer imediatamente",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 482,
+    "original": "\"，也可\"",
+    "english": ", or ",
+    "portuguese_br": ", ou ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 483,
+    "original": "\"等待查看回放\"",
+    "english": "wait and watch the replay",
+    "portuguese_br": "esperar e assistir à repetição",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 484,
+    "original": "\"娱乐性质服务器，\"",
+    "english": "Casual server, ",
+    "portuguese_br": "Servidor casual, ",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 485,
+    "original": "\"请多多包容其余玩家，勿卖弱、嘲讽等\"",
+    "english": "please be considerate of others; no feigning weakness or taunting.",
+    "portuguese_br": "respeite os demais; não finja fraqueza nem provoque.",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 486,
+    "original": "\"鈎爪可以蓄力造成爆炸\"",
+    "english": "Grapple can be charged to cause an explosion.",
+    "portuguese_br": "Arpéu pode ser carregado para causar explosão.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 487,
+    "original": "\"人數不足，無法進行該模式\"",
+    "english": "Not enough players for this mode",
+    "portuguese_br": "Jogadores insuficientes para este modo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 488,
+    "original": "\"\\n下一輪模式為：\"",
+    "english": "\\nNext round mode: ",
+    "portuguese_br": "\\nModo da próxima rodada: ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 489,
+    "original": "\"\\n下一張地圖為：\"",
+    "english": "\\nNext map: ",
+    "portuguese_br": "\\nPróximo mapa: ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 490,
+    "original": "\"鉄馭對鉄馭\"",
+    "english": "Pilots vs Pilots",
+    "portuguese_br": "Pilotos contra Pilotos",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 491,
+    "original": "\"强化據點\"",
+    "english": "Amped Hardpoint",
+    "portuguese_br": "Ponto de Controle Amplificado",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 492,
+    "original": "\"奪旗\"",
+    "english": "Capture the Flag",
+    "portuguese_br": "Capture a Bandeira",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 493,
+    "original": "\"獵殺標記\"",
+    "english": "Marked for Death",
+    "portuguese_br": "Marcado para Morrer",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 494,
+    "original": "\"烈火戰場\"",
+    "english": "Live Fire",
+    "portuguese_br": "Fogo Vivo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 495,
+    "original": "\"混戰\"",
+    "english": "Free for All",
+    "portuguese_br": "Todos contra Todos",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 496,
+    "original": "\"殺戮之王\"",
+    "english": "Kill Leader",
+    "portuguese_br": "Líder de Eliminações",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 497,
+    "original": "\"天幕駭客\"",
+    "english": "Titan Brawl",
+    "portuguese_br": "Briga de Titãs",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 498,
+    "original": "\"采集機攻防\"",
+    "english": "Harvester Attack and Defense",
+    "portuguese_br": "Ataque e Defesa do Coletor",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 499,
+    "original": "\"未知模式\"",
+    "english": "Unknown mode",
+    "portuguese_br": "Modo desconhecido",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 500,
+    "original": "\"人數不足，無法進行該階段\"",
+    "english": "Not enough players for this phase",
+    "portuguese_br": "Jogadores insuficientes para esta fase",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 501,
+    "original": "\"消耗戰\"",
+    "english": "Attrition",
+    "portuguese_br": "Atrito",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 502,
+    "original": "\"競技奪旗\"",
+    "english": "Competitive Capture the Flag",
+    "portuguese_br": "Capture a Bandeira Competitivo",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 503,
+    "original": "\"泰坦殊死戰\"",
+    "english": "Last Titan Standing",
+    "portuguese_br": "Último Titã de Pé",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 504,
+    "original": "\"泰坦爭鬥\"",
+    "english": "Titan Brawl",
+    "portuguese_br": "Briga de Titãs",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 505,
+    "original": "\"賞金追緝\"",
+    "english": "Bounty Hunt",
+    "portuguese_br": "Caça à Recompensa",
+    "status": [
+      "per_player_marker"
+    ]
+  },
+  {
+    "id": 506,
+    "original": "\"长按'近战'切换装备类型, 长按'使用'切换主武器类型\"",
+    "english": "Hold Melee to switch equipment type; hold Use to switch primary weapon type.",
+    "portuguese_br": "Segure Corpo a Corpo para trocar o tipo de equipamento; segure Usar para trocar o tipo de arma primária.",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 507,
+    "original": "\"装备类型\\nMod战术技能\"",
+    "english": "Equipment type\\nModded tactical",
+    "portuguese_br": "Tipo de equipamento\\nTática modificada",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 508,
+    "original": "\"副手类型\\nMod重火力\"",
+    "english": "Secondary type\\nModded ordnance",
+    "portuguese_br": "Tipo de secundária\\nArremessável modificado",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 509,
+    "original": "\"副手类型\\nMod战术技能与Mod重火力\"",
+    "english": "Secondary type\\nModded tactical and ordnance",
+    "portuguese_br": "Tipo de secundária\\nTática e arremessável modificados",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 510,
+    "original": "\"副手类型\\n基础装备\"",
+    "english": "Secondary type\\nBase equipment",
+    "portuguese_br": "Tipo de secundária\\nEquipamento básico",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 511,
+    "original": "\"装备套组\\n装填投掷 或 Mod武器\\n(剩余弹药越多投掷效果越好)\"",
+    "english": "Loadout\\nReload throw or modded weapon\\n(More remaining ammo improves throw effect)",
+    "portuguese_br": "Conjunto\\nArremesso na recarga ou arma modificada\\n(Mais munição restante melhora o arremesso)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 512,
+    "original": "\"装备套组\\n基础武器\"",
+    "english": "Loadout\\nBase weapons",
+    "portuguese_br": "Conjunto\\nArmas básicas",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 513,
+    "original": "\"已关闭复活装备提示\\n长按'跳跃'重新打开\"",
+    "english": "Respawn equipment hints disabled\\nHold Jump to enable.",
+    "portuguese_br": "Dicas de equipamento ao renascer desativadas\\nSegure Pular para ativar.",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 514,
+    "original": "\"已启用复活装备提示\\n长按'跳跃'关闭\"",
+    "english": "Respawn equipment hints enabled\\nHold Jump to disable.",
+    "portuguese_br": "Dicas de equipamento ao renascer ativadas\\nSegure Pular para desativar.",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 515,
+    "original": "\"装备替换：\\n\"",
+    "english": "Equipment replacement:\\n",
+    "portuguese_br": "Substituição de equipamento:\\n",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 516,
+    "original": "\"\\n长按'近战'切换装备类型\\n长按'使用'切换至另一组装备\"",
+    "english": "\\nHold Melee to switch equipment type\\nHold Use to switch to another loadout",
+    "portuguese_br": "\\nSegure Corpo a Corpo para trocar tipo de equipamento\\nSegure Usar para trocar de conjunto",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 517,
+    "original": "// \\n长按'跳跃'关闭该提示",
+    "english": "\\nHold Jump to dismiss this hint",
+    "portuguese_br": "\\nSegure Pular para fechar esta dica",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 518,
+    "original": "\"CAR --> 粘弹投掷CAR\"",
+    "english": "CAR --> Sticky explosive throw CAR",
+    "portuguese_br": "CAR --> CAR de arremesso adesivo",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 519,
+    "original": "\"R-97 --> 短引信投掷R97\"",
+    "english": "R-97 --> Short-fuse throw R97",
+    "portuguese_br": "R-97 --> R97 de arremesso com pavio curto",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 520,
+    "original": "\"转换者冲锋枪 --> 破片投掷转换者\"",
+    "english": "Alternator --> Fragmentation throw Alternator",
+    "portuguese_br": "Alternator --> Alternator de arremesso fragmentado",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 521,
+    "original": "\"电能冲锋枪 --> 即爆投掷电能\"",
+    "english": "Volt --> Instant-detonation throw Volt",
+    "portuguese_br": "Volt --> Volt de arremesso instantâneo",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 522,
+    "original": "\"克莱博-AP狙击步枪 --> 护盾投掷克莱博\"",
+    "english": "Kraber-AP Sniper Rifle --> Shield-throw Kraber",
+    "portuguese_br": "Kraber-AP --> Kraber de arremesso de escudo",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 523,
+    "original": "\"长弓精确步枪 --> 爆炸克莱博\"",
+    "english": "Longbow DMR --> Explosive Kraber",
+    "portuguese_br": "Longbow DMR --> Kraber Explosiva",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 524,
+    "original": "\"D-2双击狙击步枪 --> 和平克莱博\"",
+    "english": "D-2 Double Take --> Peacekeeper Kraber",
+    "portuguese_br": "D-2 Double Take --> Kraber Peacekeeper",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 525,
+    "original": "\"专注轻机枪 --> 相位爆炸投掷专注\"",
+    "english": "Devotion --> Phase explosion throw Devotion",
+    "portuguese_br": "Devotion --> Devotion de arremesso explosivo de fase",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 526,
+    "original": "\"喷火轻机枪 --> 暴走轻机枪\"",
+    "english": "Spitfire --> Rampage LMG",
+    "portuguese_br": "Spitfire --> ML Rampage",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 527,
+    "original": "\"L-Star能量机枪 --> 卡顿子弹L-Star(右键释放)\"",
+    "english": "L-Star --> Lag rounds L-Star (right-click to release)",
+    "portuguese_br": "L-Star --> L-Star de projéteis com atraso (botão direito para liberar)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 528,
+    "original": "\"R-201卡宾枪 --> 火箭投掷R201\"",
+    "english": "R-201 Carbine --> Rocket-throw R201",
+    "portuguese_br": "Carabina R-201 --> R201 de arremesso de foguete",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 529,
+    "original": "\"R-101卡宾枪 --> 火箭投掷R101\"",
+    "english": "R-101 Carbine --> Rocket-throw R101",
+    "portuguese_br": "Carabina R-101 --> R101 de arremesso de foguete",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 530,
+    "original": "\"V-47平行步枪 --> 加速力场投掷平行\"",
+    "english": "V-47 Flatline --> Acceleration field throw Flatline",
+    "portuguese_br": "V-47 Flatline --> Flatline de arremesso de campo acelerador",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 531,
+    "original": "\"汗洛BF-R --> 火箭弹群汗洛\"",
+    "english": "Hemlok BF-R --> Rocket Salvo Hemlok",
+    "portuguese_br": "Hemlok BF-R --> Hemlok de Salva de Foguetes",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 532,
+    "original": "\"G2A5 --> 飞弹投掷G2\"",
+    "english": "G2A5 --> Missile-throw G2",
+    "portuguese_br": "G2A5 --> G2 de arremesso de mísseis",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 533,
+    "original": "\"能源炮-1 --> 地雷投掷能源炮\"",
+    "english": "EPG-1 --> Mine-throw EPG",
+    "portuguese_br": "EPG-1 --> EPG de arremesso de minas",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 534,
+    "original": "\"响尾蛇飞弹 --> 地雷投掷SMR\"",
+    "english": "Sidewinder SMR --> Mine-throw SMR",
+    "portuguese_br": "Sidewinder SMR --> SMR de arremesso de minas",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 535,
+    "original": "\"垒球榴弹枪 --> 粘性炸弹发射器(右键引爆)\"",
+    "english": "Softball --> Sticky Bomb Launcher (right-click to detonate)",
+    "portuguese_br": "Softball --> Lançador de Bombas Adesivas (botão direito para detonar)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 536,
+    "original": "\"EVA-8自动霰弹枪 --> 链爆投掷EVA-8\"",
+    "english": "EVA-8 Auto Shotgun --> Chain-explosion throw EVA-8",
+    "portuguese_br": "Escopeta Automática EVA-8 --> EVA-8 de arremesso explosivo em cadeia",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 537,
+    "original": "\"敖犬霰弹枪 --> 链爆投掷敖犬\"",
+    "english": "Mastiff Shotgun --> Chain-explosion throw Mastiff",
+    "portuguese_br": "Escopeta Mastiff --> Mastiff de arremesso explosivo em cadeia",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 538,
+    "original": "\"小帮手精英 --> 飞刀投掷小帮手\"",
+    "english": "Wingman Elite --> Throwing knife Wingman",
+    "portuguese_br": "Wingman Elite --> Wingman de arremesso de faca",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 539,
+    "original": "\"SA-3莫桑比克 --> 水怪投掷莫桑比克\"",
+    "english": "SA-3 Mozambique --> Nessie-throw Mozambique",
+    "portuguese_br": "SA-3 Mozambique --> Mozambique de arremesso de Nessie",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 540,
+    "original": "\"未替换，可能网络出现波动\"",
+    "english": "Not replaced; possible network fluctuation",
+    "portuguese_br": "Não substituído; possível instabilidade de rede",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 541,
+    "original": "\"隐身 --> 钩爪\"",
+    "english": "Cloak --> Grapple",
+    "portuguese_br": "Camuflagem --> Arpéu",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 542,
+    "original": "\"强化障壁 --> 枪盾\"",
+    "english": "Amped Wall --> Gun Shield",
+    "portuguese_br": "A-Wall --> Escudo de Arma",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 543,
+    "original": "\"兴奋剂 --> 破坏球\"",
+    "english": "Stim --> Wrecking Ball",
+    "portuguese_br": "Estimulante --> Bola de Demolição",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 544,
+    "original": "\"兴奋剂 --> 动力跳板\"",
+    "english": "Stim --> Jump Pad",
+    "portuguese_br": "Estimulante --> Plataforma de Salto",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 545,
+    "original": "\"钩爪 --> 喷气背包(按住奔跑时按下跳跃以使用)\"",
+    "english": "Grapple --> Jetpack (hold Sprint and press Jump)",
+    "portuguese_br": "Arpéu --> Mochila a Jato (segure Correr e pressione Pular)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 546,
+    "original": "\"钩爪 --> 滑索枪(需要对地图边角使用)\"",
+    "english": "Grapple --> Zipline Gun (use at map ledges)",
+    "portuguese_br": "Arpéu --> Arma de Tirolesa (use em bordas do mapa)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 547,
+    "original": "\"幻影铁驭 --> 死亡之铃\"",
+    "english": "Holo Pilot --> Death Bell",
+    "portuguese_br": "Piloto Holográfico --> Sino da Morte",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 548,
+    "original": "\"幻影铁驭 --> 幻影位移\"",
+    "english": "Holo Pilot --> Holo Shift",
+    "portuguese_br": "Piloto Holográfico --> Mudança Holográfica",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 549,
+    "original": "\"相位移动 --> 传送门\"",
+    "english": "Phase Shift --> Portal",
+    "portuguese_br": "Mudança de Fase --> Portal",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 550,
+    "original": "\"相位移动 --> 相位回溯\"",
+    "english": "Phase Shift --> Phase Recall",
+    "portuguese_br": "Mudança de Fase --> Retorno de Fase",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 551,
+    "original": "\"脉冲刀 --> 死亡标记\"",
+    "english": "Pulse Blade --> Death Mark",
+    "portuguese_br": "Lâmina de Pulso --> Marca da Morte",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 552,
+    "original": "\"强化障壁 --> 圆顶护罩\"",
+    "english": "Amped Wall --> Dome Shield",
+    "portuguese_br": "A-Wall --> Escudo em Domo",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 553,
+    "original": "\"隐身 --> 滑索枪(需要对地图边角使用)\"",
+    "english": "Cloak --> Zipline Gun (use at map ledges)",
+    "portuguese_br": "Camuflagem --> Arma de Tirolesa (use em bordas do mapa)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 554,
+    "original": "\"重力星 --> 反重力星\"",
+    "english": "Gravity Star --> Anti-gravity Star",
+    "portuguese_br": "Estrela Gravitacional --> Estrela Antigravitacional",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 555,
+    "original": "\"电子烟雾弹 --> 燃烧瓶\"",
+    "english": "Electric Smoke Grenade --> Molotov",
+    "portuguese_br": "Granada de Fumaça Elétrica --> Molotov",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 556,
+    "original": "\"电子烟雾弹 --> 毒气陷阱\"",
+    "english": "Electric Smoke Grenade --> Gas Trap",
+    "portuguese_br": "Granada de Fumaça Elétrica --> Armadilha de Gás",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 557,
+    "original": "\"重力星 --> 重力电梯\"",
+    "english": "Gravity Star --> Gravity Lift",
+    "portuguese_br": "Estrela Gravitacional --> Elevador Gravitacional",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 558,
+    "original": "\"飞火星 --> 火墙手雷\"",
+    "english": "Firestar --> Firewall Grenade",
+    "portuguese_br": "Estrela de Fogo --> Granada de Parede de Fogo",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 559,
+    "original": "\"飞火星 --> 铝热剂飞弹\"",
+    "english": "Firestar --> Thermite Missile",
+    "portuguese_br": "Estrela de Fogo --> Míssil de Termita",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 560,
+    "original": "\"炸药包 --> 电弧地雷\"",
+    "english": "Satchel --> Arc Mine",
+    "portuguese_br": "Carga Explosiva --> Mina de Arco",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 561,
+    "original": "\"破片手雷 --> 铁驭拌线\"",
+    "english": "Frag Grenade --> Pilot Tripwire",
+    "portuguese_br": "Granada de Fragmentação --> Fio de Armadilha de Piloto",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 562,
+    "original": "\"电弧手雷 --> 电弧陷阱\"",
+    "english": "Arc Grenade --> Arc Trap",
+    "portuguese_br": "Granada de Arco --> Armadilha de Arco",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 563,
+    "original": "\"电弧手雷 --> 击飞手雷(可对自己使用)\"",
+    "english": "Arc Grenade --> Knockback Grenade (can be used on yourself)",
+    "portuguese_br": "Granada de Arco --> Granada de Repulsão (pode usar em si mesmo)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 564,
+    "original": "\"射手飞弹 --> 遥控飞弹(保持瞄准以遥控)\"",
+    "english": "Archer Missile --> Remote-controlled Missile (hold aim to control)",
+    "portuguese_br": "Míssil Archer --> Míssil Teleguiado (segure mira para controlar)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 565,
+    "original": "\"射手飞弹 --> 火箭发射器\"",
+    "english": "Archer Missile --> Rocket Launcher",
+    "portuguese_br": "Míssil Archer --> Lançador de Foguetes",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 566,
+    "original": "\"磁能榴弹 --> 拌线部署器\"",
+    "english": "Mag Launcher --> Tripwire Deployer",
+    "portuguese_br": "Mag Launcher --> Instalador de Fio de Armadilha",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 567,
+    "original": "\"磁能榴弹 --> 引力榴弹(吸引向任何单位)\"",
+    "english": "Mag Launcher --> Gravity Grenade (attracts any unit)",
+    "portuguese_br": "Mag Launcher --> Granada Gravitacional (atrai qualquer unidade)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 568,
+    "original": "\"雷电炮 --> 烟雾发射器\"",
+    "english": "Thunderbolt --> Smoke Launcher",
+    "portuguese_br": "Thunderbolt --> Lançador de Fumaça",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 569,
+    "original": "\"瞬间登机 --> 广东蟑螂\\n不再能二段跳，但获得超强的攀爬能力\"",
+    "english": "Instant embark --> Guangdong Cockroach\\nNo double jump, but greatly enhanced climbing ability",
+    "portuguese_br": "Entrada Instantânea --> Barata de Guangdong\\nSem salto duplo, mas escalada muito aprimorada",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 570,
+    "original": "\"挂墙 --> 隐身挂墙\"",
+    "english": "Wallhang --> Cloaked Wallhang",
+    "portuguese_br": "Suspensão na Parede --> Suspensão Camuflada",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 571,
+    "original": "\"泰坦猎人 --> 隐身跑墙\"",
+    "english": "Titan Hunter --> Cloaked Wallrun",
+    "portuguese_br": "Caçador de Titãs --> Corrida Camuflada na Parede",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 572,
+    "original": "\"聖誕快樂\"",
+    "english": "Merry Christmas",
+    "portuguese_br": "Feliz Natal",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 573,
+    "original": "\"剩蛋快樂\"",
+    "english": "Merry Leftovermas",
+    "portuguese_br": "Feliz Natal das Sobras",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 574,
+    "original": "\"戰鬥拳擊\"",
+    "english": "Combat Boxing",
+    "portuguese_br": "Boxe de Combate",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 575,
+    "original": "\"按瞄准键 收回近战武器\"",
+    "english": "Press Aim to retract melee weapon",
+    "portuguese_br": "Pressione Mira para recolher arma corpo a corpo",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 576,
+    "original": "\"按住瞄准键 收回近战武器(不可攻击)\"",
+    "english": "Hold Aim to retract melee weapon (cannot attack)",
+    "portuguese_br": "Segure Mira para recolher arma corpo a corpo (não pode atacar)",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 577,
+    "original": "\"按住 %use% 提交旗幟卡\"",
+    "english": "Hold %use% to submit banner card",
+    "portuguese_br": "Segure %use% para entregar cartão de bandeira",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 578,
+    "original": "\"不在可用時期\"",
+    "english": "Not available at this time",
+    "portuguese_br": "Não disponível no momento",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 579,
+    "original": "\"沒有可用旗幟\"",
+    "english": "No available banners",
+    "portuguese_br": "Nenhuma bandeira disponível",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 580,
+    "original": "\"正在使用重生信標 [ \"",
+    "english": "Using respawn beacon [ ",
+    "portuguese_br": "Usando sinalizador de renascimento [ ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 581,
+    "original": "\"按下 %use% 撿起 \"",
+    "english": "Press %use% to pick up ",
+    "portuguese_br": "Pressione %use% para pegar ",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 582,
+    "original": "\" 的旗幟\"",
+    "english": "'s banner",
+    "portuguese_br": " e sua bandeira",
+    "status": [
+      "english_with_pt_catalog",
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 583,
+    "original": "\"回收了 \"",
+    "english": "Recovered ",
+    "portuguese_br": "Recuperou ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 584,
+    "original": "\"風暴核心\"",
+    "english": "Storm Core",
+    "portuguese_br": "Núcleo de Tempestade",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 585,
+    "original": "//RegisterWeaponDamageSource( \"mp_titanweapon_charge_ball\", \"充能電球\" )",
+    "english": "RegisterWeaponDamageSource( \"mp_titanweapon_charge_ball\", \"Charged electric sphere\" )",
+    "portuguese_br": "RegisterWeaponDamageSource( \"mp_titanweapon_charge_ball\", \"Esfera elétrica carregada\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 586,
+    "original": "\"電擊護盾\"",
+    "english": "Electric Shield",
+    "portuguese_br": "Escudo Elétrico",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 587,
+    "original": "\"特斯拉結點\"",
+    "english": "Tesla Node",
+    "portuguese_br": "Nó Tesla",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 588,
+    "original": "\"集束裝藥\"",
+    "english": "Cluster Charge",
+    "portuguese_br": "Carga de Fragmentação",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 589,
+    "original": "//SendHudMessage(weaponOwner, \"将弹药切换为小型集束炸弹\", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)",
+    "english": "SendHudMessage(weaponOwner, \"Switched ammo to small cluster bombs\", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)",
+    "portuguese_br": "SendHudMessage(weaponOwner, \"Munição alterada para pequenas bombas de fragmentação\", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 590,
+    "original": "\"彈幕核心\"",
+    "english": "Barrage Core",
+    "portuguese_br": "Núcleo de Barragem",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 591,
+    "original": "//RegisterWeaponDamageSource( \"mp_titanweapon_grenade_volley\", \"榴彈齊射\" )",
+    "english": "RegisterWeaponDamageSource( \"mp_titanweapon_grenade_volley\", \"Grenade Volley\" )",
+    "portuguese_br": "RegisterWeaponDamageSource( \"mp_titanweapon_grenade_volley\", \"Rajada de Granadas\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 592,
+    "original": "\"部署移动护盾\"",
+    "english": "Deploy Mobile Shield",
+    "portuguese_br": "Instalar Escudo Móvel",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 593,
+    "original": "\"扔出护盾无人机\"",
+    "english": "Throw shield drone",
+    "portuguese_br": "Lançar drone de escudo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 594,
+    "original": "\"部署圆顶护罩\"",
+    "english": "Deploy Dome Shield",
+    "portuguese_br": "Instalar Escudo em Domo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 595,
+    "original": "\"假死已失效! \"",
+    "english": "Feign death expired! ",
+    "portuguese_br": "Morte fingida expirada! ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 596,
+    "original": "\"激活假死: \\n下一次被击中所受伤害大幅减少, 并且留下一具假的尸体\"",
+    "english": "Activate Feign Death:\\nGreatly reduces damage from the next hit and leaves a fake corpse.",
+    "portuguese_br": "Ativar Morte Fingida:\\nReduz muito o dano do próximo impacto e deixa um cadáver falso.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 597,
+    "original": "//SendHudMessage(ownerPlayer, \"需要完全充满以使用幻影转移\", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)",
+    "english": "SendHudMessage(ownerPlayer, \"Fully charged required for Holo Shift\", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)",
+    "portuguese_br": "SendHudMessage(ownerPlayer, \"Carga completa necessária para Mudança Holográfica\", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 598,
+    "original": "//SendHudMessage(ownerPlayer, \"场内无自身幻影!\\n需要完全充满以使用幻影转移\", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)",
+    "english": "SendHudMessage(ownerPlayer, \"No active holopilot!\\nFully charged required for Holo Shift\", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)",
+    "portuguese_br": "SendHudMessage(ownerPlayer, \"Nenhum holograma ativo!\\nCarga completa necessária para Mudança Holográfica\", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 599,
+    "original": "\"未能正常启动，已回复充能\"",
+    "english": "Activation failed; charge restored",
+    "portuguese_br": "Falha na ativação; carga restaurada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 600,
+    "original": "\"秒内可进行相位回溯\"",
+    "english": " seconds to use Phase Recall",
+    "portuguese_br": " segundos para usar Retorno de Fase",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 601,
+    "original": "\"冲刺冷却完毕\"",
+    "english": "Dash cooldown finished",
+    "portuguese_br": "Recarga do impulso concluída",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 602,
+    "original": "\"正在架设传送门\"",
+    "english": "Constructing portal",
+    "portuguese_br": "Construindo portal",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 603,
+    "original": "\"需要完全充满以架设传送门\"",
+    "english": "Fully charged required to construct portal",
+    "portuguese_br": "Carga completa necessária para construir portal",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 604,
+    "original": "\"没有检测到传送门起点，已回复充能\"",
+    "english": "Portal start not detected; charge restored",
+    "portuguese_br": "Início do portal não detectado; carga restaurada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 605,
+    "original": "\"需要完全充满以放置传送门\"",
+    "english": "Fully charged required to place portal",
+    "portuguese_br": "Carga completa necessária para colocar portal",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 606,
+    "original": "\"传送门距离剩余：无限制\"",
+    "english": "Portal distance remaining: unlimited",
+    "portuguese_br": "Distância restante do portal: ilimitada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 607,
+    "original": "\"\\n按住开火以结束放置\"",
+    "english": "\\nHold Fire to finish placement",
+    "portuguese_br": "\\nSegure Disparar para concluir a colocação",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 608,
+    "original": "\"传送门距离剩余：\"",
+    "english": "Portal distance remaining: ",
+    "portuguese_br": "Distância restante do portal: ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 609,
+    "original": "\"传送门放置已取消\"",
+    "english": "Portal placement cancelled",
+    "portuguese_br": "Colocação do portal cancelada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 610,
+    "original": "\"传送门已放置!\"",
+    "english": "Portal placed!",
+    "portuguese_br": "Portal colocado!",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 611,
+    "original": "\"扔出跳板\"",
+    "english": "Throw jump pad",
+    "portuguese_br": "Lançar plataforma de salto",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 612,
+    "original": "\"扔出维修无人机\"",
+    "english": "Throw repair drone",
+    "portuguese_br": "Lançar drone de reparo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 613,
+    "original": "\"接觸地面以釋放無人機\"",
+    "english": "Touch the ground to deploy drone",
+    "portuguese_br": "Toque o chão para lançar drone",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 614,
+    "original": "\"扔出隐身无人机\"",
+    "english": "Throw cloak drone",
+    "portuguese_br": "Lançar drone de camuflagem",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 615,
+    "original": "\"扔出隐身力场\"",
+    "english": "Throw cloak field",
+    "portuguese_br": "Lançar campo de camuflagem",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 616,
+    "original": "\"死亡标记已结束\"",
+    "english": "Death Mark expired",
+    "portuguese_br": "Marca da Morte terminou",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 617,
+    "original": "\"激活死亡标记：\\n击中的敌人将被高亮\\n击杀玩家时高亮其附近所有玩家\"",
+    "english": "Activate Death Mark:\\nEnemies hit will be highlighted.\\nKilling a player highlights all nearby players.",
+    "portuguese_br": "Ativar Marca da Morte:\\nInimigos atingidos ficam destacados.\\nEliminar um jogador destaca os jogadores próximos.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 618,
+    "original": "\"无人机电子脉冲未冷却完毕\\n需要: \"",
+    "english": "Drone EMP not ready\\nRequired: ",
+    "portuguese_br": "PEM do drone ainda recarregando\\nNecessário: ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 619,
+    "original": "\"已创建个人炮台\"",
+    "english": "Personal turret created",
+    "portuguese_br": "Torreta pessoal criada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 620,
+    "original": "\"需要完全充满以使用滑索枪\"",
+    "english": "Fully charged required for Zipline Gun",
+    "portuguese_br": "Carga completa necessária para Arma de Tirolesa",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 621,
+    "original": "\"成功部署滑索\"",
+    "english": "Zipline deployed successfully",
+    "portuguese_br": "Tirolesa instalada com sucesso",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 622,
+    "original": "\"滑索部署失败，充能返还\"",
+    "english": "Zipline deployment failed; charge restored",
+    "portuguese_br": "Falha ao instalar tirolesa; carga restaurada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 623,
+    "original": "\"滑索已放置\"",
+    "english": "Zipline placed",
+    "portuguese_br": "Tirolesa instalada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 624,
+    "original": "\"滑索放置已取消\"",
+    "english": "Zipline placement cancelled",
+    "portuguese_br": "Colocação da tirolesa cancelada",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 625,
+    "original": "\"\\n(按下 瞄准 取消放置)\"",
+    "english": "\\n(Press Aim to cancel placement)",
+    "portuguese_br": "\\n(Pressione Mira para cancelar)",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 626,
+    "original": "\"滑索位置：可用(按住开火放置)\"",
+    "english": "Zipline location: valid (hold Fire to place)",
+    "portuguese_br": "Local de tirolesa: válido (segure Disparar para colocar)",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 627,
+    "original": "\"滑索位置：不可用\"",
+    "english": "Zipline location: invalid",
+    "portuguese_br": "Local de tirolesa: inválido",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 628,
+    "original": "\"滑索位置：不可用(过近)\"",
+    "english": "Zipline location: invalid (too close)",
+    "portuguese_br": "Local de tirolesa: inválido (perto demais)",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 629,
+    "original": "\"滑索位置：不可用(过远)\"",
+    "english": "Zipline location: invalid (too far)",
+    "portuguese_br": "Local de tirolesa: inválido (longe demais)",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 630,
+    "original": "\"接触地面以放置滑索\"",
+    "english": "Touch the ground to place zipline",
+    "portuguese_br": "Toque o chão para colocar a tirolesa",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 631,
+    "original": "\"狂暴核心\"",
+    "english": "Berserk Core",
+    "portuguese_br": "Núcleo Berserker",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 632,
+    "original": "\"震地核心\"",
+    "english": "Ground Slam Core",
+    "portuguese_br": "Núcleo de Impacto",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 633,
+    "original": "\"特斯拉發射器\"",
+    "english": "Tesla Launcher",
+    "portuguese_br": "Lançador Tesla",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 634,
+    "original": "\"特斯拉電弧\"",
+    "english": "Tesla Arc",
+    "portuguese_br": "Arco Tesla",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 635,
+    "original": "\"聚能砲\"",
+    "english": "Charge Cannon",
+    "portuguese_br": "Canhão de Carga",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 636,
+    "original": "\"火焰波\"",
+    "english": "Flame Wave",
+    "portuguese_br": "Onda de Fogo",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 637,
+    "original": "\"風暴發射器\"",
+    "english": "Storm Launcher",
+    "portuguese_br": "Lançador de Tempestade",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 638,
+    "original": "\"暈眩衝擊\"",
+    "english": "Stun Impact",
+    "portuguese_br": "Impacto Atordoante",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 639,
+    "original": "\"電弧星\"",
+    "english": "Arc Star",
+    "portuguese_br": "Estrela de Arco",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 640,
+    "original": "\"小尼斯水怪\"",
+    "english": "Small Nessie",
+    "portuguese_br": "Nessie Pequena",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 641,
+    "original": "\"投出破坏球\"",
+    "english": "Throw Wrecking Ball",
+    "portuguese_br": "Lançar Bola de Demolição",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 642,
+    "original": "\"进入蓄力状态\\n按下近战拉近准星处敌人\"",
+    "english": "Charging mode\\nPress Melee to pull the enemy in your crosshairs closer.",
+    "portuguese_br": "Modo de carregamento\\nPressione Corpo a Corpo para puxar o inimigo na mira.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 643,
+    "original": "\"退出蓄力\"",
+    "english": "Exit charging",
+    "portuguese_br": "Sair do carregamento",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 644,
+    "original": "//Chat_ServerPrivateMessage( player, \"目标不可用\", false )",
+    "english": "Chat_ServerPrivateMessage( player, \"Target unavailable\", false )",
+    "portuguese_br": "Chat_ServerPrivateMessage( player, \"Alvo indisponível\", false )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 645,
+    "original": "//Chat_ServerPrivateMessage( player, \"不可用的类型, 目标为: \" + traceResult.hitEnt.GetClassName(), false )",
+    "english": "Chat_ServerPrivateMessage( player, \"Invalid type, target: \" + traceResult.hitEnt.GetClassName(), false )",
+    "portuguese_br": "Chat_ServerPrivateMessage( player, \"Tipo inválido, alvo: \" + traceResult.hitEnt.GetClassName(), false )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 646,
+    "original": "//Chat_ServerPrivateMessage( player, \"该物体拥有主人\", false )",
+    "english": "Chat_ServerPrivateMessage( player, \"This object has an owner\", false )",
+    "portuguese_br": "Chat_ServerPrivateMessage( player, \"Este objeto possui dono\", false )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 647,
+    "original": "//Chat_ServerPrivateMessage( player, \"已有一人在控制该物体\", false )",
+    "english": "Chat_ServerPrivateMessage( player, \"Someone is already controlling this object\", false )",
+    "portuguese_br": "Chat_ServerPrivateMessage( player, \"Alguém já controla este objeto\", false )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 648,
+    "original": "//RegisterWeaponDamageSource( \"farewell_cruel_world\", \"世界再見\" )",
+    "english": "RegisterWeaponDamageSource( \"farewell_cruel_world\", \"Farewell, Cruel World\" )",
+    "portuguese_br": "RegisterWeaponDamageSource( \"farewell_cruel_world\", \"Adeus, Mundo Cruel\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 649,
+    "original": "\"按住 %use% 以撿起\"",
+    "english": "Hold %use% to pick up",
+    "portuguese_br": "Segure %use% para pegar",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 650,
+    "original": "\"按下 %use% 以撿起\"",
+    "english": "Press %use% to pick up",
+    "portuguese_br": "Pressione %use% para pegar",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 651,
+    "original": "//weapon.SetUsePrompts( \"按住 %use% 以獲取武器\", \"按下 %use% 獲取武器\" )",
+    "english": "weapon.SetUsePrompts( \"Hold %use% to obtain weapon\", \"Press %use% to obtain weapon\" )",
+    "portuguese_br": "weapon.SetUsePrompts( \"Segure %use% para obter arma\", \"Pressione %use% para obter arma\" )",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 652,
+    "original": "// 初值赋为空，如果传入的泰坦是玩家且通过下方的检查没能获得soul实体，不执行回盾",
+    "english": "Initially null. If the given Titan is a player and the following checks cannot obtain a soul entity, do not restore shields.",
+    "portuguese_br": "Inicialmente nulo. Se o Titã informado for jogador e as verificações seguintes não encontrarem a entidade soul, não recupere escudos.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 653,
+    "original": "// 如果传入的是玩家",
+    "english": "If the input is a player",
+    "portuguese_br": "Se a entrada for um jogador",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 654,
+    "original": "// 但这个玩家并不是泰坦",
+    "english": "But this player is not a Titan",
+    "portuguese_br": "Mas este jogador não é um Titã",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 655,
+    "original": "// 尝试获取该玩家的自动泰坦",
+    "english": "Try to get the player's Auto-Titan",
+    "portuguese_br": "Tente obter o Titã automático do jogador",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 656,
+    "original": "// 如果自动泰坦可用",
+    "english": "If the Auto-Titan is available",
+    "portuguese_br": "Se o Titã automático estiver disponível",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 657,
+    "original": "// 获取该自动泰坦的soul实体",
+    "english": "Get the Auto-Titan's soul entity",
+    "portuguese_br": "Obtenha a entidade soul do Titã automático",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 658,
+    "original": "// 玩家已经是泰坦",
+    "english": "Player is already a Titan",
+    "portuguese_br": "O jogador já é um Titã",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 659,
+    "original": "// 若为npc泰坦",
+    "english": "If an NPC Titan",
+    "portuguese_br": "Se for um Titã NPC",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 660,
+    "original": "// 防崩溃，仅在soul不为null的时候尝试再次启用回盾",
+    "english": "Crash prevention: only try to enable shield regeneration again if soul is not null.",
+    "portuguese_br": "Prevenção de travamento: tente reativar a regeneração do escudo somente se soul não for nulo.",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 661,
+    "original": "\"我是傻逼\"",
+    "english": "I'm an idiot",
+    "portuguese_br": "Sou um idiota",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 662,
+    "original": "\"傻逼是我\"",
+    "english": "The idiot is me",
+    "portuguese_br": "O idiota sou eu",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 663,
+    "original": "\"遭受攻擊！距離過載剩餘 \"",
+    "english": "Under attack! Time until overload: ",
+    "portuguese_br": "Sob ataque! Tempo até sobrecarga: ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 664,
+    "original": "\"同時按住 開火+開鏡 以進行過載\"",
+    "english": "Hold Fire and Aim simultaneously to overload",
+    "portuguese_br": "Segure Disparar e Mira ao mesmo tempo para sobrecarregar",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 665,
+    "original": "\"该tick没有有效输入\"",
+    "english": "No valid input on this tick",
+    "portuguese_br": "Nenhuma entrada válida neste tick",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 666,
+    "original": "\"推测输入方式: 键盘, 输入方向: 右前 ↗\"",
+    "english": "Estimated input: keyboard, direction: forward-right ↗",
+    "portuguese_br": "Entrada estimada: teclado, direção: frente-direita ↗",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 667,
+    "original": "\"推测输入方式: 键盘, 输入方向: 左前 ↖\"",
+    "english": "Estimated input: keyboard, direction: forward-left ↖",
+    "portuguese_br": "Entrada estimada: teclado, direção: frente-esquerda ↖",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 668,
+    "original": "\"推测输入方式: 键盘, 输入方向: 右后 ↘\"",
+    "english": "Estimated input: keyboard, direction: back-right ↘",
+    "portuguese_br": "Entrada estimada: teclado, direção: trás-direita ↘",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 669,
+    "original": "\"推测输入方式: 键盘, 输入方向: 左后 ↙\"",
+    "english": "Estimated input: keyboard, direction: back-left ↙",
+    "portuguese_br": "Entrada estimada: teclado, direção: trás-esquerda ↙",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 670,
+    "original": "\"推测输入方式: 键盘, 输入方向: 向前 ↑\"",
+    "english": "Estimated input: keyboard, direction: forward ↑",
+    "portuguese_br": "Entrada estimada: teclado, direção: frente ↑",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 671,
+    "original": "\"推测输入方式: 键盘, 输入方向: 向后 ↓\"",
+    "english": "Estimated input: keyboard, direction: backward ↓",
+    "portuguese_br": "Entrada estimada: teclado, direção: trás ↓",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 672,
+    "original": "\"推测输入方式: 键盘, 输入方向: 向右 →\"",
+    "english": "Estimated input: keyboard, direction: right →",
+    "portuguese_br": "Entrada estimada: teclado, direção: direita →",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 673,
+    "original": "\"推测输入方式: 键盘, 输入方向: 向左 ←\"",
+    "english": "Estimated input: keyboard, direction: left ←",
+    "portuguese_br": "Entrada estimada: teclado, direção: esquerda ←",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 674,
+    "original": "\"推测输入方式: 手柄, 输入角度: \"",
+    "english": "Estimated input: controller, input angle: ",
+    "portuguese_br": "Entrada estimada: controle, ângulo: ",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 675,
+    "original": "\"未持有电池, 尝试使用强化卡...\"",
+    "english": "No battery held. Trying to use Boost...",
+    "portuguese_br": "Sem bateria. Tentando usar Impulso...",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 676,
+    "original": "\"获取电池失败!\"",
+    "english": "Failed to obtain battery!",
+    "portuguese_br": "Falha ao obter bateria!",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 677,
+    "original": "\"未持有电池\"",
+    "english": "No battery held",
+    "portuguese_br": "Sem bateria",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 678,
+    "original": "\"护盾已满\"",
+    "english": "Shield full",
+    "portuguese_br": "Escudo cheio",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 679,
+    "original": "\"取消使用护盾电池\"",
+    "english": "Shield battery use cancelled",
+    "portuguese_br": "Uso da bateria de escudo cancelado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 680,
+    "original": "\"正在取出护盾电池\\n(按下开火以取消)\"",
+    "english": "Taking out shield battery\\n(Press Fire to cancel)",
+    "portuguese_br": "Retirando bateria de escudo\\n(Pressione Disparar para cancelar)",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 681,
+    "original": "\"正在使用强力护盾电池 [ \"",
+    "english": "Using powerful shield battery [ ",
+    "portuguese_br": "Usando bateria de escudo potente [ ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 682,
+    "original": "\" ]\\n(按下开火以取消)\"",
+    "english": " ]\\n(Press Fire to cancel)",
+    "portuguese_br": " ]\\n(Pressione Disparar para cancelar)",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 683,
+    "original": "\"正在使用护盾电池 [ \"",
+    "english": "Using shield battery [ ",
+    "portuguese_br": "Usando bateria de escudo [ ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 684,
+    "original": "\"已回复\"",
+    "english": "Restored ",
+    "portuguese_br": "Restaurou ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 685,
+    "original": "\"点护盾! \"",
+    "english": " shield points! ",
+    "portuguese_br": " pontos de escudo! ",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 686,
+    "original": "\"按下 近戰 拔取電池\"",
+    "english": "Press Melee to remove battery",
+    "portuguese_br": "Pressione Corpo a Corpo para retirar bateria",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 687,
+    "original": "\"可直接攻擊電池倉，或按下 近戰 投擲手雷\"",
+    "english": "Attack battery compartment directly, or press Melee to throw a grenade.",
+    "portuguese_br": "Ataque diretamente o compartimento de bateria ou pressione Corpo a Corpo para lançar granada.",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 688,
+    "original": "\"按下 使用/登機 安裝電池\"",
+    "english": "Press Use/Embark to install battery",
+    "portuguese_br": "Pressione Usar/Embarcar para instalar bateria",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 689,
+    "original": "\"野牛重拳\"",
+    "english": "Brute Punch",
+    "portuguese_br": "Soco do Brute",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 690,
+    "original": "\"已啓用SB-7274機體，數字鍵可切換裝備組\\n取消\\\"邊境帝王\\\"戰鬥塗裝以使用原版帝王\"",
+    "english": "SB-7274 chassis enabled; use number keys to switch loadouts.\\nRemove the \\\"Frontier Monarch\\\" warpaint to use the original Monarch.",
+    "portuguese_br": "Chassi SB-7274 ativado; use teclas numéricas para trocar conjunto.\\nRemova a pintura \\\"Frontier Monarch\\\" para usar Monarch original.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 691,
+    "original": "//SendHudMessage(player, \"已启用SB-7274装备\\n帝王被动将修改皮肤及处决动画\\n取消\\\"边境帝王\\\"战绘以使用原版帝王\",  -1, 0.2, 200, 200, 225, 255, 0.15, 12, 1);",
+    "english": "SendHudMessage(player, \"SB-7274 equipped\\nMonarch passive modifies skin and execution animation\\nRemove \\\"Frontier Monarch\\\" warpaint to use original Monarch\",  -1, 0.2, 200, 200, 225, 255, 0.15, 12, 1);",
+    "portuguese_br": "SendHudMessage(player, \"SB-7274 equipado\\nPassiva de Monarch muda skin e animação de execução\\nRemova a pintura \\\"Frontier Monarch\\\" para usar Monarch original\",  -1, 0.2, 200, 200, 225, 255, 0.15, 12, 1);",
+    "status": [
+      "bilingual_comment"
+    ]
+  },
+  {
+    "id": 692,
+    "original": "\"切換至遠征泰坦技能組\"",
+    "english": "Switched to Expedition Titan loadout",
+    "portuguese_br": "Conjunto Titã Expedition selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 693,
+    "original": "\"切換至擲彈兵泰坦技能組\"",
+    "english": "Switched to Grenadier Titan loadout",
+    "portuguese_br": "Conjunto Titã Granadeiro selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 694,
+    "original": "\"切換至野獸泰坦技能組\"",
+    "english": "Switched to Beast Titan loadout",
+    "portuguese_br": "Conjunto Titã Beast selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 695,
+    "original": "\"已啓用天圖泰坦裝備，取消至尊泰坦以使用原版強力\"",
+    "english": "Atlas Titan equipped; disable Prime Titan to use original Tone.",
+    "portuguese_br": "Atlas equipado; desative Titã Prime para usar Tone original.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 696,
+    "original": "\"已啓用巨妖泰坦裝備，取消至尊泰坦以使用原版軍團\"",
+    "english": "Kraken Titan equipped; disable Prime Titan to use original Legion.",
+    "portuguese_br": "Kraken equipado; desative Titã Prime para usar Legion original.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 697,
+    "original": "\"已啓用游俠泰坦裝備，取消至尊泰坦以使用原版浪人\"",
+    "english": "Ranger Titan equipped; disable Prime Titan to use original Ronin.",
+    "portuguese_br": "Ranger equipado; desative Titã Prime para usar Ronin original.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 698,
+    "original": "\"已啓用野牛泰坦裝備，取消至尊泰坦以使用原版烈焰\"",
+    "english": "Brute Titan equipped; disable Prime Titan to use original Scorch.",
+    "portuguese_br": "Brute equipado; desative Titã Prime para usar Scorch original.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 699,
+    "original": "\"已啓用執政官泰坦裝備，取消至尊泰坦以使用原版離子\"",
+    "english": "Archon Titan equipped; disable Prime Titan to use original Ion.",
+    "portuguese_br": "Archon equipado; desative Titã Prime para usar Ion original.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 700,
+    "original": "\"已啓用野獸泰坦裝備，取消至尊泰坦以使用原版北極星\"",
+    "english": "Beast Titan equipped; disable Prime Titan to use original Northstar.",
+    "portuguese_br": "Beast equipado; desative Titã Prime para usar Northstar original.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 701,
+    "original": "\"已啓用野獸四號泰坦裝備，取消至尊泰坦以使用原版北極星\"",
+    "english": "Beast IV Titan equipped; disable Prime Titan to use original Northstar.",
+    "portuguese_br": "Beast IV equipado; desative Titã Prime para usar Northstar original.",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 702,
+    "original": "\"核心啓用期間不可更換裝備\"",
+    "english": "Cannot change loadout while core is active",
+    "portuguese_br": "Não é possível trocar equipamento com núcleo ativo",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 703,
+    "original": "\"更換至 離子 泰坦技能組\"",
+    "english": "Switched to Ion Titan loadout",
+    "portuguese_br": "Conjunto de Titã Ion selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 704,
+    "original": "\"更換至 強力 泰坦技能組\"",
+    "english": "Switched to Tone Titan loadout",
+    "portuguese_br": "Conjunto de Titã Tone selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 705,
+    "original": "\"更換至 天圖 泰坦技能組\"",
+    "english": "Switched to Atlas Titan loadout",
+    "portuguese_br": "Conjunto de Titã Atlas selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 706,
+    "original": "\"更換至 浪人 泰坦技能組\"",
+    "english": "Switched to Ronin Titan loadout",
+    "portuguese_br": "Conjunto de Titã Ronin selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 707,
+    "original": "\"更換至 北極星 泰坦技能組\"",
+    "english": "Switched to Northstar Titan loadout",
+    "portuguese_br": "Conjunto de Titã Northstar selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 708,
+    "original": "\"更換至 游俠 泰坦技能組\"",
+    "english": "Switched to Ranger Titan loadout",
+    "portuguese_br": "Conjunto de Titã Ranger selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 709,
+    "original": "\"更換至 烈焰 泰坦技能組\"",
+    "english": "Switched to Scorch Titan loadout",
+    "portuguese_br": "Conjunto de Titã Scorch selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 710,
+    "original": "\"更換至 軍團 泰坦技能組\"",
+    "english": "Switched to Legion Titan loadout",
+    "portuguese_br": "Conjunto de Titã Legion selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 711,
+    "original": "\"更換至 巨妖 泰坦技能組\"",
+    "english": "Switched to Kraken Titan loadout",
+    "portuguese_br": "Conjunto de Titã Kraken selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 712,
+    "original": "\"更換至 野牛 泰坦技能組\"",
+    "english": "Switched to Brute Titan loadout",
+    "portuguese_br": "Conjunto de Titã Brute selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 713,
+    "original": "\"更換至 帝王 泰坦技能組\"",
+    "english": "Switched to Monarch Titan loadout",
+    "portuguese_br": "Conjunto de Titã Monarch selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 714,
+    "original": "\"更換至 執政官 泰坦技能組\"",
+    "english": "Switched to Archon Titan loadout",
+    "portuguese_br": "Conjunto de Titã Archon selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 715,
+    "original": "\"更換至 野獸 泰坦技能組\"",
+    "english": "Switched to Beast Titan loadout",
+    "portuguese_br": "Conjunto de Titã Beast selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 716,
+    "original": "\"更換至 野獸四號 泰坦技能組\"",
+    "english": "Switched to Beast IV Titan loadout",
+    "portuguese_br": "Conjunto de Titã Beast IV selecionado",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 717,
+    "original": "\"離子 技能組\"",
+    "english": "Ion Loadout",
+    "portuguese_br": "Conjunto Ion",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 718,
+    "original": "\"【纏結能量】\"",
+    "english": "[Entangled Energy]",
+    "portuguese_br": "[Energia Entrelaçada]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 719,
+    "original": "\"【零點絆線】\"",
+    "english": "[Zero-Point Tripwire]",
+    "portuguese_br": "[Fio de Ponto Zero]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 720,
+    "original": "\"【漩渦擴大器】\"",
+    "english": "[Vortex Amplifier]",
+    "portuguese_br": "[Amplificador de Vórtice]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 721,
+    "original": "\"【大型火砲】\"",
+    "english": "[Grand Cannon]",
+    "portuguese_br": "[Canhão Grande]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 722,
+    "original": "\"【折射鏡片】\"",
+    "english": "[Refraction Lens]",
+    "portuguese_br": "[Lente de Refração]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 723,
+    "original": "\"強力 技能組\"",
+    "english": "Tone Loadout",
+    "portuguese_br": "Conjunto Tone",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 724,
+    "original": "\"【強化追蹤彈藥】\"",
+    "english": "[Enhanced Tracker Rounds]",
+    "portuguese_br": "[Projéteis Rastreadores Aprimorados]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 725,
+    "original": "\"【強化粒子障壁】\"",
+    "english": "[Reinforced Particle Wall]",
+    "portuguese_br": "[Parede de Partículas Reforçada]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 726,
+    "original": "\"【脈衝回波】\"",
+    "english": "[Pulse-Echo]",
+    "portuguese_br": "[Eco de Pulso]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 727,
+    "original": "\"【連發填充器】\"",
+    "english": "[Burst Loader]",
+    "portuguese_br": "[Carregador de Rajada]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 728,
+    "original": "\"天圖 技能組\"",
+    "english": "Atlas Loadout",
+    "portuguese_br": "Conjunto Atlas",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 729,
+    "original": "\"浪人 技能組\"",
+    "english": "Ronin Loadout",
+    "portuguese_br": "Conjunto Ronin",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 730,
+    "original": "\"【彈跳彈藥】\"",
+    "english": "[Ricochet Rounds]",
+    "portuguese_br": "[Projéteis Ricocheteantes]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 731,
+    "original": "\"【雷暴】\"",
+    "english": "[Thunderstorm]",
+    "portuguese_br": "[Tempestade Elétrica]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 732,
+    "original": "\"【瞬間反應】\"",
+    "english": "[Temporal Anomaly]",
+    "portuguese_br": "[Anomalia Temporal]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 733,
+    "original": "\"【高地戰士】\"",
+    "english": "[Highlander]",
+    "portuguese_br": "[Highlander]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 734,
+    "original": "\"【時間異常】\"",
+    "english": "[Temporal Anomaly]",
+    "portuguese_br": "[Anomalia Temporal]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 735,
+    "original": "\"北極星 技能組\"",
+    "english": "Northstar Loadout",
+    "portuguese_br": "Conjunto Northstar",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 736,
+    "original": "\"【穿刺射擊】\"",
+    "english": "[Piercing Shot]",
+    "portuguese_br": "[Disparo Perfurante]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 737,
+    "original": "\"【強化負載重量】\"",
+    "english": "[Enhanced Payload]",
+    "portuguese_br": "[Carga Aprimorada]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 738,
+    "original": "\"【雙重陷阱】\"",
+    "english": "[Twin Traps]",
+    "portuguese_br": "[Armadilhas Duplas]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 739,
+    "original": "\"【毒蛇推進器】\"",
+    "english": "[Viper Thrusters]",
+    "portuguese_br": "[Propulsores Viper]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 740,
+    "original": "\"【威脅光鏡】\"",
+    "english": "[Threat Optics]",
+    "portuguese_br": "[Óptica de Ameaças]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 741,
+    "original": "\"游俠 技能組\"",
+    "english": "Ranger Loadout",
+    "portuguese_br": "Conjunto Ranger",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 742,
+    "original": "\"烈焰 技能組\"",
+    "english": "Scorch Loadout",
+    "portuguese_br": "Conjunto Scorch",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 743,
+    "original": "\"【野火投射器】\"",
+    "english": "[Wildfire Launcher]",
+    "portuguese_br": "[Lançador de Fogo Selvagem]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 744,
+    "original": "\"【回火加工武裝】\"",
+    "english": "[Tempered Plating]",
+    "portuguese_br": "[Blindagem Temperada]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 745,
+    "original": "\"【煉獄護罩】\"",
+    "english": "[Inferno Shield]",
+    "portuguese_br": "[Escudo Infernal]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 746,
+    "original": "\"【增強火力】\"",
+    "english": "[Fuel for the Fire]",
+    "portuguese_br": "[Combustível para o Fogo]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 747,
+    "original": "\"【一片焦土】\"",
+    "english": "[Scorched Earth]",
+    "portuguese_br": "[Terra Arrasada]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 748,
+    "original": "\"軍團 技能組\"",
+    "english": "Legion Loadout",
+    "portuguese_br": "Conjunto Legion",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 749,
+    "original": "\"【強化彈藥容量】\"",
+    "english": "[Enhanced Ammo Capacity]",
+    "portuguese_br": "[Capacidade de Munição Aprimorada]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 750,
+    "original": "\"【感測器陣列】\"",
+    "english": "[Sensor Array]",
+    "portuguese_br": "[Conjunto de Sensores]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 751,
+    "original": "\"【堡壘】\"",
+    "english": "[Bulwark]",
+    "portuguese_br": "[Baluarte]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 752,
+    "original": "\"【輕合金】\"",
+    "english": "[Lightweight Alloys]",
+    "portuguese_br": "[Ligas Leves]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 753,
+    "original": "\"【隱藏部件】\"",
+    "english": "[Hidden Compartment]",
+    "portuguese_br": "[Compartimento Oculto]",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 754,
+    "original": "\"巨妖 技能組\"",
+    "english": "Kraken Loadout",
+    "portuguese_br": "Conjunto Kraken",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 755,
+    "original": "\"三連環榴彈【滾動彈藥】\"",
+    "english": "Triple Grenade Launcher [Rolling Ammo]",
+    "portuguese_br": "Lançador Triplo de Granadas [Munição Rolante]",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 756,
+    "original": "\"三連環榴彈【液壓驅動】\"",
+    "english": "Triple Grenade Launcher [Hydraulic Drive]",
+    "portuguese_br": "Lançador Triplo de Granadas [Acionamento Hidráulico]",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 757,
+    "original": "\"三連環榴彈【地雷區】\"",
+    "english": "Triple Grenade Launcher [Minefield]",
+    "portuguese_br": "Lançador Triplo de Granadas [Campo Minado]",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 758,
+    "original": "\"三連環榴彈\"",
+    "english": "Triple Grenade Launcher",
+    "portuguese_br": "Lançador Triplo de Granadas",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 759,
+    "original": "\"野牛 技能組\"",
+    "english": "Brute Loadout",
+    "portuguese_br": "Conjunto Brute",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 760,
+    "original": "\"防護罩放大器\"",
+    "english": "Shield Amplifier",
+    "portuguese_br": "Amplificador de Escudo",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 761,
+    "original": "\"能量盜取\"",
+    "english": "Energy Thief",
+    "portuguese_br": "Ladrão de Energia",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 762,
+    "original": "\"疾速武裝\"",
+    "english": "Rapid Rearm",
+    "portuguese_br": "Rearme Rápido",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 763,
+    "original": "\"適者生存\"",
+    "english": "Survival of the Fittest",
+    "portuguese_br": "Sobrevivência do Mais Apto",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 764,
+    "original": "\"電弧彈藥\"",
+    "english": "Arc Rounds",
+    "portuguese_br": "Munição de Arco",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 765,
+    "original": "\"能量轉換\"",
+    "english": "Energy Transfer",
+    "portuguese_br": "Transferência de Energia",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 766,
+    "original": "\"飛彈架\"",
+    "english": "Missile Racks",
+    "portuguese_br": "Suportes de Mísseis",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 767,
+    "original": "\"快速武裝\"",
+    "english": "Rearm and Reload",
+    "portuguese_br": "Rearmar e Recarregar",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 768,
+    "original": "\"能量場\"",
+    "english": "Energy Field",
+    "portuguese_br": "Campo de Energia",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 769,
+    "original": "\"漩渦\"",
+    "english": "Vortex",
+    "portuguese_br": "Vórtice",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 770,
+    "original": "\"加速器\"",
+    "english": "Accelerator",
+    "portuguese_br": "Acelerador",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 771,
+    "original": "\"多目標飛彈\"",
+    "english": "Multi-Target Missiles",
+    "portuguese_br": "Mísseis Multialvo",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 772,
+    "original": "\"高級機種\"",
+    "english": "Superior Chassis",
+    "portuguese_br": "Chassi Superior",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 773,
+    "original": "\"階段\"",
+    "english": "Stage",
+    "portuguese_br": "Estágio",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 774,
+    "original": "\"帝王 技能組\"",
+    "english": "Monarch Loadout",
+    "portuguese_br": "Conjunto Monarch",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 775,
+    "original": "\"執政官 技能組\"",
+    "english": "Archon Loadout",
+    "portuguese_br": "Conjunto Archon",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 776,
+    "original": "\"野獸 技能組\"",
+    "english": "Beast Loadout",
+    "portuguese_br": "Conjunto Beast",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 777,
+    "original": "\"野獸四號 技能組\"",
+    "english": "Beast IV Loadout",
+    "portuguese_br": "Conjunto Beast IV",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 778,
+    "original": "\"四段火箭(野獸四號) [直射系統]\"",
+    "english": "Quad Rocket (Beast IV) [Direct Fire System]",
+    "portuguese_br": "Quad Rocket (Beast IV) [Sistema de Disparo Direto]",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 779,
+    "original": "\"四段火箭(野獸四號) [快速引爆]\"",
+    "english": "Quad Rocket (Beast IV) [Quick Detonation]",
+    "portuguese_br": "Quad Rocket (Beast IV) [Detonação Rápida]",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 780,
+    "original": "\"四段火箭(野獸四號)\"",
+    "english": "Quad Rocket (Beast IV)",
+    "portuguese_br": "Quad Rocket (Beast IV)",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 781,
+    "original": "\"電弧機炮 [電容器]\"",
+    "english": "Arc Cannon [Capacitor]",
+    "portuguese_br": "Canhão de Arco [Capacitor]",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 782,
+    "original": "\"電弧機炮 [連鎖反應]\"",
+    "english": "Arc Cannon [Chain Reaction]",
+    "portuguese_br": "Canhão de Arco [Reação em Cadeia]",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 783,
+    "original": "\"電弧機炮 [發電裝置]\"",
+    "english": "Arc Cannon [Generator]",
+    "portuguese_br": "Canhão de Arco [Gerador]",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 784,
+    "original": "\"電弧機炮\"",
+    "english": "Arc Cannon",
+    "portuguese_br": "Canhão de Arco",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 785,
+    "original": "\"\\n當前機體傷害倍率：\"",
+    "english": "\\nCurrent chassis damage multiplier: ",
+    "portuguese_br": "\\nMultiplicador de dano do chassi atual: ",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 786,
+    "original": "\"按住 %use% 以撿起 \"",
+    "english": "Hold %use% to pick up ",
+    "portuguese_br": "Segure %use% para pegar ",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 787,
+    "original": "\"按下 %use% 以撿起 \"",
+    "english": "Press %use% to pick up ",
+    "portuguese_br": "Pressione %use% para pegar ",
+    "status": [
+      "english_with_pt_catalog"
+    ]
+  },
+  {
+    "id": 788,
+    "original": "\"當前機體不可更換裝備\"",
+    "english": "Current chassis cannot change loadout",
+    "portuguese_br": "Chassi atual não permite troca de equipamento",
+    "status": [
+      "per_player_direct"
+    ]
+  },
+  {
+    "id": 789,
+    "original": "\"需要完全充满以使用加长钩爪\"",
+    "english": "Fully charged required for extended grapple",
+    "portuguese_br": "Carga completa necessária para Arpéu Estendido",
+    "status": [
+      "commented_code_bilingual"
+    ]
+  },
+  {
+    "id": 790,
+    "original": "\"喷气背包为被动技能\\n跳跃耗尽后再次按下跳跃以使用\"",
+    "english": "Jetpack is passive\\nPress Jump again after exhausting jumps to use.",
+    "portuguese_br": "Mochila a Jato é passiva\\nPressione Pular novamente após esgotar os saltos para usar.",
+    "status": [
+      "per_player_direct"
+    ]
+  }
+]

@@ -337,7 +337,7 @@ entity function TitanPick_TitanDropWeapon( entity titan, vector droppoint = DEFA
 
     //weaponProp.SetUsable()
     weaponProp.SetUsableByGroup( "titan" )
-    weaponProp.SetUsePrompts( "按住 %use% 以撿起 " + displayName, "按下 %use% 以撿起 " + displayName )
+    weaponProp.SetUsePrompts( "Hold %use% to pick up " + displayName, "Press %use% to pick up " + displayName )
     weaponProp.SetScriptName( TITAN_DROPPED_WEAPON_SCRIPTNAME )
     weaponProp.kv.CollisionGroup = TRACE_COLLISION_GROUP_DEBRIS // Debris - Don't collide with the player or other debris
     AddCallback_OnUseEntity( weaponProp, PickupDroppedTitanWeapon )
@@ -523,12 +523,12 @@ function PickupDroppedTitanWeapon( weaponProp, player )
     
 	if( !canPickUp )
 	{
-		SendHudMessage( player, "當前機體不可更換裝備", -1, 0.3, 255, 255, 0, 255, 0, 3, 0 )
+		SendHudMessage( player, LB_MG_Translate( player, "Current chassis cannot change loadout", "Chassi atual não permite troca de equipamento" ), -1, 0.3, 255, 255, 0, 255, 0, 3, 0 )
 		return
 	}
 	if( IsTitanCoreFiring( player ) )
 	{
-		SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 255, 0, 3, 0 )
+		SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 255, 0, 3, 0 )
 		return
 	}
 

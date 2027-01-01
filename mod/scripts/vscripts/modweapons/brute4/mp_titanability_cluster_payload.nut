@@ -9,7 +9,7 @@ global function OnWeaponNpcPrimaryAttack_cluster_payload
 void function MpTitanAbilityClusterPayload_Init()
 {
 	#if SERVER
-		RegisterWeaponDamageSource( "mp_titanability_cluster_payload", "集束裝藥" )
+		RegisterWeaponDamageSource( "mp_titanability_cluster_payload", "Cluster Charge" )
 	#endif
 }
 
@@ -67,7 +67,7 @@ void function SwapRocketAmmo( entity weaponOwner, entity offhand, entity weapon 
 	weaponOwner.EndSignal( "DisembarkingTitan" )
 
 	EmitSoundOnEntity( weaponOwner, "Coop_AmmoBox_AmmoRefill" )
-	//SendHudMessage(weaponOwner, "将弹药切换为小型集束炸弹", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
+	// EN: SendHudMessage(weaponOwner, "Switched ammo to small cluster bombs", -1, -0.35, 255, 255, 100, 255, 0, 3, 0) | PT-BR: SendHudMessage(weaponOwner, "Munição alterada para pequenas bombas de fragmentação", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
 
 	if ( weaponOwner.IsNPC() && HasAnim( weaponOwner, "at_reload_quick" ) )
 	{

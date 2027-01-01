@@ -42,23 +42,23 @@ void function PrintPlayerMoveAnglesFromInputByHudMessage( entity target, entity 
 {
 	bool hasValidInput = true
 	bool usingKeyboard = false
-	string logString = "该tick没有有效输入"
+	string logString = "No valid input on this tick"
 	if( target.IsInputCommandHeld( IN_FORWARD ) && target.IsInputCommandHeld( IN_MOVERIGHT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 右前 ↗"
+		logString = "Estimated input: keyboard, direction: forward-right ↗"
 	else if( target.IsInputCommandHeld( IN_FORWARD ) && target.IsInputCommandHeld( IN_MOVELEFT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 左前 ↖"
+		logString = "Estimated input: keyboard, direction: forward-left ↖"
 	else if( target.IsInputCommandHeld( IN_BACK ) && target.IsInputCommandHeld( IN_MOVERIGHT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 右后 ↘"
+		logString = "Estimated input: keyboard, direction: back-right ↘"
 	else if( target.IsInputCommandHeld( IN_BACK ) && target.IsInputCommandHeld( IN_MOVELEFT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 左后 ↙"
+		logString = "Estimated input: keyboard, direction: back-left ↙"
 	else if( target.IsInputCommandHeld( IN_FORWARD ) )
-		logString = "推测输入方式: 键盘, 输入方向: 向前 ↑"
+		logString = "Estimated input: keyboard, direction: forward ↑"
 	else if( target.IsInputCommandHeld( IN_BACK ) )
-		logString = "推测输入方式: 键盘, 输入方向: 向后 ↓"
+		logString = "Estimated input: keyboard, direction: backward ↓"
 	else if( target.IsInputCommandHeld( IN_MOVERIGHT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 向右 →"
+		logString = "Estimated input: keyboard, direction: right →"
 	else if( target.IsInputCommandHeld( IN_MOVELEFT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 向左 ←"
+		logString = "Estimated input: keyboard, direction: left ←"
 
 	// using keyboard?
 	if( target.IsInputCommandHeld( IN_FORWARD ) || target.IsInputCommandHeld( IN_BACK ) || target.IsInputCommandHeld( IN_MOVERIGHT ) || target.IsInputCommandHeld( IN_MOVELEFT ) )
@@ -73,7 +73,7 @@ void function PrintPlayerMoveAnglesFromInputByHudMessage( entity target, entity 
 	if( directionAngles.y != 180 && !usingKeyboard )
 	{
 		float outputAngle = directionAngles.y - angles.y - 180
-		logString = "推测输入方式: 手柄, 输入角度: " + string( outputAngle )
+		logString = "Estimated input: controller, input angle: " + string( outputAngle )
 	}
 
 	SendHudMessage( receivePlayer, logString, -1, -0.2, 255, 255, 100, 255, 0, 1, 0 )
@@ -84,23 +84,23 @@ void function PrintPlayerMoveAnglesFromInputByChatHook( entity target, entity re
 {
 	bool hasValidInput = true
 	bool usingKeyboard = false
-	string logString = "该tick没有有效输入"
+	string logString = "No valid input on this tick"
 	if( target.IsInputCommandHeld( IN_FORWARD ) && target.IsInputCommandHeld( IN_MOVERIGHT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 右前 ↗"
+		logString = "Estimated input: keyboard, direction: forward-right ↗"
 	else if( target.IsInputCommandHeld( IN_FORWARD ) && target.IsInputCommandHeld( IN_MOVELEFT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 左前 ↖"
+		logString = "Estimated input: keyboard, direction: forward-left ↖"
 	else if( target.IsInputCommandHeld( IN_BACK ) && target.IsInputCommandHeld( IN_MOVERIGHT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 右后 ↘"
+		logString = "Estimated input: keyboard, direction: back-right ↘"
 	else if( target.IsInputCommandHeld( IN_BACK ) && target.IsInputCommandHeld( IN_MOVELEFT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 左后 ↙"
+		logString = "Estimated input: keyboard, direction: back-left ↙"
 	else if( target.IsInputCommandHeld( IN_FORWARD ) )
-		logString = "推测输入方式: 键盘, 输入方向: 向前 ↑"
+		logString = "Estimated input: keyboard, direction: forward ↑"
 	else if( target.IsInputCommandHeld( IN_BACK ) )
-		logString = "推测输入方式: 键盘, 输入方向: 向后 ↓"
+		logString = "Estimated input: keyboard, direction: backward ↓"
 	else if( target.IsInputCommandHeld( IN_MOVERIGHT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 向右 →"
+		logString = "Estimated input: keyboard, direction: right →"
 	else if( target.IsInputCommandHeld( IN_MOVELEFT ) )
-		logString = "推测输入方式: 键盘, 输入方向: 向左 ←"
+		logString = "Estimated input: keyboard, direction: left ←"
 
 	// using keyboard?
 	if( target.IsInputCommandHeld( IN_FORWARD ) || target.IsInputCommandHeld( IN_BACK ) || target.IsInputCommandHeld( IN_MOVERIGHT ) || target.IsInputCommandHeld( IN_MOVELEFT ) )
@@ -115,7 +115,7 @@ void function PrintPlayerMoveAnglesFromInputByChatHook( entity target, entity re
 	if( directionAngles.y != 180 && !usingKeyboard )
 	{
 		float outputAngle = directionAngles.y - angles.y - 180
-		logString = "推测输入方式: 手柄, 输入角度: " + string( outputAngle )
+		logString = "Estimated input: controller, input angle: " + string( outputAngle )
 	}
 
 	Chat_ServerPrivateMessage( receivePlayer, logString, false, false )

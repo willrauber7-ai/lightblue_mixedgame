@@ -493,7 +493,7 @@ function __NpcPilotDisembarksTitan( pilot, titan )
 
 	// title update should be in NpcPilotSetPetTitan()
 	//if ( pilot.GetTitle() != "" )
-	//	titan.SetTitle( pilot.GetTitle() + " 的自動泰坦" )
+	// EN: titan.SetTitle( pilot.GetTitle() + " Auto-Titan" ) | PT-BR: titan.SetTitle( pilot.GetTitle() + " Titã automático" )
 
 	// moved down
 	//local isInvulnerable = pilot.IsInvulnerable()
@@ -877,7 +877,7 @@ void function NpcPilotSetPetTitan( entity pilot, entity titan )
 	pilot.s.petTitan = titan
 	// respawn missing: update titan title
 	if ( pilot.GetTitle() != "" ) // update titan title
-		titan.SetTitle( pilot.GetTitle() + " 的自動泰坦" )
+		titan.SetTitle( pilot.GetTitle() + " Auto-Titan" )
 	
 	pilot.Signal( "PetTitanUpdated" )
 }

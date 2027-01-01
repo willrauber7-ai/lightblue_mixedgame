@@ -97,13 +97,13 @@ void function CallbackFuncSwitchBackupWeapon( entity player )
 	string uid = player.GetUID()
 	if( !altBackupPlayers.contains( uid ) )
 	{
-		SendHudMessage(player, "副手武器：精英", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, LB_MG_Translate( player, "Sidearm: Elite", "Arma Secundária: Elite" ), -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		altBackupPlayers.append( uid )
 		return
 	}
 	if( altBackupPlayers.contains( uid ) )
 	{
-		SendHudMessage(player, "副手武器：原版", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, LB_MG_Translate( player, "Sidearm: Original", "Arma Secundária: Original" ), -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		altBackupPlayers.fastremovebyvalue( uid )
 		return
 	}

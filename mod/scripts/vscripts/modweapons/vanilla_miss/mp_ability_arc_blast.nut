@@ -61,7 +61,7 @@ void function AreaForceThink( entity offhand, entity player )
 		EmitSoundOnEntityOnlyToPlayer( player, player, "cloak_sustain_loop_1P" )
 		EmitSoundOnEntityExceptToPlayer( player, player, "cloak_sustain_loop_3P" )
 
-		SendHudMessage( player, "进入蓄力状态\n按下近战拉近准星处敌人", -1, -0.35, 255, 255, 100, 255, 0, 5, 0 )
+		SendHudMessage( player, LB_MG_Translate( player, "Charging mode\nPress Melee to pull the enemy in your crosshairs closer.", "Modo de carregamento\nPressione Corpo a Corpo para puxar o inimigo na mira." ), -1, -0.35, 255, 255, 100, 255, 0, 5, 0 )
 
 		while( true )
 		{
@@ -77,7 +77,7 @@ void function AreaForceThink( entity offhand, entity player )
 					EmitSoundOnEntityOnlyToPlayer( player, player, "cloak_interruptend_1P" )
 					EmitSoundOnEntityExceptToPlayer( player, player, "cloak_interruptend_3P" )
 
-					SendHudMessage( player, "退出蓄力", -1, -0.35, 255, 255, 100, 255, 0, 2, 0 )
+					SendHudMessage( player, LB_MG_Translate( player, "Exit charging", "Sair do carregamento" ), -1, -0.35, 255, 255, 100, 255, 0, 2, 0 )
 					if( IsValid( offhand ) )
 						offhand.RemoveMod( "no_regen" )
 				}

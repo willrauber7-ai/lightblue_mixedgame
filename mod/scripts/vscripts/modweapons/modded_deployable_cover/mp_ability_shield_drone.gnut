@@ -22,7 +22,7 @@ var function OnWeaponTossReleaseAnimEvent_ability_shield_drone( entity weapon, W
     #if SERVER
     entity owner = weapon.GetWeaponOwner()
     if( owner.IsPlayer() )
-        SendHudMessage(owner, "扔出护盾无人机", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
+        SendHudMessage(owner, LB_MG_Translate( owner, "Throw shield drone", "Lançar drone de escudo" ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
     #endif
 
     if ( deployable )

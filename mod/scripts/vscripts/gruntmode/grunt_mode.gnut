@@ -311,7 +311,7 @@ void function OnGamePostmatch()
 void function OnPlayerConnected( entity player )
 {
 	Remote_CallFunction_NonReplay( player, "ServerCallback_AITDM_OnPlayerConnected" )
-	Chat_ServerPrivateMessage( player, "每次以随机的兵种重生\n娱乐性质服务器，请多多包容其余玩家\n由于npc数目过多，卡顿属正常现象", false, false )
+	Chat_ServerPrivateMessage( player, LB_MG_Translate( player, "Respawn as a random class each time\nThis is a casual server, please be considerate of other players\nThe large NPC count can cause lag.", "Renasça em classe aleatória a cada vez\nServidor casual, respeite os demais jogadores\nO alto número de NPCs pode causar travamentos." ), false, false )
 }
 
 //------------------------------------------------------
@@ -1171,7 +1171,7 @@ void function SpawnerWeapons( int team )
 
 		foreach( entity player in GetPlayerArrayOfTeam( team ) )
 		{
-			NSSendLargeMessageToPlayer( player, "補給艙運送中! ", "補充重火力與武器彈藥，並獲取一把榴彈兵武器", 15, "rui/callsigns/callsign_69_col" )
+			NSSendLargeMessageToPlayer( player, LB_MG_Translate( player, "Supply pod incoming! ", "Cápsula de suprimentos a caminho! " ), LB_MG_Translate( player, "Replenish ordnance and weapon ammo and obtain a grenadier weapon", "Reabasteça arremessáveis e munição e receba uma arma granadeira" ), 15, "rui/callsigns/callsign_69_col" )
 			//NSSendLargeMessageToPlayer( player, "Delivering Care Package!", "Refill ordnance and weapon ammo, also get a grenadier weapon", 15, "rui/callsigns/callsign_69_col" )
 		}
 
@@ -1195,7 +1195,7 @@ void function SpawnerAmmoRefill( int team )
 
 		foreach( entity player in GetPlayerArrayOfTeam( team ) )
 		{
-			NSSendLargeMessageToPlayer( player, "補給艙運送中! ", "補充戰術技能、重火力與武器彈藥", 15, "rui/callsigns/callsign_69_col" )
+			NSSendLargeMessageToPlayer( player, LB_MG_Translate( player, "Supply pod incoming! ", "Cápsula de suprimentos a caminho! " ), LB_MG_Translate( player, "Replenish tactical ability, ordnance and weapon ammo", "Reabasteça habilidade tática, arremessáveis e munição" ), 15, "rui/callsigns/callsign_69_col" )
 			//NSSendLargeMessageToPlayer( player, "Delivering Care Package!", "Refill tactical ability, ordnance and weapon ammo", 15, "rui/callsigns/callsign_69_col" )
 		}
 

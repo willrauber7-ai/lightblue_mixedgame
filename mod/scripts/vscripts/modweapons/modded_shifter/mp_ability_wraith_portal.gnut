@@ -91,10 +91,10 @@ void function OnWeaponTossPrep_ability_wraith_portal( entity weapon, WeaponTossP
 	{
 		#if SERVER
 		if( weapon.GetWeaponPrimaryClipCount() == weapon.GetWeaponPrimaryClipCountMax() )
-			SendHudMessage( weaponOwner, "正在架设传送门", -1, 0.65, 255, 255, 100, 1, 0, 3, 0 )
+			SendHudMessage( weaponOwner, LB_MG_Translate( weaponOwner, "Constructing portal", "Construindo portal" ), -1, 0.65, 255, 255, 100, 1, 0, 3, 0 )
 		else if( !file.playerPlacingPortal[weaponOwner] )
 		{
-			SendHudMessage( weaponOwner, "需要完全充满以架设传送门", -1, 0.65, 255, 255, 100, 1, 0, 3, 0 )
+			SendHudMessage( weaponOwner, LB_MG_Translate( weaponOwner, "Fully charged required to construct portal", "Carga completa necessária para construir portal" ), -1, 0.65, 255, 255, 100, 1, 0, 3, 0 )
 			weaponOwner.HolsterWeapon()
 			weaponOwner.DeployWeapon()
 		}
@@ -126,21 +126,24 @@ var function OnWeaponPrimaryAttack_ability_wraith_portal( entity weapon, WeaponP
         }
         else
         {
-            SendHudMessage( player, "没有检测到传送门起点，已回复充能", -1, 0.65, 255, 255, 100, 1, 0, 4, 0 )
+            SendHudMessage( player, LB_MG_Translate( player, "Portal start not detected; charge restored", "Início do portal não detectado; carga restaurada" ), -1, 0.65, 255, 255, 100, 1, 0, 4, 0 )
             weapon.SetWeaponPrimaryClipCount( ammoMax )
         }
     }
     else if( !(player in file.playerPlacingPortal) )
     {
-        SendHudMessage( player, "未能正常启动，已回复充能", -1,0.65,255,255,100,1,0,4,0 )
+        SendHudMessage( player, LB_MG_Translate( player, "Activation failed; charge restored", "Falha na ativação; carga restaurada" ), -1,0.65,255,255,100,1,0,4,0 )
         weapon.SetWeaponPrimaryClipCount( ammoMax )
     }
     /*
     else
     {
-        SendHudMessage( player, "需要完全充满以放置传送门", -1,0.65,255,255,100,1,0,4,0 )
+        SendHudMessage( player, "Fully charged required to place portal", -1,0.65,255,255,100,1,0,4,0 )
     }
-    */
+
+// PT-BR equivalents for commented-out literals:
+// 605 Carga completa necessária para colocar portal
+*/
     #endif
     return 0
 }
@@ -282,7 +285,7 @@ void function PortalStart( entity player, entity weapon )
 				return
 			if( isInfiniteDistance )
 			{
-				SendHudMessage( player,"传送门距离剩余：无限制", -1, 0.65, 255, 255, 100, 1, 0, 0.2, 0 )
+				SendHudMessage( player,LB_MG_Translate( player, "Portal distance remaining: unlimited", "Distância restante do portal: ilimitada" ), -1, 0.65, 255, 255, 100, 1, 0, 0.2, 0 )
 				continue
 			}
 			float portalPercentage = float( int ( portalLeft / maxPortalLength * 10000 ) ) / 100 // leave 2 sorts
@@ -290,8 +293,8 @@ void function PortalStart( entity player, entity weapon )
 				portalPercentage = 0
 			string holsterTypeSuffix = ""
 			if ( forceHolster )
-				holsterTypeSuffix = "\n按住开火以结束放置"
-			SendHudMessage( player,"传送门距离剩余：" + string( portalPercentage ) + "%" + holsterTypeSuffix, -1, 0.65, 255, 255, 100, 1, 0, 0.2, 0 )
+				holsterTypeSuffix = "\nHold Fire to finish placement"
+			SendHudMessage( player,LB_MG_Translate( player, "Portal distance remaining: ", "Distância restante do portal: " ) + string( portalPercentage ) + "%" + holsterTypeSuffix, -1, 0.65, 255, 255, 100, 1, 0, 0.2, 0 )
 		}
 		else
 			break
@@ -350,7 +353,7 @@ void function PortalEnd( entity player, entity weapon, vector startPos, vector s
 		maxPortalLength = PORTAL_MAX_DISTANCE_GRUNT
 	if( portalLeft / maxPortalLength >= PORTAL_CANCEL_PERCENTAGE && !isInfiniteDistance )
 	{
-		SendHudMessage( player,"传送门放置已取消", -1, 0.65, 255, 255, 100, 1, 0, 4, 0 )
+		SendHudMessage( player,LB_MG_Translate( player, "Portal placement cancelled", "Colocação do portal cancelada" ), -1, 0.65, 255, 255, 100, 1, 0, 4, 0 )
 		thread DelayedRechargeWeapon( weapon )
 		return
 	}
@@ -477,7 +480,7 @@ void function PortalEnd( entity player, entity weapon, vector startPos, vector s
 	if( !( IsValid( startTrig ) || IsValid( endTrig ) || IsValid( player ) ) )
 		return
 
-	SendHudMessage( player,"传送门已放置!", -1, 0.65, 255, 255, 100, 1, 0, 4, 0 )
+	SendHudMessage( player,LB_MG_Translate( player, "Portal placed!", "Portal colocado!" ), -1, 0.65, 255, 255, 100, 1, 0, 4, 0 )
 	EmitSoundAtPosition( TEAM_UNASSIGNED, startTrig.GetOrigin(), SHIFTER_END_SOUND_3P_TITAN )
 	EmitSoundAtPosition( TEAM_UNASSIGNED, endTrig.GetOrigin(), SHIFTER_END_SOUND_3P_TITAN )
 	//print( "[PORTAL] " + player.GetPlayerName() + " placed portal!" )

@@ -5,6 +5,12 @@
 	"LoadPriority": 3,
 
 	"Scripts": [
+        {
+            "Path": "sh_lb_mg_locale.gnut",
+            "RunOn": "CLIENT || SERVER",
+            "ClientCallback": { "After": "LB_MG_Locale_Init" },
+            "ServerCallback": { "After": "LB_MG_Locale_Init" }
+        },
 		// initilize scripts
 		{
 			"Path": "loadedinits_after.gnut",
@@ -331,7 +337,7 @@
 		},
 		{
 			"Path": "/pilotutil/sh_fall_damage.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
 			"ClientCallback": {
                 "After": "Nessie_Player_FallDamage_Init"
             },
@@ -350,7 +356,7 @@
 		},
 		{
 			"Path": "/titanutil/sh_fakebt.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
 			"ClientCallback": {
                 "After": "BTReplace_Init"
             },
@@ -410,7 +416,7 @@
 		},
 		{
 			"Path": "/sharedutil/riff_titanpick.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
             "ServerCallback": {
                 "After": "Riff_TitanWeaponPick_Init"
             },
@@ -420,7 +426,7 @@
 		},
 		{
 			"Path": "/sharedutil/riff_dashtitan.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
             "ServerCallback": {
                 "After": "Riff_DashTitan_Init"
             },
@@ -430,7 +436,7 @@
 		},
 		{
 			"Path": "/sharedutil/riff_gruntmode.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
             "ServerCallback": {
                 "After": "Riff_GruntMode_Init"
             },
@@ -440,7 +446,7 @@
 		},
 		{
 			"Path": "/sharedutil/riff_fognight.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
             "ServerCallback": {
                 "After": "Riff_FogAndNight_Init"
             },
@@ -450,7 +456,7 @@
 		},
 		{
 			"Path": "/sharedutil/riff_titan_misc_fix.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
             "ServerCallback": {
                 "After": "Riff_TitanMiscellaneous_Fix_Init"
             },
@@ -460,7 +466,7 @@
 		},
 		{
 			"Path": "/sharedutil/riff_aitdm_extend.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
             "ServerCallback": {
                 "After": "Riff_AITdm_Extend_Init"
             },
@@ -470,7 +476,7 @@
 		},
 		{
 			"Path": "/sharedutil/riff_modded_aitdm_shared.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
             "ServerCallback": {
                 "After": "Riff_Modded_Attrition_Shared_Init"
             },
@@ -480,7 +486,7 @@
 		},
 		{
 			"Path": "/sharedutil/riff_modded_titan_anim.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
             "ServerCallback": {
                 "After": "Riff_Modded_Titan_Animation_Init"
             },
@@ -490,7 +496,7 @@
 		},
 		{
 			"Path": "/sharedutil/sh_mod_installation_check.gnut",
-			"RunOn": "( CLIENT || SERVER ) && MP",
+			"RunOn": "CLIENT || SERVER",
             "ServerCallback": {
                 "After": "Sh_MixedGame_ClientSide_Installation_Check_Init"
             },
@@ -1865,6 +1871,7 @@
 	],
 
 	"Localisation": [
-		"resource/mixed_game_localization_%language%.txt"
+		"resource/mixed_game_localization_%language%.txt",
+        "resource/mixed_game_messages_%language%.txt"
 	]
 }

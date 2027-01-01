@@ -42,7 +42,7 @@ ClServer_MessageStruct function OnPlayerTryPrivateChat( ClServer_MessageStruct m
 
         if ( splitedMsg.len() <= 0 ) // wrong args!
         {
-            string errorMsg = "尝试发送悄悄话，但未指定玩家。请输入目标的玩家名关键部分"
+            string errorMsg = LB_MG_Translate( sender, "Cannot whisper: no player specified. Enter part of the target player's name.", "Não foi possível sussurrar: jogador não especificado. Digite parte do nome do destinatário." )
             Chat_ServerPrivateMessage( sender, ANSI_COLOR_ERROR + errorMsg, false )
             return msgStruct
         }
@@ -54,9 +54,9 @@ ClServer_MessageStruct function OnPlayerTryPrivateChat( ClServer_MessageStruct m
         foundPlayers.removebyvalue( sender )
         if ( foundPlayers.len() == 0 ) // no players found
         {
-            string errorMsg = "尝试发送悄悄话，但目标字段 " + namePiece + " 未发现可用玩家"
+            string errorMsg = LB_MG_Translate( sender, "Cannot whisper: no available player matching ", "Não foi possível sussurrar: nenhum jogador disponível com " ) + namePiece + LB_MG_Translate( sender, " was found", " foi encontrado" )
             if ( foundSender ) // sender being removed causing no players found
-                errorMsg = "尝试发送悄悄话，但目标为自己"
+                errorMsg = LB_MG_Translate( sender, "Cannot whisper to yourself", "Não é possível sussurrar para si mesmo" )
 
             Chat_ServerPrivateMessage( sender, ANSI_COLOR_ERROR + errorMsg, false )
             return msgStruct
@@ -67,7 +67,7 @@ ClServer_MessageStruct function OnPlayerTryPrivateChat( ClServer_MessageStruct m
             string foundPlayersName
             foreach ( entity player in foundPlayers )
                 foundPlayersName += player.GetPlayerName() + "、"
-            string errorMsg = "尝试发送悄悄话，但发现了多名含有目标字段 "+ namePiece + " 的玩家：" + foundPlayersName
+            string errorMsg = LB_MG_Translate( sender, "Cannot whisper: multiple players match ", "Não foi possível sussurrar: vários jogadores correspondem a " )+ namePiece + LB_MG_Translate( sender, ": ", ": " ) + foundPlayersName
 
             Chat_ServerPrivateMessage( sender, ANSI_COLOR_ERROR + errorMsg, false )
             return msgStruct
@@ -76,7 +76,7 @@ ClServer_MessageStruct function OnPlayerTryPrivateChat( ClServer_MessageStruct m
         entity targetPlayer = foundPlayers[0]
         if ( !IsValid( targetPlayer ) )
         {
-            string errorMsg = "尝试发送悄悄话，但目标玩家不可用"
+            string errorMsg = LB_MG_Translate( sender, "Cannot whisper: target player unavailable", "Não foi possível sussurrar: jogador indisponível" )
             Chat_ServerPrivateMessage( sender, ANSI_COLOR_ERROR + errorMsg, false )
             return msgStruct
         }
@@ -90,7 +90,7 @@ ClServer_MessageStruct function OnPlayerTryPrivateChat( ClServer_MessageStruct m
 
         if ( splitedMsg.len() <= 0 ) // no actual messages!
         {
-            string errorMsg = "尝试向 " + receiverName + " 发送悄悄话，但未输入实质内容"
+            string errorMsg = LB_MG_Translate( sender, "Cannot whisper to ", "Não foi possível sussurrar para " ) + receiverName + LB_MG_Translate( sender, ": no message entered", ": nenhuma mensagem digitada" )
             Chat_ServerPrivateMessage( sender, ANSI_COLOR_ERROR + errorMsg, false )
             return msgStruct
         }
@@ -102,7 +102,7 @@ ClServer_MessageStruct function OnPlayerTryPrivateChat( ClServer_MessageStruct m
         
         // send out message
         string senderTeamColor = sender.GetTeam() == targetPlayer.GetTeam() ? ANSI_COLOR_TEAM : ANSI_COLOR_ENEMY
-        string senderMessage = senderTeamColor + "向 " + receiverName + " 发送：" + ANSI_COLOR_END + message // notify sender who they send message to
+        string senderMessage = senderTeamColor + LB_MG_Translate( sender, "To ", "Para " ) + receiverName + LB_MG_Translate( sender, ": ", ": " ) + ANSI_COLOR_END + message // notify sender who they send message to
         Chat_ServerPrivateMessage( sender, senderMessage, true, false )
         Chat_PrivateMessage( sender, targetPlayer, message, true ) // send to receiver
         return msgStruct

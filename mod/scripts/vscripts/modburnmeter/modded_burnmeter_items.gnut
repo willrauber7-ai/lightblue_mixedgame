@@ -142,7 +142,7 @@ void function PlayerUsesReaperBurncardThreaded( entity player )
 	}
 	Highlight_SetOwnedHighlight( spawnNpc, "friendly_ai" )
 	//spawnNpc.EnableBehavior( "Follow" )
-	spawnNpc.SetTitle(player.GetPlayerName() + "的死神")
+	spawnNpc.SetTitle(player.GetPlayerName() + "'s Reaper")
     thread SuperSpectre_WarpFall( spawnNpc )
 
 	//followbehavior stuff

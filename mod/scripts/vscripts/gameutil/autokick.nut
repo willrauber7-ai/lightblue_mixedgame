@@ -33,7 +33,7 @@ void function CheckAFK_threaded( entity victim, entity attacker, var damageInfo 
 		return
 	wait(AFK_MAX_TIME - KICK_WARN_TIME)
 	if( IsValid( victim ) )
-		SendHudMessage(victim, "挂机时间过久，仍不复活将被踢出", -1, -0.35, 255, 255, 0, 255, 0, KICK_WARN_TIME, 0)
+		SendHudMessage(victim, LB_MG_Translate( victim, "AFK for too long. You will be kicked if you do not respawn.", "Inativo por tempo demais. Você será expulso se não renascer." ), -1, -0.35, 255, 255, 0, 255, 0, KICK_WARN_TIME, 0)
     wait(KICK_WARN_TIME)
 	if( !GamePlaying() )
 		return

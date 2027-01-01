@@ -17,7 +17,7 @@ entity function SpawnRepairDrone( int team, vector origin, vector angles, entity
 
 	DispatchSpawn( repairDrone )
 	SetTeam( repairDrone, team )
-	repairDrone.SetTitle( "維修無人機" )
+	repairDrone.SetTitle( "Repair Drone" )
 	repairDrone.SetMaxHealth( health )
 	repairDrone.SetHealth( repairDrone.GetMaxHealth() )
 	//repairDrone.TakeWeapon( repairDrone.GetActiveWeapon().GetWeaponClassName() )

@@ -15,13 +15,13 @@ const string ANSI_COLOR_YELLOW = "\x1b[38;5;11m"
 
 const array<string> CONNECTING_NOTIFICATIONS =
 [
-    ANSI_COLOR_YELLOW + "流血倒地PVP" + ANSI_COLOR_END,
-	ANSI_COLOR_BLUE + "玩家拥有125生命和100护盾" + ANSI_COLOR_END,
-	ANSI_COLOR_BLUE + "装备依照高TTK进行平衡，反泰坦武器增加了反铁驭能力。辅助瞄准禁用" + ANSI_COLOR_END,
-	ANSI_COLOR_ORANGE + "血量归零后不会立即死亡而是会倒地等待救助。期间按住开火使用击倒护盾，在倒地玩家的背后按下E键进行处决" + ANSI_COLOR_END,
-    ANSI_COLOR_ORANGE + "击杀敌人或助攻以获取护盾电池，可回满护盾。处决击杀和救助队友也可恢复最大80护盾" + ANSI_COLOR_END,
+    ANSI_COLOR_YELLOW + "[LBMG:295]" + ANSI_COLOR_END,
+	ANSI_COLOR_BLUE + "[LBMG:296]" + ANSI_COLOR_END,
+	ANSI_COLOR_BLUE + "[LBMG:297]" + ANSI_COLOR_END,
+	ANSI_COLOR_ORANGE + "[LBMG:298]" + ANSI_COLOR_END,
+    ANSI_COLOR_ORANGE + "[LBMG:299]" + ANSI_COLOR_END,
 
-    ANSI_COLOR_RED + "请尊重其他玩家，勿卖弱、嘲讽等" + ANSI_COLOR_END,
+    ANSI_COLOR_RED + "[LBMG:300]" + ANSI_COLOR_END,
 ]
 
 global function GameModifier_Bleedout_Init
@@ -277,7 +277,7 @@ void function SetBleedoutState()
 void function OnClientConnected( entity player )
 {
 	foreach ( string notification in CONNECTING_NOTIFICATIONS )
-	    Chat_ServerPrivateMessage( player, notification, false, false )
+	    Chat_ServerPrivateMessage( player, LB_MG_Render( player, notification ) , false, false )
 
 	// damage protection
 	file.playerBleedoutStartTime[ player ] <- -1
@@ -373,9 +373,9 @@ void function OnPlayerRespawned( entity player )
     if( !BLEEDOUT_MODE_ENABLE_SECOND_LOADOUT )
         return
     if( !file.useFakeApexLoadout[player.GetUID()] )
-        SendHudMessage( player, "當前裝備: 原版技能組\n按下 近戰 切換至僞apex技能組", -1, -0.3, 0, 255, 255, 255, 0, 10, 0 )
+        SendHudMessage( player, LB_MG_Render( player, LB_MG_Translate( player, "Current loadout: Original abilities\nPress Melee to switch to pseudo-Apex abilities", "Equipamento atual: habilidades originais\nPressione Corpo a Corpo para mudar às habilidades pseudo-Apex" ) ) , -1, -0.3, 0, 255, 255, 255, 0, 10, 0 )
     else if( file.useFakeApexLoadout[player.GetUID()] )
-        SendHudMessage( player, "当前装备: 僞apex技能組\n按下 近戰 切換至原版技能組", -1, -0.3, 0, 255, 255, 255, 0, 10, 0 )
+        SendHudMessage( player, LB_MG_Render( player, LB_MG_Translate( player, "Current loadout: Pseudo-Apex abilities\nPress Melee to switch to original abilities", "Equipamento atual: habilidades pseudo-Apex\nPressione Corpo a Corpo para voltar às originais" ) ) , -1, -0.3, 0, 255, 255, 255, 0, 10, 0 )
 }
 
 void function OnPlayerGetsPilotLoadout( entity player, PilotLoadoutDef p )
@@ -547,7 +547,7 @@ void function OnPlayerKilled( entity victim, entity attacker, var damageInfo )
 			if( GetShieldHealthWithFix( attacker ) < GetShieldHealthMaxWithFix( attacker ) )
 			{
 				int shieldRestored = PlayerShieldReward( attacker, BLEEDOUT_MODE_EXECUTION_SHIELD_REWARD )
-				SendHudMessage( attacker, "處決一名敵人, 已回復" + string(shieldRestored) + "點護盾! ", -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
+				SendHudMessage( attacker, LB_MG_Render( attacker, LB_MG_Translate( attacker, "Enemy executed. Restored ", "Inimigo executado. Restaurou " ) + string(shieldRestored) + LB_MG_Translate( attacker, " shield points! ", " pontos de escudo! " ) ) , -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
 			}
 		}
 	}
@@ -610,8 +610,8 @@ void function OnPlayerDamaged( entity victim, var damageInfo )
 	#endif
 }
 
-const string PILOT_SHIELD_DAMAGE_MESSAGE = "护盾受击"
-const string PILOT_SHIELD_BROKE_MESSAGE = "护盾损坏"
+const string PILOT_SHIELD_DAMAGE_MESSAGE = "[LBMG:305]"
+const string PILOT_SHIELD_BROKE_MESSAGE = "[LBMG:306]"
 
 void function OnPlayerPostDamaged( entity victim, var damageInfo )
 {
@@ -631,10 +631,10 @@ void function OnPlayerPostDamaged( entity victim, var damageInfo )
 				{
 					// let the colors more red if player shield is low
 					int msgColorGreen = int( GraphCapped( currentShieldHealth, shieldHealthMax, 0, 255, 0 ) )
-					SendHudMessage( victim, PILOT_SHIELD_DAMAGE_MESSAGE +"\n"+ currentShieldHealth +"/"+ shieldHealthMax, -1, -0.4, 255, msgColorGreen, 0, 255, 0, 1.5, 0 )
+					SendHudMessage( victim, LB_MG_Render( victim, PILOT_SHIELD_DAMAGE_MESSAGE +"\n"+ currentShieldHealth +"/"+ shieldHealthMax ) , -1, -0.4, 255, msgColorGreen, 0, 255, 0, 1.5, 0 )
 				}
 				else if ( currentShieldHealth <= 0 )
-					SendHudMessage( victim, PILOT_SHIELD_BROKE_MESSAGE +"\n0/"+ shieldHealthMax, -1, -0.4, 255, 0, 0, 255, 0, 2.0, 0 )
+					SendHudMessage( victim, LB_MG_Render( victim, PILOT_SHIELD_BROKE_MESSAGE +"\n0/"+ shieldHealthMax ) , -1, -0.4, 255, 0, 0, 255, 0, 2.0, 0 )
 			}
 		}
 	#endif // SHOULD_SEND_PILOT_SHIELD_DAMAGE_MESSAGE
@@ -670,7 +670,7 @@ bool function OnTouchBatteryPack( entity player, entity batteryPack )
         //print( GetPlayerLastShieldBatteryUsedTime( player ) >= Time() - 1.0 )
         return false
     }
-    SendHudMessage( player, "按下 強化 按鍵\n使用護盾電池", -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
+    SendHudMessage( player, LB_MG_Render( player, LB_MG_Translate( player, "Press Boost\nUse shield battery", "Pressione Impulso\nUse bateria de escudo" ) ) , -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
 
     //Basically always return false since we don't want the battery pack to go away when being touched. ApplyBatteryToTitan() etc will deal with lifetime of battery
 	return false
@@ -809,7 +809,7 @@ void function BleedoutMode_OnPlayerRevived( entity playerToRes, entity playerHea
     	if( GetShieldHealthWithFix( playerHealer ) < GetShieldHealthMaxWithFix( playerHealer ) )
 		{
 			int shieldRestored = PlayerShieldReward( playerHealer, BLEEDOUT_MODE_REVIVING_FRIENDLY_SHIELD_REWARD )
-			SendHudMessage( playerHealer, "復活一名隊友, 已回復" + string(shieldRestored) + "點護盾! ", -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
+			SendHudMessage( playerHealer, LB_MG_Render( playerHealer, LB_MG_Translate( playerHealer, "Teammate revived. Restored ", "Aliado revivido. Restaurou " ) + string(shieldRestored) + LB_MG_Translate( playerHealer, " shield points! ", " pontos de escudo! " ) ) , -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
 		}
 	}
 }
@@ -825,13 +825,13 @@ void function SwitchLoadoutType( entity player )
     if( !file.useFakeApexLoadout[uid] )
     {
         file.useFakeApexLoadout[uid] = true
-        SendHudMessage( player, "当前装备: 伪apex技能\n按 近战 切换至原版", -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
+        SendHudMessage( player, LB_MG_Render( player, LB_MG_Translate( player, "Current loadout: pseudo-Apex abilities\nPress Melee to switch to original", "Equipamento atual: habilidades pseudo-Apex\nPressione Corpo a Corpo para voltar ao original" ) ) , -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
         Loadouts_TryGivePilotLoadout( player )
     }
     else if( file.useFakeApexLoadout[uid] )
     {
         file.useFakeApexLoadout[uid] = false
-        SendHudMessage( player, "当前装备: 原版\n按 近战 切换至伪apex技能", -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
+        SendHudMessage( player, LB_MG_Render( player, LB_MG_Translate( player, "Current loadout: original\nPress Melee to switch to pseudo-Apex abilities", "Equipamento atual: original\nPressione Corpo a Corpo para voltar às habilidades pseudo-Apex" ) ) , -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
         Loadouts_TryGivePilotLoadout( player )
     }
 }
@@ -966,8 +966,8 @@ void function PlayerStatusDisplayer( entity player )
 	{
 		NSDeleteStatusMessageOnPlayer( player, BLEEDOUT_MODE_SHIELD_MESSAGE_ID ) // try to delete existing one
 		NSDeleteStatusMessageOnPlayer( player, BLEEDOUT_MODE_HEALTH_MESSAGE_ID ) // try to delete existing one
-		NSCreateStatusMessageOnPlayer( player, "護盾", string( GetShieldHealthWithFix( player ) ), BLEEDOUT_MODE_SHIELD_MESSAGE_ID ) // init shield message
-		NSCreateStatusMessageOnPlayer( player, "血量", string( player.GetHealth() ), BLEEDOUT_MODE_HEALTH_MESSAGE_ID ) // init health message
+		NSCreateStatusMessageOnPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Shield", "Escudo" ) ) , LB_MG_Render( player, string( GetShieldHealthWithFix( player ) ) ) , BLEEDOUT_MODE_SHIELD_MESSAGE_ID ) // init shield message
+		NSCreateStatusMessageOnPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Health", "Vida" ) ) , LB_MG_Render( player, string( player.GetHealth() ) ) , BLEEDOUT_MODE_HEALTH_MESSAGE_ID ) // init health message
 	}
 
 	bool hasBatteryHint = false
@@ -981,10 +981,10 @@ void function PlayerStatusDisplayer( entity player )
 		string shieldString = string( GetShieldHealthWithFix( player ) )
 		string healthString = string( player.GetHealth() )
 		if ( Bleedout_IsPlayerBleeding( player ) ) // for noticing players health that they've been downed
-			healthString += " (倒地)"
+			healthString += "[LBMG:313]"
 
-		NSEditStatusMessageOnPlayer( player, "護盾", shieldString, BLEEDOUT_MODE_SHIELD_MESSAGE_ID ) // update shield message
-		NSEditStatusMessageOnPlayer( player, "血量", healthString, BLEEDOUT_MODE_HEALTH_MESSAGE_ID ) // update health message
+		NSEditStatusMessageOnPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Shield", "Escudo" ) ) , LB_MG_Render( player, shieldString ) , BLEEDOUT_MODE_SHIELD_MESSAGE_ID ) // update shield message
+		NSEditStatusMessageOnPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Health", "Vida" ) ) , LB_MG_Render( player, healthString ) , BLEEDOUT_MODE_HEALTH_MESSAGE_ID ) // update health message
 
 		if ( ShouldAddPlayerBatteryHint( player ) && GetShieldHealthWithFix( player ) != GetShieldHealthMaxWithFix( player ) && !Bleedout_IsPlayerBleeding( player ) )
 		{
@@ -996,7 +996,7 @@ void function PlayerStatusDisplayer( entity player )
 				if ( !player.IsWatchingSpecReplay() && !player.IsWatchingKillReplay() ) // maybe need this fix?
 				{
 					NSDeleteStatusMessageOnPlayer( player, BLEEDOUT_MODE_BATTERY_HINT_ID ) // try to delete existing one
-					NSCreateStatusMessageOnPlayer( player, "", "護盾電池可用，按下 強化 回復護盾", BLEEDOUT_MODE_BATTERY_HINT_ID )
+					NSCreateStatusMessageOnPlayer( player, "", LB_MG_Render( player, LB_MG_Translate( player, "Shield battery available. Press Boost to restore shield.", "Bateria disponível. Pressione Impulso para restaurar escudo." ) ) , BLEEDOUT_MODE_BATTERY_HINT_ID )
 				}
 			}
 		}
@@ -1031,7 +1031,7 @@ bool function ShouldAddPlayerBatteryHint( entity player )
 
 void function GetShieldLeft( entity player )
 {
-    SendHudMessage( player, "剩餘護盾值: " + string( GetShieldHealthWithFix( player ) ) + " / " + string( GetShieldHealthMaxWithFix( player ) ), -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
+    SendHudMessage( player, LB_MG_Render( player, LB_MG_Translate( player, "Remaining shield: ", "Escudo restante: " ) + string( GetShieldHealthWithFix( player ) ) + " / " + string( GetShieldHealthMaxWithFix( player ) ) ) , -1, -0.3, 0, 255, 255, 255, 0, 2, 0 )
 }
 
 
@@ -1203,11 +1203,11 @@ void function Bleedout_PlayerDownedObit( entity ent, entity attacker, var damage
 		if( attacker.IsPlayer() && ent.IsPlayer() )
 		{
 			// serverside-RUI is really fucked up with updating per tick...
-			//NSSendPopUpMessageToPlayer( attacker, "擊倒 " + ent.GetPlayerName() )
-			//NSSendPopUpMessageToPlayer( ent, "被 " + attacker.GetPlayerName() + " 擊倒" )
+			// EN: NSSendPopUpMessageToPlayer( attacker, "Knocked down " + ent.GetPlayerName() ) | PT-BR: NSSendPopUpMessageToPlayer( attacker, "Derrubou " + ent.GetPlayerName() )
+			// EN: NSSendPopUpMessageToPlayer( ent, "Knocked down by " + attacker.GetPlayerName() ) | PT-BR: NSSendPopUpMessageToPlayer( ent, "Derrubado por " + attacker.GetPlayerName() )
 			// temp remove these
-			//SendHudMessage( attacker, "擊倒" + ent.GetPlayerName(), -1, -0.3, 0, 255, 255, 255, 0.2, 1.0, 0.5 )
-			//SendHudMessage( ent, "被 " + attacker.GetPlayerName() + " 擊倒", -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 )
+			// EN: SendHudMessage( attacker, "Knocked down " + ent.GetPlayerName(), -1, -0.3, 0, 255, 255, 255, 0.2, 1.0, 0.5 ) | PT-BR: SendHudMessage( attacker, "Derrubou " + ent.GetPlayerName(), -1, -0.3, 0, 255, 255, 255, 0.2, 1.0, 0.5 )
+			// EN: SendHudMessage( ent, "Knocked down by " + attacker.GetPlayerName(), -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 ) | PT-BR: SendHudMessage( ent, "Derrubado por " + attacker.GetPlayerName(), -1, -0.3, 255, 255, 0, 255, 0.2, 1.5, 0.5 )
 		}
 	}
 }
@@ -1494,7 +1494,7 @@ entity function CreateHitboxEntityForPlayer( entity player )
 	hitbox.SetOwner( player )
 
     hitbox.SetUsableByGroup( "enemies pilot" )
-    hitbox.SetUsePrompts( "在目標身後按住 %use% 進行處決", "在目標身後按下 %use% 進行處決" )
+    hitbox.SetUsePrompts( "Hold %use% behind the target to execute", "Press %use% behind the target to execute" )
 
     AddCallback_OnUseEntity( hitbox, ExecuteHitboxOwner )
 	return hitbox
@@ -1904,7 +1904,7 @@ void function IncapShieldHealthDisplayer( entity player, entity vortexSphere )
 	if ( !player.IsWatchingSpecReplay() && !player.IsWatchingKillReplay() ) // maybe need this fix?
 	{
 		NSDeleteStatusMessageOnPlayer( player, BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID ) // try to delete existing one
-		//NSCreateStatusMessageOnPlayer( player, "", "擊倒護盾 " + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID ) // init incap shield message
+		// EN: NSCreateStatusMessageOnPlayer( player, "", "Knockdown Shield " + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID ) // init incap shield message | PT-BR: NSCreateStatusMessageOnPlayer( player, "", "Escudo de Derrubada " + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID ) // iniciar mensagem de escudo
 		NSCreateStatusMessageOnPlayer( player, "", "", BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )
 	}
 
@@ -1922,15 +1922,15 @@ void function IncapShieldHealthDisplayer( entity player, entity vortexSphere )
 	{
 		if ( !IsValid( vortexSphere ) )
 		{
-			NSEditStatusMessageOnPlayer( player, "", "擊倒護盾不可用", BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )
+			NSEditStatusMessageOnPlayer( player, "", LB_MG_Render( player, LB_MG_Translate( player, "Knockdown Shield unavailable", "Escudo de Derrubada indisponível" ) ) , BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )
 			WaitForever() // shield down
 		}
 		else
 		{
 			//vortexSphere.WaitSignal( "OnDamaged", "OnDestroy" )  // this can't handle the vortexSphere!
 			//if ( IsValid( vortexSphere ) ) // after waiting the shield may be destroyed
-			//	NSEditStatusMessageOnPlayer( player, "", "擊倒護盾 " + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )
-			NSEditStatusMessageOnPlayer( player, "", "擊倒護盾 " + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )
+			// EN: NSEditStatusMessageOnPlayer( player, "", "Knockdown Shield " + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID ) | PT-BR: NSEditStatusMessageOnPlayer( player, "", "Escudo de Derrubada " + string( vortexSphere.GetHealth() ), BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )
+			NSEditStatusMessageOnPlayer( player, "", LB_MG_Render( player, LB_MG_Translate( player, "Knockdown Shield ", "Escudo de Derrubada " ) + string( vortexSphere.GetHealth() ) ) , BLEEDOUT_MODE_INCAP_SHIELD_HINT_ID )
 		}
 		WaitFrame()
 	}

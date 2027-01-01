@@ -33,7 +33,7 @@ var function OnWeaponTossReleaseAnimEvent_weapon_deployable_dome_shield( entity 
 
 		#if SERVER
 		if( player.IsPlayer() )
-        	SendHudMessage( player, "部署圆顶护罩", -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
+            SendHudMessage( player, LB_MG_Translate( player, "Deploy Dome Shield", "Instalar Escudo em Domo" ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
 
 		string projectileSound = GetGrenadeProjectileSound( weapon )
 		if ( projectileSound != "" )

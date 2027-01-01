@@ -103,31 +103,31 @@ void function TryUseShieldBattery_Threaded( entity player )
             {
 				if( file.playerSearchingSheildBattery[player] )
 					return
-                SendHudMessage( player, "未持有电池, 尝试使用强化卡...", -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "No battery held. Trying to use Boost...", "Sem bateria. Tentando usar Impulso..." ), -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
                 waitthread WaitForPlayerGetBatteryFromBoost( player )
                 wait 0.1 // defensive fix for script to get batteryOnBack
                 battery = GetBatteryOnBack( player ) // done use boost, check battery again
                 if( !IsValid( battery ) )
                 {
-                    SendHudMessage( player, "获取电池失败!", -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
+                    SendHudMessage( player, LB_MG_Translate( player, "Failed to obtain battery!", "Falha ao obter bateria!" ), -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
                     return
                 }
             }
             else
             {
-                SendHudMessage( player, "未持有电池", -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "No battery held", "Sem bateria" ), -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
                 return
             }
         }
         else
         {
-            SendHudMessage( player, "未持有电池", -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
+            SendHudMessage( player, LB_MG_Translate( player, "No battery held", "Sem bateria" ), -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
             return
         }
     }
     if( !file.noLimitBattery && ( GetShieldHealthMaxWithFix( player ) < 1 || GetShieldHealthWithFix( player ) == GetShieldHealthMaxWithFix( player ) ) )
     {
-        SendHudMessage( player, "护盾已满", -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
+        SendHudMessage( player, LB_MG_Translate( player, "Shield full", "Escudo cheio" ), -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
         if( file.shieldBatteryOverwritesBoost )
         { // re-deploy weapon if shield is full
             player.HolsterWeapon()
@@ -180,7 +180,7 @@ void function TryUseShieldBattery_Threaded( entity player )
                         Rodeo_PilotPicksUpBattery( player, battery )
                     else
                         Rodeo_PilotPicksUpBattery( player, newestBattery )
-                    SendHudMessage( player, "取消使用护盾电池", -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
+                    SendHudMessage( player, LB_MG_Translate( player, "Shield battery use cancelled", "Uso da bateria de escudo cancelado" ), -1, -0.3, 255, 255, 100, 255, 0, 1, 0 )
                 }
             }
             else
@@ -209,7 +209,7 @@ void function TryUseShieldBattery_Threaded( entity player )
     HolsterAndDisableWeapons( player )
     //player.HolsterWeapon()
     //player.Server_TurnOffhandWeaponsDisabledOn()
-	SendHudMessage( player, "正在取出护盾电池\n(按下开火以取消)", -1, -0.3, 255, 255, 100, 255, 0, 1.0, 0 )
+	SendHudMessage( player, LB_MG_Translate( player, "Taking out shield battery\n(Press Fire to cancel)", "Retirando bateria de escudo\n(Pressione Disparar para cancelar)" ), -1, -0.3, 255, 255, 100, 255, 0, 1.0, 0 )
     wait 0.6 // wait for player hoster their weapon
     battery.ClearParent()
     battery.SetParent( player, "PROPGUN" )
@@ -224,9 +224,9 @@ void function TryUseShieldBattery_Threaded( entity player )
         //player.HolsterWeapon() // defensive fix
         //player.Server_TurnOffhandWeaponsDisabledOn()
         if( isAmped )
-            SendHudMessage( player, "正在使用强力护盾电池 [ " + CreateHudProgressBarThroughTime( Time(), startTime, useTime ) + " ]\n(按下开火以取消)", -1, -0.3, 255, 255, 100, 255, 0, 0.2, 0 )
+            SendHudMessage( player, LB_MG_Translate( player, "Using powerful shield battery [ ", "Usando bateria de escudo potente [ " ) + CreateHudProgressBarThroughTime( Time(), startTime, useTime ) + LB_MG_Translate( player, " ]\n(Press Fire to cancel)", " ]\n(Pressione Disparar para cancelar)" ), -1, -0.3, 255, 255, 100, 255, 0, 0.2, 0 )
         else
-            SendHudMessage( player, "正在使用护盾电池 [ " + CreateHudProgressBarThroughTime( Time(), startTime, useTime ) + " ]\n(按下开火以取消)", -1, -0.3, 255, 255, 100, 255, 0, 0.2, 0 )
+            SendHudMessage( player, LB_MG_Translate( player, "Using shield battery [ ", "Usando bateria de escudo [ " ) + CreateHudProgressBarThroughTime( Time(), startTime, useTime ) + LB_MG_Translate( player, " ]\n(Press Fire to cancel)", " ]\n(Pressione Disparar para cancelar)" ), -1, -0.3, 255, 255, 100, 255, 0, 0.2, 0 )
         WaitFrame()
     }
 
@@ -257,7 +257,7 @@ void function TryUseShieldBattery_Threaded( entity player )
     if( shieldToRestore <= file.batteryRegenAmount ) // consider shield is full, not showing a extra fx
         shieldFXHandle.kv.VisibilityFlags = ENTITY_VISIBLE_TO_ENEMY | ENTITY_VISIBLE_TO_FRIENDLY
 
-    SendHudMessage( player, "已回复" + string(shieldToRestore) + "点护盾! ", -1, -0.3, 255, 255, 100, 255, 0, 2, 0 )
+    SendHudMessage( player, LB_MG_Translate( player, "Restored ", "Restaurou " ) + string(shieldToRestore) + LB_MG_Translate( player, " shield points! ", " pontos de escudo! " ), -1, -0.3, 255, 255, 100, 255, 0, 2, 0 )
 
     MessageToPlayer( player, eEventNotifications.Rodeo_PilotAppliedBatteryToYou, player, isAmped )
 

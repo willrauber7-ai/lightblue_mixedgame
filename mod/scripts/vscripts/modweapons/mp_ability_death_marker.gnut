@@ -47,7 +47,7 @@ void function DeathMarkerThink( entity weapon )
         {
             if( IsValid( owner ) )
             {
-                SendHudMessage( owner, "死亡标记已结束", -1, -0.2, 255, 255, 100, 255, 0, 3, 0 )
+                SendHudMessage( owner, LB_MG_Translate( owner, "Death Mark expired", "Marca da Morte terminou" ), -1, -0.2, 255, 255, 100, 255, 0, 3, 0 )
                 EmitSoundOnEntityOnlyToPlayer( owner, owner, "Titan_Legion_Smart_Core_Deactivated_1P" )
             }
             activatingMarkerPlayer.removebyvalue( uid )
@@ -63,7 +63,7 @@ void function DeathMarkerThink( entity weapon )
     //foreach( entity player in GetPlayerArray() )
     //    AddEntityCallback_OnDamaged( player, OnDeathMarkerDamagedPlayer )
 
-    SendHudMessage( owner, "激活死亡标记：\n击中的敌人将被高亮\n击杀玩家时高亮其附近所有玩家", -1, -0.1, 255, 255, 100, 255, 0, DEATH_MARKER_DURATION, 0 )
+    SendHudMessage( owner, LB_MG_Translate( owner, "Activate Death Mark:\nEnemies hit will be highlighted.\nKilling a player highlights all nearby players.", "Ativar Marca da Morte:\nInimigos atingidos ficam destacados.\nEliminar um jogador destaca os jogadores próximos." ), -1, -0.1, 255, 255, 100, 255, 0, DEATH_MARKER_DURATION, 0 )
     EmitSoundOnEntityOnlyToPlayer( owner, owner, "Titan_Legion_Smart_Core_Activated_1P" )
     EmitSoundOnEntityOnlyToPlayer( owner, owner, "Titan_Legion_Smart_Core_Activated_3P" )
     activatingMarkerPlayer.append( uid )

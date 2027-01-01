@@ -84,7 +84,7 @@ bool function HoldingProp_EntityCanBePickedUp( entity ent )
 {
 	if ( !IsValid( ent ) )
 	{
-		//Chat_ServerPrivateMessage( player, "目标不可用", false )
+		// EN: Chat_ServerPrivateMessage( player, "Target unavailable", false ) | PT-BR: Chat_ServerPrivateMessage( player, "Alvo indisponível", false )
 		return false
 	}
 
@@ -94,12 +94,12 @@ bool function HoldingProp_EntityCanBePickedUp( entity ent )
 	{
 		if ( !HOLDING_PROP_ALLOWED_CLASSES.contains( ent.GetClassName() ) )
 		{
-			//Chat_ServerPrivateMessage( player, "不可用的类型, 目标为: " + traceResult.hitEnt.GetClassName(), false )
+			// EN: Chat_ServerPrivateMessage( player, "Invalid type, target: " + traceResult.hitEnt.GetClassName(), false ) | PT-BR: Chat_ServerPrivateMessage( player, "Tipo inválido, alvo: " + traceResult.hitEnt.GetClassName(), false )
 			return false
 		}
 		if ( ent.GetOwner() != null || ent.GetBossPlayer() != null )
 		{
-			//Chat_ServerPrivateMessage( player, "该物体拥有主人", false )
+			// EN: Chat_ServerPrivateMessage( player, "This object has an owner", false ) | PT-BR: Chat_ServerPrivateMessage( player, "Este objeto possui dono", false )
 			return false
 		}
 	}
@@ -107,7 +107,7 @@ bool function HoldingProp_EntityCanBePickedUp( entity ent )
 	if ( IsValid( ent.GetParent() ) )
 	{
 		if ( ent.GetParent().GetScriptName() == HOLDING_PROP_MOVER_SCRIPTNAME )
-			//Chat_ServerPrivateMessage( player, "已有一人在控制该物体", false )
+			// EN: Chat_ServerPrivateMessage( player, "Someone is already controlling this object", false ) | PT-BR: Chat_ServerPrivateMessage( player, "Alguém já controla este objeto", false )
 		return false // never controls entity with parent
 	}
 

@@ -68,7 +68,7 @@ void function NotifyOffhandChange( entity player, string prevOffhand, string new
 	string prevName = GetOffhandWeaponNameFromClassName( prevOffhand )
 	string newName = GetOffhandWeaponNameFromClassName( newOffhand )
 
-	NSSendInfoMessageToPlayer( player, prevName + " 已被替換至 " + newName )
+	NSSendInfoMessageToPlayer( player, LB_MG_Render( player, prevName + LB_MG_Translate( player, " has been replaced by ", " foi substituído por " ) + newName ) )
 }
 
 void function NotifyOffhandChangeWhenIntroEnd( entity player, string prevOffhand, string newOffhand )
@@ -116,33 +116,33 @@ void function AnnounceCurrentMutatorToPlayer( entity player )
 		case "": // no mutator selected
 			return
 		case "acceleration":
-			//ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"擊殺敵人來獲取加速\", \"隨機突變已選取\" )" )
-			NSSendAnnouncementMessageToPlayer( player, "擊殺敵人以獲取加速", "隨機突變已選取", < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
+			// EN: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Kill enemies to gain speed\", \"Random mutator selected\" )" ) | PT-BR: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Elimine inimigos para ganhar velocidade\", \"Mutador aleatório selecionado\" )" )
+			NSSendAnnouncementMessageToPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Kill enemies to gain speed", "Elimine inimigos para ganhar velocidade" ) ) , LB_MG_Render( player, LB_MG_Translate( player, "Random mutator selected", "Mutador aleatório selecionado" ) ) , < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
 			break
 		case "switchcharoo":
-			//ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"擊殺敵人后交換位置與速度\", \"隨機突變已選取\" )" )
-			NSSendAnnouncementMessageToPlayer( player, "擊殺敵人后交換位置", "隨機突變已選取", < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
+			// EN: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Swap position and speed after a kill\", \"Random mutator selected\" )" ) | PT-BR: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Troque posição e velocidade após eliminar\", \"Mutador aleatório selecionado\" )" )
+			NSSendAnnouncementMessageToPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Swap positions after killing enemies", "Troque de posição após eliminar inimigos" ) ) , LB_MG_Render( player, LB_MG_Translate( player, "Random mutator selected", "Mutador aleatório selecionado" ) ) , < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
 			break
 		case "weaponstealing":
-			//ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"擊殺敵人以奪取其裝備\", \"隨機突變已選取\" )" )
-			NSSendAnnouncementMessageToPlayer( player, "擊殺敵人后奪取其裝備", "隨機突變已選取", < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
+			// EN: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Kill enemies to steal their loadout\", \"Random mutator selected\" )" ) | PT-BR: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Elimine inimigos para roubar equipamento\", \"Mutador aleatório selecionado\" )" )
+			NSSendAnnouncementMessageToPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Steal enemy loadout after killing them", "Roube o equipamento do inimigo após eliminá-lo" ) ) , LB_MG_Render( player, LB_MG_Translate( player, "Random mutator selected", "Mutador aleatório selecionado" ) ) , < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
 			break
 		case "moongravity":
-			//ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"在室外得到低重力\", \"隨機突變已選取\" )" )
-			NSSendAnnouncementMessageToPlayer( player, "在室外獲得低重力", "隨機突變已選取", < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
+			// EN: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Gain low gravity outdoors\", \"Random mutator selected\" )" ) | PT-BR: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Gravidade reduzida ao ar livre\", \"Mutador aleatório selecionado\" )" )
+			NSSendAnnouncementMessageToPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Gain low gravity outdoors", "Gravidade reduzida ao ar livre" ) ) , LB_MG_Render( player, LB_MG_Translate( player, "Random mutator selected", "Mutador aleatório selecionado" ) ) , < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
 			break
 		case "elitist":
-			//ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"空速受限，速度低時降低生命\", \"隨機突變已選取\" )" )
-			NSSendAnnouncementMessageToPlayer( player, "速度低時降低生命", "隨機突變已選取", < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
+			// EN: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Air speed limited; lose health at low speed\", \"Random mutator selected\" )" ) | PT-BR: ClientCommand( player, "script_client AnnouncementMessage( GetLocalClientPlayer(), \"Velocidade aérea limitada; perca vida em baixa velocidade\", \"Mutador aleatório selecionado\" )" )
+			NSSendAnnouncementMessageToPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Lose health at low speed", "Perca vida em baixa velocidade" ) ) , LB_MG_Render( player, LB_MG_Translate( player, "Random mutator selected", "Mutador aleatório selecionado" ) ) , < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
 			break
 		case "classwar":
-			NSSendAnnouncementMessageToPlayer( player, "所有玩家同時使用隨機一名玩家的配裝", "隨機突變已選取", < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
+			NSSendAnnouncementMessageToPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "All players use a randomly selected player's loadout", "Todos os jogadores usam o equipamento de um jogador aleatório" ) ) , LB_MG_Render( player, LB_MG_Translate( player, "Random mutator selected", "Mutador aleatório selecionado" ) ) , < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
 			break
 		case "twingrenades":
-			NSSendAnnouncementMessageToPlayer( player, "獲得兩種重火力, 無戰術技能", "隨機突變已選取", < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
+			NSSendAnnouncementMessageToPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Gain two ordnance types, no tactical ability", "Receba dois tipos de arremessáveis, sem habilidade tática" ) ) , LB_MG_Render( player, LB_MG_Translate( player, "Random mutator selected", "Mutador aleatório selecionado" ) ) , < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
 			break
 		case "twintacticals":
-			NSSendAnnouncementMessageToPlayer( player, "獲得兩種戰術技能, 無重火力", "隨機突變已選取", < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
+			NSSendAnnouncementMessageToPlayer( player, LB_MG_Render( player, LB_MG_Translate( player, "Gain two tactical abilities, no ordnance", "Receba duas habilidades táticas, sem arremessáveis" ) ) , LB_MG_Render( player, LB_MG_Translate( player, "Random mutator selected", "Mutador aleatório selecionado" ) ) , < 255, 0, 0 >, 2, 1 ) // 1 means ANNOUNCEMENT_STYLE_QUICK
 			break
 		default:
 			return
@@ -156,34 +156,34 @@ string function GetOffhandWeaponNameFromClassName( string className )
 	switch( className )
 	{
 		case "mp_ability_cloak":
-			return "隱形"
+			return "[LBMG:208]"
 		case "mp_ability_grapple":
-			return "鈎爪"
+			return "[LBMG:209]"
 		case "mp_ability_heal":
-			return "興奮藥劑"
+			return "[LBMG:210]"
 		case "mp_ability_holopilot":
-			return "幻影鐡馭"
+			return "[LBMG:211]"
 		case "mp_ability_shifter":
-			return "瞬間轉移"
+			return "[LBMG:212]"
 		case "mp_weapon_grenade_sonar":
-			return "脈衝刀"
+			return "[LBMG:213]"
 		case "mp_weapon_deployable_cover":
-			return "A障壁"
+			return "[LBMG:214]"
 
 		case "mp_weapon_satchel":
-			return "炸彈包"
+			return "[LBMG:215]"
 		case "mp_weapon_grenade_electric_smoke":
-			return "電子煙幕手榴彈"
+			return "[LBMG:216]"
 		case "mp_weapon_grenade_emp":
-			return "電弧手榴彈"
+			return "[LBMG:217]"
 		case "mp_weapon_grenade_gravity":
-			return "重力星"
+			return "[LBMG:218]"
 		case "mp_weapon_frag_grenade":
-			return "破片手榴彈"
+			return "[LBMG:219]"
 		case "mp_weapon_thermite_grenade":
-			return "飛火星"
+			return "[LBMG:220]"
 	}
-	return "未知武器"
+	return "[LBMG:221]"
 }
 
 string function GetRandomMutator_ReturnString()

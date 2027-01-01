@@ -132,7 +132,7 @@ void function PopulatePilotLoadout(entity player)
         player.GiveOffhandWeapon(file.StoredPilotLoadout.special, OFFHAND_LEFT,   file.StoredPilotLoadout.specialMods)
         player.SetPlayerSettings( file.StoredPilotLoadout.setFile )
 
-        NSSendInfoMessageToPlayer( player, "正在使用 " + file.storedPilotName + " 的配裝! " )
+        NSSendInfoMessageToPlayer( player, LB_MG_Translate( player, "Using ", "Usando " ) + file.storedPilotName + LB_MG_Translate( player, "'s loadout! ", " e seu equipamento! " ) )
     }
 }
 
@@ -168,7 +168,7 @@ void function ClassWarLoadoutSettingsThink()
         {
             foreach( entity player in GetPlayerArray() )
 			{
-                NSSendLargeMessageToPlayer( player, "配裝已更新! ", "現在起將使用 " + file.storedPilotName + " 的配裝", 10, "rui/callsigns/callsign_69_col" )
+                NSSendLargeMessageToPlayer( player, LB_MG_Translate( player, "Loadout updated! ", "Equipamento atualizado! " ), LB_MG_Translate( player, "Now using ", "A partir de agora usando " ) + file.storedPilotName + LB_MG_Translate( player, "'s loadout", " e seu equipamento" ), 10, "rui/callsigns/callsign_69_col" )
 				OnPlayerRespawn( player ) // change loadout immediately
 			}
 		}

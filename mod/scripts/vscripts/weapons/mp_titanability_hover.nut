@@ -61,7 +61,7 @@ var function OnWeaponPrimaryAttack_TitanHover( entity weapon, WeaponPrimaryAttac
 		if( weapon.HasMod( JET_PACK_MOD ) ) // so player won't consume ammo
 		{
 			#if SERVER
-				SendHudMessage(flyer, "喷气背包为被动技能\n跳跃耗尽后再次按下跳跃以使用", -1, -0.3, 255, 255, 100, 255, 0, 2, 0)
+				SendHudMessage(flyer, LB_MG_Translate( flyer, "Jetpack is passive\nPress Jump again after exhausting jumps to use.", "Mochila a Jato é passiva\nPressione Pular novamente após esgotar os saltos para usar." ), -1, -0.3, 255, 255, 100, 255, 0, 2, 0)
 			#endif
 			return 0
 		}

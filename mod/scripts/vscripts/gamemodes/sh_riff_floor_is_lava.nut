@@ -83,7 +83,7 @@ float function GetFogHeight()
 	string mapName = GetMapName()
 
 	// --------------------------------------------------
-	// 这里是一代地图(这个模式是一代留下来的)
+	// EN: These are Titanfall 1 maps (this mode originated in the first game). | PT-BR: Estes são mapas de Titanfall 1 (o modo veio do primeiro jogo).
 	// --------------------------------------------------
 	file.lethalFogHeights = {}
 	file.lethalFogHeights[ "mp_angel_city" ] <- 216.0 // cp ctf mfd
@@ -121,7 +121,7 @@ float function GetFogHeight()
 	// TODO: really need a modular system here
 	
 	// --------------------------------------------------
-	// 下面的是二代地图
+	// EN: These are Titanfall 2 maps. | PT-BR: Estes são mapas de Titanfall 2.
 	// --------------------------------------------------
 	file.lethalFogHeights[ "mp_colony02" ] <- 270.0 // map changed name from tf1 => tf2
 	file.lethalFogHeights[ "mp_glitch" ] <- 200.0

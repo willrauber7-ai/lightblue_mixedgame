@@ -11,8 +11,8 @@ const string ANSI_COLOR_YELLOW = "\x1b[38;5;11m"
 
 const array<string> CONNECTING_NOTIFICATIONS = 
 [
-	ANSI_COLOR_ORANGE + "仅可以使用滑铲进行地面移动！" + ANSI_COLOR_END,
-	ANSI_COLOR_YELLOW + "反泰坦武器替换为榴弹跳垒球" + ANSI_COLOR_END
+	ANSI_COLOR_ORANGE + "[LBMG:338]" + ANSI_COLOR_END,
+	ANSI_COLOR_YELLOW + "[LBMG:339]" + ANSI_COLOR_END
 ]
 
 void function GameModifier_ForceSlide_Init()
@@ -35,7 +35,7 @@ void function OnPlayerGetsPilotLoadout( entity player, PilotLoadoutDef p )
 void function OnClientConnected( entity player )
 {
 	foreach ( string notification in CONNECTING_NOTIFICATIONS )
-	    Chat_ServerPrivateMessage( player, notification, false, false )
+	    Chat_ServerPrivateMessage( player, LB_MG_Render( player, notification ) , false, false )
 }
 
 const array<string> ANTITITAN_WEAPONS = // replace these weapons with rocket jumper softball

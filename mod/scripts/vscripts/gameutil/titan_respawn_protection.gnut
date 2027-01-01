@@ -6,60 +6,60 @@ global function Titan_Respawn_Protection_Init
 global function Titan_Respawn_Protection_Enabled_Init
 global function TitanRespawnProtection_SetEnabled
 
-// 保护持续时间(为负值则为无限持续，即直至被手动取消会一直存在，为0则关闭)
+// EN: Protection duration (negative = infinite until cancelled manually; zero = disabled). | PT-BR: Duração da proteção (negativo = infinita até cancelamento manual; zero = desativada).
 const float PROTECTION_MAX_TIME             = 10.0
-// 玩家最多能携带护盾移动多大半径，这里的单位是游戏内计量单位
+// EN: Maximum radius a player can move with the shield, in game units. | PT-BR: Raio máximo que o jogador pode percorrer com o escudo, em unidades do jogo.
 const int PROTECTION_MAX_DISTANCE           = 64
-// 保护期间其他玩家是否会与该玩家产生碰撞，子弹是否可穿过被保护的玩家(玩家本人仍会与其他玩家产生碰撞)
+// EN: Whether other players collide with the protected player and whether bullets pass through (the protected player still collides with others). | PT-BR: Se outros jogadores colidem com o protegido e se projéteis o atravessam (o protegido ainda colide com outros).
 const bool PROTECTION_NO_COLLISTION         = true
-// 圆顶护罩是否有实质效果，若为否则只有视觉
+// EN: Whether the dome shield has a physical effect; otherwise visual only. | PT-BR: Se o escudo em domo tem efeito físico; caso contrário, apenas visual.
 const bool PROTECTION_DOME_SOLID            = false
-// 保护期间，玩家为武器充能是否会取消护盾(如镭射炮、能量吸收和电浆磁轨炮)
+// EN: Whether charging a weapon cancels protection (e.g. Laser Shot, Energy Siphon and Plasma Railgun). | PT-BR: Se carregar uma arma cancela a proteção (p. ex. Disparo Laser, Dreno de Energia e Canhão de Plasma).
 const bool CHARGE_BREAKS_PROTECTION         = true
-// 开局多久后复活的玩家才会触发重生保护，单位为秒
+// EN: Seconds after the match begins before respawning players trigger respawn protection. | PT-BR: Segundos após o início da partida até os jogadores que renascem ativarem a proteção de renascimento.
 const float PROTECTION_GRACE_PERIOD         = 10.0
 
-// 是否在未切换至泰坦视角时就播放提示，这会覆写一些在泰坦降落过程中发出的提示，如titan_replace
+// EN: Whether to show the hint before switching to Titan view (overrides certain Titanfall hints such as titan_replace). | PT-BR: Se exibe a dica antes de mudar à visão do Titã (sobrepõe certas dicas de queda do Titã, como titan_replace).
 const bool HINT_SHOW_WHILE_HOTDROPPING      = false
-// 保护时的文字提示(根据显示百分比的设置，将会转为显示玩家的剩余时间和距离)
-const string PROTECTION_HINT                = "启用重生保护：\n你将在第一次攻击或为武器充电前保持无敌(不可近战或处决)，移动将取消保护\n"
-// 文字提示被剩余时间替换前最少可以存在多久，可以让玩家在距离设定很低的情况下也看清提示，单位为秒
+// EN: Protection hint (depending on percentage settings, it changes to remaining time/distance). | PT-BR: Dica da proteção (conforme as porcentagens, passa a mostrar tempo/distância restante).
+const string PROTECTION_HINT                = "[LBMG:058]"
+// EN: Minimum display time before the hint changes to remaining time, so players can read it even at a small distance setting (seconds). | PT-BR: Tempo mínimo da dica antes de mudar ao tempo restante, para leitura mesmo com distância configurada pequena (segundos).
 const float PROTECTION_HINT_MIN_DURATION    = 6
-// 若保护时间达到了这个百分比，将显示"保护时间剩余"的提示
+// EN: When protection time reaches this percentage, show the remaining protection time hint. | PT-BR: Quando o tempo de proteção alcançar esta porcentagem, mostrar o aviso de tempo restante.
 const float HINT_TIME_PERCENT               = 0.7
-// 若移动距离达到了这个百分比，将显示"保护距离剩余"的提示
+// EN: When travelled distance reaches this percentage, show remaining protected distance. | PT-BR: Quando a distância percorrida atingir esta porcentagem, mostrar a distância protegida restante.
 const float HINT_DISTANCE_PERCENT           = 1.0
 
-// 保护结束后，玩家还需等待多久才可以处决，单位为秒
+// EN: Seconds to wait after protection ends before executions are allowed. | PT-BR: Segundos de espera após a proteção acabar até permitir execuções.
 const int EXECUTION_DELAY                   = 2
 
-// 是否允许保护期间自爆
+// EN: Whether self-destruct is allowed during protection. | PT-BR: Se a autodestruição é permitida durante a proteção.
 const bool SUICIDE_ENABLED                  = true
-// 若启用自爆，额外增加的文字提示
-const string SUICIDE_HINT                   = "若对重生点不满意或想要更换装备，长按 下机 可以自爆并重新复活"
-// 自爆所需的按键时长
+// EN: Extra hint when self-destruct is enabled. | PT-BR: Dica adicional se a autodestruição estiver ativa.
+const string SUICIDE_HINT                   = "[LBMG:065]"
+// EN: Time to hold the self-destruct button. | PT-BR: Tempo de pressionamento do botão de autodestruição.
 const float SUICIDE_HOLD_TIME               = 0.5
-// 是否在玩家尝试自爆时保持保护(开启：按住自爆时，超出时间或超出距离依然会保持护盾，以防玩家误触导致无法自爆)
+// EN: Maintain protection while self-destructing (when enabled, shield remains when holding self-destruct even if time or distance runs out, avoiding an accidental cancellation). | PT-BR: Manter proteção ao se autodestruir (se ativo, o escudo permanece enquanto o botão estiver pressionado apesar de ultrapassar tempo/distância, evitando cancelamento acidental).
 const bool SUICIDE_OVERTIME_ENABLED         = false
-// 开局多久后复活的玩家才可以选择自爆，单位为秒
+// EN: Seconds after match starts before respawning players can self-destruct. | PT-BR: Segundos após início da partida até jogadores que renascem poderem se autodestruir.
 const float SUICIDE_GRACE_PERIOD            = 30.0
 
-// 在这里写队友可以看到的护盾颜色，复活时随机抽取一个(格式为< R, G, B >)
+// EN: Shield colors visible to teammates; select one randomly on respawn (format < R, G, B >). | PT-BR: Cores do escudo visíveis aos aliados; uma aleatória por renascimento (formato < R, G, B >).
 const array<vector> BUBBLE_COLOR_FRIENDLY =
 [
-    < 87, 151, 219 >,       // 这是默认的友方蓝色，像这样用半角逗号分隔即可
+    < 87, 151, 219 >,       // EN: Default friendly blue; separate entries with ASCII commas as shown. | PT-BR: Azul aliado padrão; separe entradas por vírgulas ASCII como mostrado.
 
-    < 0, 190, 0 >,          // 这是绿色，只是举个例子，可以删掉
-    < 128, 0, 128 >,        // 这是紫色，只是举个例子，可以删掉
+    < 0, 190, 0 >,          // EN: Green example; may be removed. | PT-BR: Exemplo verde; pode ser removido.
+    < 128, 0, 128 >,        // EN: Purple example; may be removed. | PT-BR: Exemplo roxo; pode ser removido.
 ]
 
-// 在这里写敌人可以看到的护盾颜色，复活时随机抽取一个(格式为< R, G, B >)
+// EN: Shield colors visible to enemies, randomly selected on respawn (< R, G, B >). | PT-BR: Cores do escudo visíveis aos inimigos, escolhidas aleatoriamente ao renascer (< R, G, B >).
 const array<vector> BUBBLE_COLOR_ENEMY =
 [
-    < 255, 120, 32 >,       // 这是默认的敌对红色，像这样用半角逗号分隔即可
+    < 255, 120, 32 >,       // EN: Default enemy red; separate entries with ASCII commas. | PT-BR: Vermelho inimigo padrão; separe entradas por vírgulas ASCII.
 
-    < 0, 190, 0 >,          // 这是绿色，只是举个例子，可以删掉
-    < 128, 0, 128 >,        // 这是紫色，只是举个例子，可以删掉
+    < 0, 190, 0 >,          // EN: Green example; may be removed. | PT-BR: Exemplo verde; pode ser removido.
+    < 128, 0, 128 >,        // EN: Purple example; may be removed. | PT-BR: Exemplo roxo; pode ser removido.
 ]
 
 struct
@@ -159,7 +159,7 @@ void function GiveTitanProtection_Threaded( entity player, entity titan )
     if ( suicideEnable )
         message += SUICIDE_HINT
     if ( HINT_SHOW_WHILE_HOTDROPPING )
-        SendHudMessage( player, message, -1, -0.3, 255, 255, 0, 255, 0.5, 5, 0 ) // notify the player here
+        SendHudMessage( player, LB_MG_Render( player, message ) , -1, -0.3, 255, 255, 0, 255, 0.5, 5, 0 ) // notify the player here
     
     if ( !IsValid( titan ) ) // since we can't just do a titan.EndSignal(), should check this
         return
@@ -296,7 +296,7 @@ void function DisableProtectionOnPlayer( entity player, entity bubbleShield )
 	if ( IsAlive( player ) )
     {
         if ( GetGameState() == eGameState.Playing ) // don't update the message while in other states
-            SendHudMessage( player, "重生保护已结束",  -1, -0.3, 255, 255, 0, 255, 0.15, 3, 1 )
+            SendHudMessage( player, LB_MG_Render( player, LB_MG_Translate( player, "Respawn protection ended", "Proteção de renascimento encerrada" ) ) ,  -1, -0.3, 255, 255, 0, 255, 0.15, 3, 1 )
 
 		player.ClearNPCPriorityOverride()
         thread DelayedReEnableSyncedMelee( player )
@@ -413,7 +413,7 @@ void function UpdatePlayerProtectionMessage( entity player )
             if ( timePassed > PROTECTION_MAX_TIME * HINT_TIME_PERCENT || messageStarted ) // half time passed! if message has started we always display it
             {
                 int timeLeft = int ( PROTECTION_MAX_TIME - timePassed ) + 1 // better +1 since we've cast it to int
-                message += "保护时间剩余: " + string( timeLeft ) + "\n"
+                message += "[LBMG:076]" + string( timeLeft ) + "\n"
             }
         }
 
@@ -421,7 +421,7 @@ void function UpdatePlayerProtectionMessage( entity player )
 		if ( dist > PROTECTION_MAX_DISTANCE * HINT_DISTANCE_PERCENT || messageStarted ) // half the distance traveled! if message has started we always display it
         {
             int distLeft = int ( PROTECTION_MAX_DISTANCE - dist ) + 1 // better +1 since we've cast it to int
-			message += "保护距离剩余: " + string( distLeft ) + "\n"
+			message += "[LBMG:077]" + string( distLeft ) + "\n"
         }
 
         if ( message != "" && Time() > replaceMsgAllowedTime ) // first time the message is not empty and the min duration has passed we mark as player started message
@@ -432,9 +432,9 @@ void function UpdatePlayerProtectionMessage( entity player )
             if ( !( player.UseButtonPressed() && suicideEnable ) ) // player may trying to suicide, dont update these messages if so
             {
                 if ( messageStarted )
-                    SendHudMessage( player, message,  -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
+                    SendHudMessage( player, LB_MG_Render( player, message ) ,  -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
                 else
-                    SendHudMessage( player, defaultMessage, -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
+                    SendHudMessage( player, LB_MG_Render( player, defaultMessage ) , -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
             }
         }
 
@@ -485,7 +485,7 @@ void function PlayerTryTitanSuicide( entity player )
     bool suicideSuccess = false
     while ( player.UseButtonPressed() )
     {
-        SendHudMessage( player, "正在进行自爆... [ " + CreateHudProgressStringThroughTime( Time(), startTime, useTime ) + " ]", -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
+        SendHudMessage( player, LB_MG_Render( player, LB_MG_Translate( player, "Self-destructing... [ ", "Autodestruição... [ " ) + CreateHudProgressStringThroughTime( Time(), startTime, useTime ) + " ]" ) , -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
         if ( Time() > endTime ) // time out!
         {
             suicideSuccess = true // mark as succeeded

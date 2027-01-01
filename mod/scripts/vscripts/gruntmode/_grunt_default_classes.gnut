@@ -229,8 +229,8 @@ void function BecomeAssaultGrunt( entity player )
 		$"models/humans/grunts/imc_grunt_smg.mdl",							// imc player model
 		$"models/humans/grunts/mlt_grunt_smg.mdl",							// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"突擊步兵",																// title
-		"以突擊步兵重生"												 		// respawn notification
+		"Assault Grunt",																// title
+		LB_MG_Translate( player, "Respawn as Assault Grunt", "Renascer como Infantaria de Assalto" )												 		// respawn notification
 	)
 
 	//player.GetMeleeWeapon().AddMod( "fake_grunt_melee" ) // model has grunt melee activity, use it
@@ -251,8 +251,8 @@ void function BecomeHeavyGrunt( entity player )
 		$"models/humans/grunts/imc_grunt_lmg.mdl",							// imc player model
 		$"models/humans/grunts/mlt_grunt_lmg.mdl",							// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"重裝步兵",																// title
-		"以重裝步兵重生"												 		// respawn notification
+		"Heavy Grunt",																// title
+		LB_MG_Translate( player, "Respawn as Heavy Grunt", "Renascer como Infantaria Pesada" )												 		// respawn notification
 	)
 
 	player.GetMainWeapons()[0].AddMod( "gm_heavy" ) // damage nerfed spitfire
@@ -274,8 +274,8 @@ void function BecomeRiflemanGrunt( entity player )
 		$"models/humans/grunts/imc_grunt_rifle.mdl",						// imc player model
 		$"models/humans/grunts/mlt_grunt_rifle.mdl",						// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"步槍兵",																// title
-		"以步槍兵重生"												 			// respawn notification
+		"Rifleman",																// title
+		LB_MG_Translate( player, "Respawn as Rifleman", "Renascer como Fuzileiro" )												 			// respawn notification
 	)
 
 	//player.GetMeleeWeapon().AddMod( "fake_grunt_melee" ) // model has grunt melee activity, use it
@@ -296,8 +296,8 @@ void function BecomeShotgunGrunt( entity player )
 		$"models/humans/grunts/imc_grunt_shotgun.mdl",						// imc player model
 		$"models/humans/grunts/mlt_grunt_shotgun.mdl",						// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"霰彈步兵",																// title
-		"以霰彈步兵重生"												 		// respawn notification
+		"Shotgun Grunt",																// title
+		LB_MG_Translate( player, "Respawn as Shotgun Grunt", "Renascer como Infantaria de Escopeta" )												 		// respawn notification
 	)
 
 	player.GetMainWeapons()[0].AddMod( "gm_shotgun" ) // fire-rate nerfed eva-8
@@ -319,8 +319,8 @@ void function BecomeSniperGrunt( entity player )
 		$"models/humans/grunts/imc_grunt_lmg.mdl",							// imc player model
 		$"models/humans/grunts/mlt_grunt_lmg.mdl",							// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"狙擊步兵",																// title
-		"以狙擊步兵重生"												 		// respawn notification
+		"Sniper Grunt",																// title
+		LB_MG_Translate( player, "Respawn as Sniper Grunt", "Renascer como Infantaria de Precisão" )												 		// respawn notification
 	)
 
 	player.GetMainWeapons()[0].AddMod( "gm_sniper" ) // nerfed dmr
@@ -342,8 +342,8 @@ void function BecomeEngineer( entity player )
 		$"models/humans/pilots/pilot_heavy_roog_f.mdl",						// imc player model
 		$"models/humans/pilots/pilot_heavy_roog_f.mdl",						// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"工程師",																// title
-		"以工程師重生：携帶一架炮臺"											// respawn notification
+		"Engineer",																// title
+		LB_MG_Translate( player, "Respawn as Engineer: carries a turret", "Renascer como Engenheiro: carrega uma torreta" )											// respawn notification
 	)
 
 	player.GetMeleeWeapon().AddMod( "fake_human_melee" ) // model doesn't have grunt melee activity
@@ -481,8 +481,8 @@ void function BecomeSpecialistGrunt( entity player )
 		$"",																// imc player model
 		$"",																// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"特種步兵",																// title
-		"以特種步兵重生：可釋放兩架無人機"										// respawn notification
+		"Special Forces Grunt",																// title
+		LB_MG_Translate( player, "Respawn as Special Forces Grunt: deploys two drones", "Renascer como Infantaria Especial: pode lançar dois drones" )										// respawn notification
 	)
 
 	//player.GetMeleeWeapon().AddMod( "fake_grunt_melee" ) // model has grunt melee activity, use it
@@ -657,7 +657,7 @@ void function SpecialistGruntRecallDrones( entity player )
 	{
 		if ( Time() - lastNotifyTime >= SPECIALIST_GRUNT_NOTIFICATION_COOLDOWN ) // notification cooldown
 		{
-			SendHudMessage( player, "沒有無人機在場",  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
+			SendHudMessage( player, LB_MG_Translate( player, "No drones deployed", "Nenhum drone em campo" ),  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
 			specialistGrunt.classTable[player].lastNotifyTime = Time() // update
 		}
 		return
@@ -667,7 +667,7 @@ void function SpecialistGruntRecallDrones( entity player )
 	{
 		if ( Time() - lastNotifyTime >= SPECIALIST_GRUNT_NOTIFICATION_COOLDOWN ) // notification cooldown
 		{
-			SendHudMessage( player, "不可連續召喚",  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
+			SendHudMessage( player, LB_MG_Translate( player, "Cannot summon repeatedly", "Não é possível convocar consecutivamente" ),  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
 			specialistGrunt.classTable[player].lastNotifyTime = Time() // update
 		}
 		return
@@ -737,8 +737,8 @@ void function BecomeShieldCaptain( entity player )
 		$"models/humans/grunts/imc_grunt_shield_captain.mdl",				// imc player model
 		$"models/humans/grunts/imc_grunt_shield_captain.mdl",				// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"盾牌隊長",																// title
-		"以盾牌隊長重生：擁有一面緩慢移動的護盾"									// respawn notification
+		"Shield Captain",																// title
+		LB_MG_Translate( player, "Respawn as Shield Captain: has a slow-moving shield", "Renascer como Capitão de Escudo: possui um escudo de movimento lento" )									// respawn notification
 	)
 
 	//player.GetMeleeWeapon().AddMod( "fake_grunt_melee" ) // model has grunt melee activity, use it
@@ -771,8 +771,8 @@ void function BecomeShockGrunt( entity player )
 		$"models/humans/pilots/pilot_medium_stalker_m.mdl",					// imc player model
 		$"models/humans/pilots/pilot_medium_stalker_m.mdl",					// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"電擊步兵",																// title
-		"以電擊步兵重生：携帶一個電弧陷阱"											// respawn notification
+		"Arc Grunt",																// title
+		LB_MG_Translate( player, "Respawn as Arc Grunt: carries an Arc Trap", "Renascer como Infantaria de Arco: carrega uma Armadilha de Arco" )											// respawn notification
 	)
 
 	//player.GetMeleeWeapon().AddMod( "fake_grunt_melee" ) // model has grunt melee activity, use it
@@ -809,8 +809,8 @@ void function WaitForSpectrePlayerDrop( entity player )
 		$"",																// imc player model
 		$"",																// mlt player model
 		["normal_wallclimb"],												// class mods
-		"幽靈戰士",																// title
-		"以幽靈戰士重生：可以二段跳躍"												// respawn notification
+		"Spectre",																// title
+		LB_MG_Translate( player, "Respawn as Spectre: can double jump", "Renascer como Espectro: pode dar salto duplo" )												// respawn notification
 	)
 
 	//player.GiveWeapon( "mp_weapon_defender", ["at_low_stockpile"] ) // 15 stockpile charge rifle
@@ -834,8 +834,8 @@ void function BecomeSonarPulser( entity player )
 		$"models/humans/pilots/pilot_medium_reaper_m.mdl",					// imc player model
 		$"models/humans/pilots/pilot_medium_reaper_m.mdl",					// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"聲納步兵",																// title
-		"以聲納步兵重生"														// respawn notification
+		"Sonar Grunt",																// title
+		LB_MG_Translate( player, "Respawn as Sonar Grunt", "Renascer como Infantaria de Sonar" )														// respawn notification
 	)
 
 	//player.GiveWeapon( "mp_weapon_defender", ["at_low_stockpile"] ) // 15 stockpile charge rifle
@@ -858,8 +858,8 @@ void function BecomeNinja( entity player )
 		$"models/humans/pilots/pilot_medium_geist_f.mdl",					// imc player model
 		$"models/humans/pilots/pilot_medium_geist_f.mdl",					// mlt player model
 		["disable_doublejump"],												// class mods
-		"忍者",																	// title
-		"以忍者重生：無主武器，生命較高，可以跑墻。携帶煙霧發射器，投擲物會自動回復"		// respawn notification
+		"Ninja",																	// title
+		LB_MG_Translate( player, "Respawn as Ninja: no primary weapon, more health, can wall-run. Carries a smoke launcher; ordnance replenishes automatically.", "Renascer como Ninja: sem arma primária, mais vida e pode correr na parede. Carrega lançador de fumaça; arremessáveis recarregam automaticamente." )		// respawn notification
 	)
 
 	player.SetMaxHealth( 150 ) // higher health
@@ -901,7 +901,7 @@ void function NinjaForcedWeapon( entity player, array<entity> allowedWeapons, ar
 			player.TakeWeaponNow( activeWeapon.GetWeaponClassName() ) // take it!
 			if ( player.GetMainWeapons().len() > 0 ) // has another weapon
 				player.SetActiveWeaponBySlot( 0 ) // swap to it
-			//SendHudMessage( player, "忍者不可以使用其他武器",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )
+			// EN: SendHudMessage( player, "Ninja cannot use other weapons",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 ) | PT-BR: SendHudMessage( player, "Ninja não pode usar outras armas",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )
 		}
 	}
 }
@@ -918,8 +918,8 @@ void function BecomeBeastKing( entity player )
 		$"models/humans/pilots/pilot_heavy_drex_m.mdl",					    // imc player model
 		$"models/humans/pilots/pilot_heavy_drex_m.mdl",					    // mlt player model
 		["normal_wallclimb"],												// class mods
-		"馴獸師",																// title
-		"以馴獸師重生：携帶一隻獵獸(每10s重生)，按 USE 召喚至指定位置。生命略高，可以二段跳躍。無主武器"				    // respawn notification
+		"Beast Tamer",																// title
+		LB_MG_Translate( player, "Respawn as Beast Tamer: has a Prowler (respawns every 10s); press USE to summon it to a location. Higher health, double jump, no primary weapon.", "Renascer como Domador: possui um Prowler (renasce a cada 10s); pressione USE para convocá-lo a um local. Mais vida, salto duplo, sem arma primária." )				    // respawn notification
 	)
 	
     player.SetMaxHealth( 125 ) // higher health
@@ -1006,7 +1006,7 @@ void function BeastKingRecallProwler( entity player )
     {
 		if ( Time() - lastNotifyTime >= BEAST_KING_NOTIFICATION_COOLDOWN ) // notification cooldown
 		{
-        	SendHudMessage( player, "獵獸已死亡",  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
+            SendHudMessage( player, LB_MG_Translate( player, "Prowler has died", "O Prowler morreu" ),  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
 			beastKing.classTable[player].lastNotifyTime = Time() // update
 		}
         return
@@ -1015,7 +1015,7 @@ void function BeastKingRecallProwler( entity player )
     {
 		if ( Time() - lastNotifyTime >= BEAST_KING_NOTIFICATION_COOLDOWN ) // notification cooldown
 		{
-        	SendHudMessage( player, "不可連續召喚",  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
+            SendHudMessage( player, LB_MG_Translate( player, "Cannot summon repeatedly", "Não é possível convocar consecutivamente" ),  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
 			beastKing.classTable[player].lastNotifyTime = Time() // update
 		}
         return
@@ -1077,7 +1077,7 @@ void function BeastKingProwlerSpawner( entity player, float delay = 0.0 ) // the
 			}
 			else if ( !IsAlive( prowler ) ) // player still alive but prowler dead
             {
-                SendHudMessage( player, "獵獸已死亡",  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
+                SendHudMessage( player, LB_MG_Translate( player, "Prowler has died", "O Prowler morreu" ),  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
 				if ( BEAST_KING_PROWLER_RESPAWN )
 					thread BeastKingProwlerSpawner( player, BEAST_KING_PROWLER_COOLDOWN ) // 10s for spawning another prowler
             }
@@ -1115,7 +1115,7 @@ entity function CreateProwlerForBeastKing( entity player )
 
     beastKing.classTable[player].ownedProwler = prowler
     beastKing.classTable[player].lastRecallTime = Time() - BEAST_KING_RECALL_COOLDOWN // make recall valid
-    SendHudMessage( player, "獵獸已重生",  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
+    SendHudMessage( player, LB_MG_Translate( player, "Prowler has respawned", "O Prowler renasceu" ),  -1, -0.3, 255, 255, 0, 255, 0.15, 6, 1 )
 
 	PlayProwlerAppearFX( prowler ) // phase out effect
 
@@ -1133,7 +1133,7 @@ void function CheckBeastKingWeapon( entity player, array<string> allowedOffhands
 	{
 		player.TakeWeaponNow( activeWeapon.GetWeaponClassName() ) // take it!
 		player.SetActiveWeaponByName( "melee_pilot_sword" ) // swap to melee
-		//SendHudMessage( player, "驯兽师不可以使用其他武器",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )
+		// EN: SendHudMessage( player, "Beast Tamer cannot use other weapons",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 ) | PT-BR: SendHudMessage( player, "Domador não pode usar outras armas",  -1, -0.3, 255, 255, 255, 255, 0.15, 6, 1 )
 	}
 }
 
@@ -1149,8 +1149,8 @@ void function BecomeJumper( entity player )
 		$"models/humans/pilots/pilot_light_jester_f.mdl",					// imc player model
 		$"models/humans/pilots/pilot_light_jester_f.mdl",				    // mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"機動兵",																// title
-		"以機動兵重生：可以部署一個跳板"						                	// respawn notification
+		"Mobile Grunt",																// title
+		LB_MG_Translate( player, "Respawn as Mobile Grunt: can deploy a jump pad", "Renascer como Infantaria Móvel: pode instalar uma plataforma de salto" )						                	// respawn notification
 	)
 
     player.GiveOffhandWeapon( "mp_ability_heal", OFFHAND_SPECIAL, ["grunt_mode", "jump_pad", "infinite_jump_pad", "gm_jumper"] )
@@ -1173,8 +1173,8 @@ void function BecomeShifter( entity player )
 		$"models/humans/pilots/pilot_light_ged_f.mdl",					    // imc player model
 		$"models/humans/pilots/pilot_light_ged_f.mdl",					    // mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"相位兵",															// title
-        "以相位兵重生：可使用一次長時間相位"						            // respawn notification
+		"Phase Grunt",															// title
+        LB_MG_Translate( player, "Respawn as Phase Grunt: one long-duration phase activation", "Renascer como Infantaria de Fase: uma ativação de fase prolongada" )						            // respawn notification
 	)
 
 	player.GetMainWeapons()[0].AddMod( "tripletake" ) // visualize middle bullet(client prediction required)
@@ -1199,8 +1199,8 @@ void function BecomeRavenant( entity player )
 		$"models/humans/pilots/pilot_light_jester_m.mdl",					// imc player model
 		$"models/humans/pilots/pilot_light_jester_m.mdl",					// mlt player model
 		["disable_doublejump", "amped_wallclimb", "courch_walk_boost", "pas_wall_runner"],		// class mods
-		"亡靈",																// title
-        "以亡靈重生：擁有更快的攀爬速度和更高的攀爬高度，下蹲行走不會減速"				// respawn notification
+		"Revenant",																// title
+        LB_MG_Translate( player, "Respawn as Revenant: climbs faster and higher, no slow-down when crouch-walking.", "Renascer como Revenant: escala mais rápido e alto, sem reduzir a velocidade ao agachar-se." )				// respawn notification
 	)
 
 	player.GetMeleeWeapon().AddMod( "fake_human_melee" ) // model doesn't have grunt melee activity
@@ -1221,8 +1221,8 @@ void function BecomePhaseWalker( entity player )
 		$"models/humans/pilots/pilot_light_ged_f.mdl",					    // imc player model
 		$"models/humans/pilots/pilot_light_ged_f.mdl",					    // mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"虛空行者",															// title
-        "以虛空行者重生：可放置一次傳送門，連接兩處地點"						// respawn notification
+		"Voidwalker",															// title
+        LB_MG_Translate( player, "Respawn as Voidwalker: can deploy one portal connecting two locations", "Renascer como Caminhante do Vazio: pode criar um portal ligando dois locais" )						// respawn notification
 	)
 	
 	player.GiveOffhandWeapon( "mp_ability_shifter", OFFHAND_SPECIAL, ["grunt_mode", "gm_phasewalker", "wraith_portal", "amped_tacticals"] )
@@ -1244,8 +1244,8 @@ void function BecomeHeavySniper( entity player )
 		$"models/humans/grunts/imc_grunt_rifle.mdl",						// imc player model
 		$"models/humans/grunts/mlt_grunt_rifle.mdl",						// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"重裝狙擊手",															// title
-		"以重裝狙擊手重生"												 		// respawn notification
+		"Heavy Sniper",															// title
+		LB_MG_Translate( player, "Respawn as Heavy Sniper", "Renascer como Atirador Pesado" )												 		// respawn notification
 	)
 
 	player.GetMainWeapons()[0].AddMod( "gm_heavysniper" ) // high heavy armor damage, bypass titan armor.
@@ -1268,8 +1268,8 @@ void function BecomeRunner( entity player )
 		$"models/humans/pilots/pilot_light_jester_m.mdl",					// imc player model
 		$"models/humans/pilots/pilot_light_jester_m.mdl",				    // mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"奔跑者",																// title
-		"以奔跑者重生：可無限次使用長時間激素，消耗生命值"						    	// respawn notification
+		"Runner",																// title
+		LB_MG_Translate( player, "Respawn as Runner: unlimited extended Stim at the cost of health.", "Renascer como Corredor: estimulante prolongado ilimitado ao custo de vida." )						    	// respawn notification
 	)
 
 	player.GiveWeapon( "mp_weapon_autopistol", ["silencer", "gm_runner", "pas_run_and_gun", "extended_ammo"] ) // less falloff re45
@@ -1290,8 +1290,8 @@ void function BecomePathBuilder( entity player )
 		$"models/humans/pilots/pilot_heavy_roog_m.mdl",						// imc player model
 		$"models/humans/pilots/pilot_heavy_roog_m.mdl",						// mlt player model
 		["disable_doublejump", "only_wallclimb", "no_grapple_power_regen"],	// class mods
-		"造路人",																// title
-		"以造路人重生：可使用一次滑索槍"											// respawn notification
+		"Pathfinder",																// title
+		LB_MG_Translate( player, "Respawn as Pathfinder: can use the zipline gun once.", "Renascer como Pathfinder: pode usar uma vez a arma de tirolesa." )											// respawn notification
 	)
 
 	player.GiveOffhandWeapon( "mp_ability_grapple", OFFHAND_SPECIAL, ["zipline_gun", "gm_pathbuilder"] ) // normal speed zipline, 
@@ -1315,8 +1315,8 @@ void function BecomeScout( entity player )
 		$"models/humans/pilots/pilot_medium_geist_m.mdl",					// imc player model
 		$"models/humans/pilots/pilot_medium_geist_m.mdl",					// mlt player model
 		["disable_doublejump", "only_wallclimb", "no_grapple_power_regen"],	// class mods
-		"偵察兵",																// title
-		"以偵察兵重生：可使用兩次鈎爪"												// respawn notification
+		"Scout",																// title
+		LB_MG_Translate( player, "Respawn as Scout: two grapple uses.", "Renascer como Batedor: dois usos de arpéu." )												// respawn notification
 	)
 
 	player.GetMainWeapons()[0].AddMod( "gm_scout" ) // nerfed g2
@@ -1356,8 +1356,8 @@ void function BecomeFlyer( entity player )
 		$"models/humans/pilots/pilot_medium_reaper_f.mdl",					// imc player model
 		$"models/humans/pilots/pilot_medium_reaper_f.mdl",					// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"飛鳥",																	// title
-		"以飛鳥重生：被動技能噴氣背包"										// respawn notification
+		"Bird",																	// title
+		LB_MG_Translate( player, "Respawn as Bird: passive jetpack.", "Renascer como Pássaro: mochila a jato passiva." )										// respawn notification
 	)
 
 	player.GiveWeapon( "mp_weapon_shotgun_pistol", ["silencer", "gm_flyer"] ) // less damage mozambique
@@ -1384,8 +1384,8 @@ void function BecomeAssassin( entity player )
 		$"models/humans/pilots/pilot_medium_stalker_f.mdl",					// imc player model
 		$"models/humans/pilots/pilot_medium_stalker_f.mdl",					// mlt player model
 		["disable_doublejump", "only_wallclimb"],							// class mods
-		"刺客",																	// title
-		"以刺客重生"															// respawn notification
+		"Assassin",																	// title
+		LB_MG_Translate( player, "Respawn as Assassin", "Renascer como Assassino" )															// respawn notification
 	)
 
 	// can't use AddMod() or the weapon won't update it's bodygroup

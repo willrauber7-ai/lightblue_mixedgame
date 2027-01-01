@@ -45,37 +45,37 @@ bool function CC_TrySwitchTeam( entity player, array<string> args )
 	// Blacklist guards
   	if ( gamemodeDisable )
 	{
-    	Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + "当前模式不可切换队伍", false ) // chathook has been fucked up
+        Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + LB_MG_Translate( player, "Team switching is unavailable in this mode", "Não é possível trocar de equipe neste modo" ), false ) // chathook has been fucked up
 		return true
 	}
 
   	if ( mapDisable )
     {
-    	Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + "当前地图不可切换队伍", false ) // chathook has been fucked up
+        Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + LB_MG_Translate( player, "Team switching is unavailable on this map", "Não é possível trocar de equipe neste mapa" ), false ) // chathook has been fucked up
 		return true
 	}
 
 	if ( player.isSpawning )
 	{
-    	Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + "作为泰坦复活途中，不可切换队伍", false ) // chathook has been fucked up
+        Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + LB_MG_Translate( player, "Cannot switch teams while respawning as a Titan", "Não é possível trocar de equipe ao renascer como Titã" ), false ) // chathook has been fucked up
 		return true
 	}
 	
 	if ( GetPlayerArray().len() == 1 )
 	{
-    	Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + "人数不足，不可切换队伍", false ) // chathook has been fucked up
+        Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + LB_MG_Translate( player, "Not enough players to switch teams", "Jogadores insuficientes para trocar de equipe" ), false ) // chathook has been fucked up
 		return true
 	}
 
 	// Check if difference is smaller than 2 ( dont balance when it is 0 or 1 )
 	if( abs ( GetPlayerArrayOfTeam( TEAM_IMC ).len() - GetPlayerArrayOfTeam( TEAM_MILITIA ).len() ) <= BALANCE_ALLOWED_TEAM_DIFFERENCE )
 	{
-    	Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + "队伍已平衡，不可切换队伍", false ) // chathook has been fucked up
+        Chat_ServerPrivateMessage( player, ANSI_COLOR_ERROR + LB_MG_Translate( player, "Teams are already balanced", "As equipes já estão equilibradas" ), false ) // chathook has been fucked up
 		return true
 	}
 
 	PlayerTrySwitchTeam( player, true ) // we fix respawn
-	Chat_ServerPrivateMessage( player, ANSI_COLOR_TEAM + "已切换队伍", false )
+	Chat_ServerPrivateMessage( player, ANSI_COLOR_TEAM + LB_MG_Translate( player, "Team switched", "Equipe trocada" ), false )
 
 	return true
 }
@@ -125,7 +125,7 @@ void function CheckPlayerDisconnect( entity player )
 
 	int weakTeam = imcTeamSize > mltTeamSize ? TEAM_MILITIA : TEAM_IMC
 	foreach ( entity player in GetPlayerArrayOfTeam( GetOtherTeam( weakTeam ) ) )
-		Chat_ServerPrivateMessage( player, ANSI_COLOR_ENEMY + "队伍当前不平衡，可通过聊天框输入 !switch 切换队伍。", false )
+		Chat_ServerPrivateMessage( player, ANSI_COLOR_ENEMY + LB_MG_Translate( player, "Teams are currently unbalanced. Enter !switch in chat to switch teams.", "As equipes estão desequilibradas. Digite !switch no chat para trocar de equipe." ), false )
 }
 
 void function ShuffleTeams()
@@ -240,7 +240,7 @@ void function FixShuffle( float delay = 0 )
 	if( IsValid( poorGuy ) )
 	{
 		// only notify once
-		Chat_ServerPrivateMessage( poorGuy, ANSI_COLOR_TEAM + "由于队伍人数不平衡，你已被重新分队", false )
+		Chat_ServerPrivateMessage( poorGuy, ANSI_COLOR_TEAM + LB_MG_Translate( poorGuy, "You were reassigned because teams were unbalanced", "Você foi transferido porque as equipes estavam desequilibradas" ), false )
 		thread WaitForPlayerRespawnThenNotify( poorGuy )
 		NotifyClientsOfTeamChange( poorGuy, oldTeam, poorGuy.GetTeam() ) 
 	}
@@ -251,7 +251,7 @@ void function WaitForPlayerRespawnThenNotify( entity player )
 	player.EndSignal( "OnDestroy" )
 
 	player.WaitSignal( "OnRespawned" )
-	NSSendInfoMessageToPlayer( player, "由於隊伍人數不平衡，你已被重新分隊" )
+	NSSendInfoMessageToPlayer( player, LB_MG_Translate( player, "You were reassigned because teams were unbalanced", "Você foi transferido porque as equipes estavam desequilibradas" ) )
 }
 
 void function CheckTeamBalance( entity victim, entity attacker, var damageInfo )
@@ -266,7 +266,7 @@ void function CheckTeamBalance( entity victim, entity attacker, var damageInfo )
 
 	// We passed all checks, balance the teams
 	PlayerTrySwitchTeam( victim )
-	Chat_ServerPrivateMessage( victim, ANSI_COLOR_TEAM + "由于队伍人数不平衡，你已被重新分队", false )
+	Chat_ServerPrivateMessage( victim, ANSI_COLOR_TEAM + LB_MG_Translate( victim, "You were reassigned because teams were unbalanced", "Você foi transferido porque as equipes estavam desequilibradas" ), false )
 	thread WaitForPlayerRespawnThenNotify( victim )
 }
 

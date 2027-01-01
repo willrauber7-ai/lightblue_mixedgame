@@ -1,3 +1,5 @@
+[English / Português brasileiro: localization and credits](localization/README.md)
+
 **Archive Note**
 
 Archive is only for myself, feel free to fork/use this repo. Hope it could help you in any means( or maybe not, this repo is lack of commentaries and code style isn't formatted at all... )

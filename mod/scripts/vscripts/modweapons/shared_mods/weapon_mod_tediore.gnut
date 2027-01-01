@@ -1783,7 +1783,7 @@ void function GrenadesToDrones( entity tick, float lifeTime )
 	entity fx = StartParticleEffectOnEntity_ReturnEntity( drone, GetParticleSystemIndex( NESSIE_DRONE_FX ), FX_PATTACH_POINT_FOLLOW, attachmentIndex )
 	fx.SetOwner( drone )
 
-	drone.SetTitle( "小尼斯水怪" )
+	drone.SetTitle( "Small Nessie" )
 	drone.SetHealth( 1 )
 	drone.SetOwner( tickowner )
 	drone.SetBossPlayer( tickowner )

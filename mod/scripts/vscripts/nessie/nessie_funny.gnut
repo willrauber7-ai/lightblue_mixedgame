@@ -455,7 +455,7 @@ void function RGBHighlightThink( entity ent, bool showToAll = false, bool always
 	}
 }
 
-void function TitleFlash( entity ent, array<string> titleArray = [ "我是傻逼", "傻逼是我" ] )
+void function TitleFlash( entity ent, array<string> titleArray = [ "I'm an idiot", "The idiot is me" ] )
 {
 	if ( titleArray.len() <= 0 ) // no title given
 		return
@@ -1871,7 +1871,7 @@ void function PlayerTickStartsSuicideChase( entity player )
 				return
 
 			float timeLeftToExplode = floor( (endTime - Time() ) * 100 ) / 100
-			SendHudMessage( player, "遭受攻擊！距離過載剩餘 " + timeLeftToExplode, -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
+			SendHudMessage( player, LB_MG_Translate( player, "Under attack! Time until overload: ", "Sob ataque! Tempo até sobrecarga: " ) + timeLeftToExplode, -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
 			//SendHudMessage( player, "Took Damage! Overloading in " + timeLeftToExplode, -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
 			WaitFrame()
 		}
@@ -2083,7 +2083,7 @@ void function PlayerTickThink( entity player, entity tick, float moveSpeedScale,
 			}
 			else if ( attackHeld || zoomHeld ) // only one button held, do something
 			{
-				SendHudMessage( player, "同時按住 開火+開鏡 以進行過載", -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
+				SendHudMessage( player, LB_MG_Translate( player, "Hold Fire and Aim simultaneously to overload", "Segure Disparar e Mira ao mesmo tempo para sobrecarregar" ), -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
 				//SendHudMessage( player, "Hold both ATTACK + ZOOM to overload", -1, -0.3, 255, 255, 0, 255, 0, 0.2, 0 )
 			}
 		}

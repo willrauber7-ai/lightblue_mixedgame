@@ -423,22 +423,22 @@ void function TitanReplace_GiveTitanLoadoutReplace( entity titan )
 				break
 
 			case $"models/titans/medium/titan_medium_tone_prime.mdl":
-				SendHudMessage(player, "已啓用天圖泰坦裝備，取消至尊泰坦以使用原版強力",  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1)
+				SendHudMessage(player, LB_MG_Translate( player, "Atlas Titan equipped; disable Prime Titan to use original Tone.", "Atlas equipado; desative Titã Prime para usar Tone original." ),  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1)
 				TitanReplace_BecomeAtlas( titan, false, true )
 				break
 
 			case $"models/titans/heavy/titan_heavy_legion_prime.mdl":
-				SendHudMessage(player, "已啓用巨妖泰坦裝備，取消至尊泰坦以使用原版軍團",  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
+				SendHudMessage(player, LB_MG_Translate( player, "Kraken Titan equipped; disable Prime Titan to use original Legion.", "Kraken equipado; desative Titã Prime para usar Legion original." ),  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
 				TitanReplace_BecomeOgre( titan, false, true )
 				break
 
 			case $"models/titans/light/titan_light_ronin_prime.mdl":
-				SendHudMessage(player, "已啓用游俠泰坦裝備，取消至尊泰坦以使用原版浪人",  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
+				SendHudMessage(player, LB_MG_Translate( player, "Ranger Titan equipped; disable Prime Titan to use original Ronin.", "Ranger equipado; desative Titã Prime para usar Ronin original." ),  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
 				TitanReplace_BecomeStryder( titan, false, true )
 				break
 
 			case $"models/titans/heavy/titan_heavy_scorch_prime.mdl":
-				SendHudMessage(player, "已啓用野牛泰坦裝備，取消至尊泰坦以使用原版烈焰",  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
+				SendHudMessage(player, LB_MG_Translate( player, "Brute Titan equipped; disable Prime Titan to use original Scorch.", "Brute equipado; desative Titã Prime para usar Scorch original." ),  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
 				if ( file.useGunnerBison ) // bison vairant
 				{
 					// Gunner Bison
@@ -454,7 +454,7 @@ void function TitanReplace_GiveTitanLoadoutReplace( entity titan )
 			case $"models/titans/medium/titan_medium_ion_prime.mdl":
 				if ( !file.moddedTitanReplaceEnabled ) // will be override by modded titans
 				{
-					SendHudMessage(player, "已啓用執政官泰坦裝備，取消至尊泰坦以使用原版離子",  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
+					SendHudMessage(player, LB_MG_Translate( player, "Archon Titan equipped; disable Prime Titan to use original Ion.", "Archon equipado; desative Titã Prime para usar Ion original." ),  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
 					TitanReplace_BecomeArchon( titan, false, true )
 				}
 				break
@@ -462,7 +462,7 @@ void function TitanReplace_GiveTitanLoadoutReplace( entity titan )
 			case $"models/titans/light/titan_light_northstar_prime.mdl":
 				if ( !file.moddedTitanReplaceEnabled ) // will be override by modded titans
 				{
-					SendHudMessage(player, "已啓用野獸泰坦裝備，取消至尊泰坦以使用原版北極星",  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
+					SendHudMessage(player, LB_MG_Translate( player, "Beast Titan equipped; disable Prime Titan to use original Northstar.", "Beast equipado; desative Titã Prime para usar Northstar original." ),  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
 					TitanReplace_BecomeBrute( titan, false, true )
 				}
 				break
@@ -478,11 +478,11 @@ void function TitanReplace_GiveTitanLoadoutReplace( entity titan )
 			switch( modelName )
 			{
 				case $"models/titans/medium/titan_medium_ion_prime.mdl":
-					SendHudMessage(player, "已啓用執政官泰坦裝備，取消至尊泰坦以使用原版離子",  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
+					SendHudMessage(player, LB_MG_Translate( player, "Archon Titan equipped; disable Prime Titan to use original Ion.", "Archon equipado; desative Titã Prime para usar Ion original." ),  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
 					TitanReplace_BecomeModdedArchon( titan, false, true )
 					break
 				case $"models/titans/light/titan_light_northstar_prime.mdl":
-					SendHudMessage(player, "已啓用野獸四號泰坦裝備，取消至尊泰坦以使用原版北極星",  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
+					SendHudMessage(player, LB_MG_Translate( player, "Beast IV Titan equipped; disable Prime Titan to use original Northstar.", "Beast IV equipado; desative Titã Prime para usar Northstar original." ),  -1, 0.3, 200, 200, 225, 255, 0.15, 5, 1);
 					TitanReplace_BecomeModdedBrute4( titan, false, true )
 					break
 			}
@@ -564,7 +564,7 @@ void function TitanReplace_BecomeIon( entity titan, bool isPickup = false, bool 
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -577,7 +577,7 @@ void function TitanReplace_BecomeIon( entity titan, bool isPickup = false, bool 
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 離子 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Ion Titan loadout", "Conjunto de Titã Ion selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
 				player.SetTitle( "#TITAN_ION" )
 			}
 
@@ -696,7 +696,7 @@ void function TitanReplace_BecomeTone( entity titan, bool isPickup = false, bool
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -709,7 +709,7 @@ void function TitanReplace_BecomeTone( entity titan, bool isPickup = false, bool
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 強力 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Tone Titan loadout", "Conjunto de Titã Tone selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
 				player.SetTitle( "#TITAN_TONE" )
 			}
 
@@ -828,7 +828,7 @@ void function TitanReplace_BecomeAtlas( entity titan, bool isPickup = false, boo
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -841,7 +841,7 @@ void function TitanReplace_BecomeAtlas( entity titan, bool isPickup = false, boo
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 天圖 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Atlas Titan loadout", "Conjunto de Titã Atlas selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
             	player.SetTitle( "#CHASSIS_ATLAS_NAME" )
 			}
 
@@ -928,7 +928,7 @@ void function TitanReplace_BecomeRonin( entity titan, bool isPickup = false, boo
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -941,7 +941,7 @@ void function TitanReplace_BecomeRonin( entity titan, bool isPickup = false, boo
 
 			if( !isSpawning ) // got loadout switch
 			{
-           		SendHudMessage( player, "更換至 浪人 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Ronin Titan loadout", "Conjunto de Titã Ronin selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
             	player.SetTitle( "#TITAN_RONIN" )
 			}
 
@@ -1060,7 +1060,7 @@ void function TitanReplace_BecomeNorthstar( entity titan, bool isPickup = false,
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
             
@@ -1073,7 +1073,7 @@ void function TitanReplace_BecomeNorthstar( entity titan, bool isPickup = false,
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 北極星 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Northstar Titan loadout", "Conjunto de Titã Northstar selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
             	player.SetTitle( "#TITAN_NORTHSTAR" )
 			}
 
@@ -1195,7 +1195,7 @@ void function TitanReplace_BecomeStryder( entity titan, bool isPickup = false, b
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -1208,7 +1208,7 @@ void function TitanReplace_BecomeStryder( entity titan, bool isPickup = false, b
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 游俠 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Ranger Titan loadout", "Conjunto de Titã Ranger selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
             	player.SetTitle( "#CHASSIS_STRYDER_NAME" )
 			}
 
@@ -1306,7 +1306,7 @@ void function TitanReplace_BecomeScorch( entity titan, bool isPickup = false, bo
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -1320,7 +1320,7 @@ void function TitanReplace_BecomeScorch( entity titan, bool isPickup = false, bo
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 烈焰 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Scorch Titan loadout", "Conjunto de Titã Scorch selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
             	player.SetTitle( "#TITAN_SCORCH" )
 			}
 
@@ -1441,7 +1441,7 @@ void function TitanReplace_BecomeLegion( entity titan, bool isPickup = false, bo
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -1455,7 +1455,7 @@ void function TitanReplace_BecomeLegion( entity titan, bool isPickup = false, bo
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 軍團 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Legion Titan loadout", "Conjunto de Titã Legion selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
             	player.SetTitle( "#TITAN_LEGION" )
 			}
 
@@ -1568,7 +1568,7 @@ void function TitanReplace_BecomeOgre( entity titan, bool isPickup = false, bool
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -1581,7 +1581,7 @@ void function TitanReplace_BecomeOgre( entity titan, bool isPickup = false, bool
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 巨妖 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Kraken Titan loadout", "Conjunto de Titã Kraken selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
             	player.SetTitle( "#CHASSIS_OGRE_NAME" )
 			}
 
@@ -1667,12 +1667,12 @@ void function TitanReplace_BecomeBison( entity titan, bool isPickup = false, boo
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
 			// localized string "#NPC_TITAN_OGRE_FIGHTER" isn't good enough, guess we'll use hardcoded string
-			TitanReplace_UpdateSoulTitanTitle( soul, "野牛" )
+			TitanReplace_UpdateSoulTitanTitle( soul, "Brute" )
 			//TitanEmbark_SetSoulFirstPersonEmbarkEnabled( soul, false )
 			PlayerEarnMeter_SetSoulEarnMeterSmokeEnabled( soul, true )
 			MeleeSyncedTitan_SetSoulDoClassicExecution( soul, false )
@@ -1683,8 +1683,8 @@ void function TitanReplace_BecomeBison( entity titan, bool isPickup = false, boo
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 野牛 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
-            	player.SetTitle( "野牛" ) // hardcoded string!!!
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Brute Titan loadout", "Conjunto de Titã Brute selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                player.SetTitle( "Brute" ) // hardcoded string!!!
 			}
 
 			// spawn as bison
@@ -1749,7 +1749,7 @@ void function TitanReplace_BecomeGunnerBison( entity titan, bool isPickup = fals
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -1762,7 +1762,7 @@ void function TitanReplace_BecomeGunnerBison( entity titan, bool isPickup = fals
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 野牛 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Brute Titan loadout", "Conjunto de Titã Brute selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
             	player.SetTitle( "#NPC_TITAN_OGRE_FIGHTER" )
 			}
 
@@ -1862,7 +1862,7 @@ void function TitanReplace_BecomeMonarch( entity titan, bool isPickup = false, b
 		{
             if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -1875,7 +1875,7 @@ void function TitanReplace_BecomeMonarch( entity titan, bool isPickup = false, b
 
 			if( !isSpawning ) // got loadout switch
 			{
-            	SendHudMessage( player, "更換至 帝王 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+                SendHudMessage( player, LB_MG_Translate( player, "Switched to Monarch Titan loadout", "Conjunto de Titã Monarch selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
             	player.SetTitle( "#TITAN_VANGUARD" )
 			}
 
@@ -2025,7 +2025,7 @@ void function TitanReplace_BecomeArchon( entity titan, bool isPickup = false, bo
 		{
 			if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 			
@@ -2038,7 +2038,7 @@ void function TitanReplace_BecomeArchon( entity titan, bool isPickup = false, bo
 
 			if( !isSpawning ) // got loadout switch
 			{
-				SendHudMessage( player, "更換至 執政官 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+				SendHudMessage( player, LB_MG_Translate( player, "Switched to Archon Titan loadout", "Conjunto de Titã Archon selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
 				player.SetTitle( "#NPC_TITAN_AUTO_STRYDER_ARC" )
 			}
 
@@ -2113,7 +2113,7 @@ void function TitanReplace_BecomeBrute( entity titan, bool isPickup = false, boo
 		{
 			if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -2126,7 +2126,7 @@ void function TitanReplace_BecomeBrute( entity titan, bool isPickup = false, boo
 
 			if( !isSpawning ) // got loadout switch
 			{
-				SendHudMessage( player, "更換至 野獸 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+				SendHudMessage( player, LB_MG_Translate( player, "Switched to Beast Titan loadout", "Conjunto de Titã Beast selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
 				player.SetTitle( "#NPC_TITAN_AUTO_STRYDER_ROCKET" )
 			}
 
@@ -2191,7 +2191,7 @@ void function TitanReplace_BecomeModdedBrute4( entity titan, bool isPickup = fal
 		{
 			if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -2204,7 +2204,7 @@ void function TitanReplace_BecomeModdedBrute4( entity titan, bool isPickup = fal
 
 			if( !isSpawning ) // got loadout switch
 			{
-				SendHudMessage( player, "更換至 野獸四號 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+				SendHudMessage( player, LB_MG_Translate( player, "Switched to Beast IV Titan loadout", "Conjunto de Titã Beast IV selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
 				player.SetTitle( "#NPC_TITAN_AUTO_ATLAS_ROCKETEER" )
 			}
 
@@ -2297,7 +2297,7 @@ void function TitanReplace_BecomeModdedArchon( entity titan, bool isPickup = fal
 		{
 			if( IsTitanCoreFiring( player ) )
             {
-                SendHudMessage( player, "核心啓用期間不可更換裝備", -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
+                SendHudMessage( player, LB_MG_Translate( player, "Cannot change loadout while core is active", "Não é possível trocar equipamento com núcleo ativo" ), -1, 0.3, 255, 255, 0, 0, 0, 3, 0 )
                 return
             }
 
@@ -2310,7 +2310,7 @@ void function TitanReplace_BecomeModdedArchon( entity titan, bool isPickup = fal
 			
 			if( !isSpawning ) // got loadout switch
 			{
-				SendHudMessage( player, "更換至 執政官 泰坦技能組" + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
+				SendHudMessage( player, LB_MG_Translate( player, "Switched to Archon Titan loadout", "Conjunto de Titã Archon selecionado" ) + GenerateTitanDamageScaleString( titan ), -1, 0.3, 255, 255, 0, 0, 0.15, 6, 0.15 )
 				player.SetTitle( "#NPC_TITAN_AUTO_STRYDER_ARC" )
 			}
 
@@ -2502,17 +2502,17 @@ string function IonWeaponDisplayNameFunc( entity weapon )
 	if ( IsValid( core ) )
 		coreMods = core.GetMods()
 
-	string displayName = "離子 技能組"
+	string displayName = "Ion Loadout"
 	if ( SoulHasPassive( soul, ePassives.PAS_ION_WEAPON ) || primaryMods.contains( "pas_ion_weapon" ) )
-		displayName += "【纏結能量】"
+		displayName += "[Entangled Energy]"
 	else if ( antiRodeoMods.contains( "pas_ion_tripwire" ) )
-		displayName += "【零點絆線】"
+		displayName += "[Zero-Point Tripwire]"
 	else if ( specialMods.contains( "pas_ion_vortex" ) )
-		displayName += "【漩渦擴大器】"
+		displayName += "[Vortex Amplifier]"
 	else if ( coreMods.contains( "pas_ion_lasercannon" ) )
-		displayName += "【大型火砲】"
+		displayName += "[Grand Cannon]"
 	else if ( primaryMods.contains( "pas_ion_weapon_ads" ) )
-		displayName += "【折射鏡片】"
+		displayName += "[Refraction Lens]"
 
 	return displayName
 }
@@ -2597,17 +2597,17 @@ string function ToneWeaponDisplayNameFunc( entity weapon )
 	if ( IsValid( antiRodeo ) )
 		antiRodeoMods = antiRodeo.GetMods()
 	
-	string displayName = "強力 技能組"
+	string displayName = "Tone Loadout"
 	if ( primaryMods.contains( "pas_tone_weapon" ) )
-        displayName += "【強化追蹤彈藥】"
+        displayName += "[Enhanced Tracker Rounds]"
 	else if ( SoulHasPassive( soul, ePassives.PAS_TONE_WALL ) || specialMods.contains( "pas_tone_wall" ) )
-		displayName += "【強化粒子障壁】"
+		displayName += "[Reinforced Particle Wall]"
 	else if ( antiRodeoMods.contains( "pas_tone_sonar" ) )
-		displayName += "【脈衝回波】"
+		displayName += "[Pulse-Echo]"
 	else if ( ordnanceMods.contains( "pas_tone_rockets" ) )
-		displayName += "【脈衝回波】"
+		displayName += "[Pulse-Echo]"
 	else if ( primaryMods.contains( "pas_tone_burst" ) )
-		displayName += "【連發填充器】"
+		displayName += "[Burst Loader]"
 
 	return displayName
 }
@@ -2651,7 +2651,7 @@ string function AtlasWeaponDisplayNameFunc( entity weapon )
 	if ( !mods.contains( "atlas_40mm" ) )
         return ""
 
-	return "天圖 技能組"
+	return "Atlas Loadout"
 }
 
 // ronin
@@ -2742,17 +2742,17 @@ string function RoninWeaponDisplayNameFunc( entity weapon )
 	if ( IsValid( core ) )
 		coreMods = core.GetMods()
 
-	string displayName = "浪人 技能組"
+	string displayName = "Ronin Loadout"
 	if ( primaryMods.contains( "pas_ronin_weapon" ) )
-		displayName += "【彈跳彈藥】"
+		displayName += "[Ricochet Rounds]"
 	else if ( ordnanceMods.contains( "pas_ronin_arcwave" ) )
-		displayName += "【雷暴】"
+		displayName += "[Thunderstorm]"
 	else if ( SoulHasPassive( soul, ePassives.PAS_RONIN_AUTOSHIFT ) || antiRodeoMods.contains( "pas_ronin_autoshift" ) )
-		displayName += "【瞬間反應】"
+		displayName += "[Temporal Anomaly]"
 	else if ( SoulHasPassive( soul, ePassives.PAS_RONIN_SWORDCORE ) || coreMods.contains( "pas_ronin_swordcore" ) )
-		displayName += "【高地戰士】"
+		displayName += "[Highlander]"
 	else if ( antiRodeoMods.contains( "pas_ronin_phase" ) )
-		displayName += "【時間異常】"
+		displayName += "[Temporal Anomaly]"
 
 	return displayName
 }
@@ -2838,17 +2838,17 @@ string function NorthstarWeaponDisplayNameFunc( entity weapon )
 	if ( IsValid( core ) )
 		coreMods = core.GetMods()
 
-	string displayName = "北極星 技能組"
+	string displayName = "Northstar Loadout"
 	if ( primaryMods.contains( "pas_northstar_weapon" ) )
-		displayName += "【穿刺射擊】"
+		displayName += "[Piercing Shot]"
 	else if ( ordnanceMods.contains( "pas_northstar_cluster" ) )
-		displayName += "【強化負載重量】"
+		displayName += "[Enhanced Payload]"
 	else if ( specialMods.contains( "pas_northstar_trap" ) )
-		displayName += "【雙重陷阱】"
+		displayName += "[Twin Traps]"
 	else if ( SoulHasPassive( soul, ePassives.PAS_NORTHSTAR_FLIGHTCORE ) || coreMods.contains( "pas_northstar_flightcore" ) )
-		displayName += "【毒蛇推進器】"
+		displayName += "[Viper Thrusters]"
 	else if ( primaryMods.contains( "pas_northstar_optics" ) )
-		displayName += "【威脅光鏡】"
+		displayName += "[Threat Optics]"
 
 	return displayName
 }
@@ -2892,7 +2892,7 @@ string function StryderWeaponDisplayNameFunc( entity weapon )
 	if ( !mods.contains( "stryder_xo16" ) )
 		return ""
 
-	return "游俠 技能組"
+	return "Ranger Loadout"
 }
 
 // scorch
@@ -2976,17 +2976,17 @@ string function ScorchWeaponDisplayNameFunc( entity weapon )
 	if ( IsValid( core ) )
 		coreMods = core.GetMods()
 
-	string displayName = "烈焰 技能組"
+	string displayName = "Scorch Loadout"
 	if ( primaryMods.contains( "pas_scorch_weapon" ) )
-		displayName += "【野火投射器】"
+		displayName += "[Wildfire Launcher]"
 	else if ( SoulHasPassive( soul, ePassives.PAS_SCORCH_SELFDMG ) )
-		displayName += "【回火加工武裝】"
+		displayName += "[Tempered Plating]"
 	else if ( specialMods.contains( "pas_scorch_shield" ) )
-		displayName += "【煉獄護罩】"
+		displayName += "[Inferno Shield]"
 	else if ( ordnanceMods.contains( "pas_scorch_firewall" ) )
-		displayName += "【增強火力】"
+		displayName += "[Fuel for the Fire]"
 	else if ( coreMods.contains( "pas_scorch_flamecore" ) )
-		displayName += "【一片焦土】"
+		displayName += "[Scorched Earth]"
 
 	return displayName
 }
@@ -3099,17 +3099,17 @@ string function LegionWeaponDisplayNameFunc( entity weapon )
 	if ( IsValid( core ) )
 		coreMods = core.GetMods()
 
-	string displayName = "軍團 技能組"
+	string displayName = "Legion Loadout"
 	if ( primaryMods.contains( "pas_legion_weapon" ) )
-		displayName += "【強化彈藥容量】"
+		displayName += "[Enhanced Ammo Capacity]"
 	else if ( coreMods.contains( "pas_legion_smartcore" ) )
-		displayName += "【感測器陣列】"
+		displayName += "[Sensor Array]"
 	else if ( SoulHasPassive( soul, ePassives.PAS_LEGION_GUNSHIELD ) || specialMods.contains( "pas_legion_gunshield" ) )
-		displayName += "【堡壘】"
+		displayName += "[Bulwark]"
 	else if ( primaryMods.contains( "pas_legion_spinup" ) )
-		displayName += "【輕合金】"
+		displayName += "[Lightweight Alloys]"
 	else if ( ordnanceMods.contains( "pas_legion_chargeshot" ) )
-		displayName += "【隱藏部件】"
+		displayName += "[Hidden Compartment]"
 
 	return displayName
 }
@@ -3156,16 +3156,22 @@ string function OgreWeaponDisplayNameFunc( entity weapon )
 	if ( !mods.contains( "ogre_triplethreat" ) )
 		return ""
 
-	return "巨妖 技能組"
+	return "Kraken Loadout"
 	/* // unused
 	if ( mods.contains( "rolling_rounds" ) )
-		return "三連環榴彈【滾動彈藥】"
+		return "Triple Grenade Launcher [Rolling Ammo]"
 	if ( mods.contains( "hydraulic_launcher" ) )
-		return "三連環榴彈【液壓驅動】"
+		return "Triple Grenade Launcher [Hydraulic Drive]"
 	if ( mods.contains( "mine_field" ) )
-		return "三連環榴彈【地雷區】"
-	return "三連環榴彈"
-	*/
+		return "Triple Grenade Launcher [Minefield]"
+	return "Triple Grenade Launcher"
+
+// PT-BR equivalents for commented-out literals:
+// 755 Lançador Triplo de Granadas [Munição Rolante]
+// 756 Lançador Triplo de Granadas [Acionamento Hidráulico]
+// 757 Lançador Triplo de Granadas [Campo Minado]
+// 758 Lançador Triplo de Granadas
+*/
 }
 
 // bison shouldn't drop any weapon
@@ -3209,7 +3215,7 @@ string function GunnerBisonWeaponDisplayNameFunc( entity weapon )
 	if ( !mods.contains( "gunner_bison_xo16" ) )
 		return ""
 
-	return "野牛 技能組"
+	return "Brute Loadout"
 }
 
 void function SwitchOffGunnerBisonLoadout( entity titan )
@@ -3345,13 +3351,13 @@ string function MonarchWeaponDisplayNameFunc( entity weapon )
 	// passives
 	string passive = ""
 	if ( SoulHasPassive( soul, ePassives.PAS_VANGUARD_SHIELD ) || specialMods.contains( "pas_vanguard_shield" ) )
-		passive = "防護罩放大器"
+		passive = "Shield Amplifier"
 	else if ( SoulHasPassive( soul, ePassives.PAS_VANGUARD_COREMETER ) )
-		passive = "能量盜取"
+		passive = "Energy Thief"
 	else if ( antiRodeoMods.contains( "pas_vanguard_rearm" ) )
-		passive = "疾速武裝"
+		passive = "Rapid Rearm"
 	else if ( SoulHasPassive( soul, ePassives.PAS_VANGUARD_DOOM ) )
-		passive = "適者生存"
+		passive = "Survival of the Fittest"
 	
 	// upgrade 1
 	string firstUpgrade = ""
@@ -3371,34 +3377,34 @@ string function MonarchWeaponDisplayNameFunc( entity weapon )
 	{
 		// upgrade 1
 		if ( primaryMods.contains( "arc_rounds" ) || primaryMods.contains( "arc_rounds_with_battle_rifle" ) )
-			firstUpgrade = "電弧彈藥"
+			firstUpgrade = "Arc Rounds"
 		else if ( specialMods.contains( "energy_transfer" ) || specialMods.contains( "energy_field_energy_transfer" ) )
-			firstUpgrade = "能量轉換"
+			firstUpgrade = "Energy Transfer"
 		else if ( ordnanceMods.contains( "missile_racks" ) || ordnanceMods.contains( "upgradeCore_MissileRack_Vanguard" ) )
-			firstUpgrade = "飛彈架"
+			firstUpgrade = "Missile Racks"
 		// upgrade 2
 		if ( primaryMods.contains( "rapid_reload" ) )
-			secondUpgrade = "快速武裝"
+			secondUpgrade = "Rearm and Reload"
 		else if ( specialMods.contains( "energy_field" ) || specialMods.contains( "energy_field_energy_transfer" ) )
-			secondUpgrade = "能量場"
+			secondUpgrade = "Energy Field"
 		else if ( soul.GetTitanSoulNetInt( "upgradeCount" ) >= 2 && SoulHasPassive( soul, ePassives.PAS_VANGUARD_CORE5 ) )
-			secondUpgrade = "漩渦"
+			secondUpgrade = "Vortex"
 		// upgrade 3
 		if ( weapon.HasMod( "battle_rifle" ) || weapon.HasMod( "arc_rounds_with_battle_rifle" ) )
-			finalUpgrade = "加速器"
+			finalUpgrade = "Accelerator"
 		else if ( ordnance.HasMod( "upgradeCore_Vanguard" ) || ordnance.HasMod( "upgradeCore_MissileRack_Vanguard" ) )
-			finalUpgrade = "多目標飛彈"
+			finalUpgrade = "Multi-Target Missiles"
 		else if ( soul.GetTitanSoulNetInt( "upgradeCount" ) >= 3 && SoulHasPassive( soul, ePassives.PAS_VANGUARD_CORE8 ) )
-			finalUpgrade = "高級機種"
+			finalUpgrade = "Superior Chassis"
 	}
 	else // have modified upgrades
 	{
 		// display it's effective upgrade count is enough
 		string upgradeStr = string( soul.GetTitanSoulNetInt( "upgradeCount" ) + 1 )
-		effectiveUpgrades = "階段" + upgradeStr
+		effectiveUpgrades = "Stage" + upgradeStr
 	}
 
-	string displayName = "帝王 技能組"
+	string displayName = "Monarch Loadout"
 	if ( passive != "" || firstUpgrade != "" || secondUpgrade != "" || finalUpgrade != "" || effectiveUpgrades != "" )
 		displayName += "【" // start
 
@@ -3896,7 +3902,7 @@ string function ArchonWeaponDisplayNameFunc( entity weapon )
 	if ( !mods.contains( "storm_launcher" ) )
 		return ""
 
-	return "執政官 技能組"
+	return "Archon Loadout"
 }
 
 // brute
@@ -3938,7 +3944,7 @@ string function BruteWeaponDisplayNameFunc( entity weapon )
 	if ( !mods.contains( "brute_rocket" ) )
 		return ""
 
-	return "野獸 技能組"
+	return "Beast Loadout"
 }
 
 // brute4(modded)
@@ -3984,14 +3990,19 @@ string function ModdedBrute4WeaponDisplayNameFunc( entity weapon )
 	if ( !mods.contains( "brute4_quad_rocket" ) )
 		return ""
 
-	return "野獸四號 技能組"
+	return "Beast IV Loadout"
 	/* // unused
 	if( mods.contains( "straight_shot" ) )
-		return "四段火箭(野獸四號) [直射系統]"
+		return "Quad Rocket (Beast IV) [Direct Fire System]"
 	if( mods.contains( "rapid_detonator" ) )
-		return "四段火箭(野獸四號) [快速引爆]"
-	return "四段火箭(野獸四號)"
-	*/
+		return "Quad Rocket (Beast IV) [Quick Detonation]"
+	return "Quad Rocket (Beast IV)"
+
+// PT-BR equivalents for commented-out literals:
+// 778 Quad Rocket (Beast IV) [Sistema de Disparo Direto]
+// 779 Quad Rocket (Beast IV) [Detonação Rápida]
+// 780 Quad Rocket (Beast IV)
+*/
 }
 
 // archon(modded)
@@ -4034,16 +4045,22 @@ string function ModdedArchonWeaponDisplayNameFunc( entity weapon )
 	if ( !mods.contains( "archon_arc_cannon" ) )
 		return ""
 
-	return "執政官 技能組"
+	return "Archon Loadout"
 	/* // unused
 	if ( mods.contains( "capacitor" ) )
-		return "電弧機炮 [電容器]"
+		return "Arc Cannon [Capacitor]"
 	if ( mods.contains( "chain_reaction" ) )
-		return "電弧機炮 [連鎖反應]"
+		return "Arc Cannon [Chain Reaction]"
 	if ( mods.contains( "generator_mod" ) )
-		return "電弧機炮 [發電裝置]"
-	return "電弧機炮"
-	*/
+		return "Arc Cannon [Generator]"
+	return "Arc Cannon"
+
+// PT-BR equivalents for commented-out literals:
+// 781 Canhão de Arco [Capacitor]
+// 782 Canhão de Arco [Reação em Cadeia]
+// 783 Canhão de Arco [Gerador]
+// 784 Canhão de Arco
+*/
 }
 
 
@@ -4113,7 +4130,7 @@ string function GenerateTitanDamageScaleString( entity titan )
 	if ( damageScale == 1.0 ) // no damage modifier
 		return ""
 
-	string generatedStr = "\n當前機體傷害倍率：" + string( int( damageScale * 100 + 0.001 ) ) + "%"
+	string generatedStr = "\nCurrent chassis damage multiplier: " + string( int( damageScale * 100 + 0.001 ) ) + "%"
 	return generatedStr
 }
 

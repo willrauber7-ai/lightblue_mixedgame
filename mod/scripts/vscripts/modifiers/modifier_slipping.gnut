@@ -45,7 +45,7 @@ void function OnGameStart()
 {
     foreach( entity player in GetPlayerArray() )
     {
-        NSSendInfoMessageToPlayer( player, "鈎爪可以蓄力造成爆炸" )
+        NSSendInfoMessageToPlayer( player, LB_MG_Translate( player, "Grapple can be charged to cause an explosion.", "Arpéu pode ser carregado para causar explosão." ) )
         thread DisableBoostBar( player ) // starting will re-enable player's boost, lets set it to disable again
     }
 }
@@ -62,7 +62,7 @@ void function GiveSlippingLoadout( entity player )
         player.TakeWeaponNow( offhand.GetWeaponClassName() )
 
     thread ReplaceToBoostedSetfile( player )
-    NSSendInfoMessageToPlayer( player, "鈎爪可以蓄力造成爆炸" )
+    NSSendInfoMessageToPlayer( player, LB_MG_Translate( player, "Grapple can be charged to cause an explosion.", "Arpéu pode ser carregado para causar explosão." ) )
     
     player.SetSuitGrapplePower( 100.0 )
     //player.GiveWeapon( "mp_weapon_gunship_missile", ["pilot_emptyhanded"] )

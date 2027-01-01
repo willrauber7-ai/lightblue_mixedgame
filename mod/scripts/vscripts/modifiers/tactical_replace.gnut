@@ -397,7 +397,7 @@ void function OnGamePrematch_Threaded()
 {
 	wait 1
 	foreach( entity player in GetPlayerArray() )
-		SendHudMessage(player, "长按'近战'切换装备类型, 长按'使用'切换主武器类型" , -1, 0.4, 255, 255, 0, 255, 0.15, 15, 1)
+		SendHudMessage(player, "Hold Melee to switch equipment type; hold Use to switch primary weapon type." , -1, 0.4, 255, 255, 0, 255, 0.15, 15, 1)
 }
 
 void function OnClientConnected( entity player )
@@ -434,7 +434,7 @@ void function CallbackFuncSwitchLoadoutType( entity player )
 	if( playerLoadoutType[uid] == 0 )
 	{
 		playerLoadoutType[uid] += 1
-		SendHudMessage(player, "装备类型\nMod战术技能", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, "Equipment type\nModded tactical", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		if( inLoadoutPeriodPlayer.contains( uid ) )
 			Loadouts_TryGivePilotLoadout( player )
 		return
@@ -442,7 +442,7 @@ void function CallbackFuncSwitchLoadoutType( entity player )
 	if( playerLoadoutType[uid] == 1 )
 	{
 		playerLoadoutType[uid] += 1
-		SendHudMessage(player, "副手类型\nMod重火力", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, "Secondary type\nModded ordnance", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		if( inLoadoutPeriodPlayer.contains( uid ) )
 			Loadouts_TryGivePilotLoadout( player )
 		return
@@ -450,7 +450,7 @@ void function CallbackFuncSwitchLoadoutType( entity player )
 	if( playerLoadoutType[uid] == 2 )
 	{
 		playerLoadoutType[uid] += 1
-		SendHudMessage(player, "副手类型\nMod战术技能与Mod重火力", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, "Secondary type\nModded tactical and ordnance", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		if( inLoadoutPeriodPlayer.contains( uid ) )
 			Loadouts_TryGivePilotLoadout( player )
 		return
@@ -458,7 +458,7 @@ void function CallbackFuncSwitchLoadoutType( entity player )
 	if( playerLoadoutType[uid] == 3 )
 	{
 		playerLoadoutType[uid] = 0
-		SendHudMessage(player, "副手类型\n基础装备", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, "Secondary type\nBase equipment", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		if( inLoadoutPeriodPlayer.contains( uid ) )
 			Loadouts_TryGivePilotLoadout( player )
 		return
@@ -470,7 +470,7 @@ void function CallbackFuncSwitchMainWeaponType( entity player )
 	string uid = player.GetUID()
 	if( !tediorePlayers.contains( uid ) )
 	{
-		SendHudMessage(player, "装备套组\n装填投掷 或 Mod武器\n(剩余弹药越多投掷效果越好)", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, "Loadout\nReload throw or modded weapon\n(More remaining ammo improves throw effect)", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		tediorePlayers.append( uid )
 		if( inLoadoutPeriodPlayer.contains( uid ) )
 			Loadouts_TryGivePilotLoadout( player )
@@ -478,7 +478,7 @@ void function CallbackFuncSwitchMainWeaponType( entity player )
 	}
 	if( tediorePlayers.contains( uid ) )
 	{
-		SendHudMessage(player, "装备套组\n基础武器", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, "Loadout\nBase weapons", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		tediorePlayers.fastremovebyvalue( uid )
 		if( inLoadoutPeriodPlayer.contains( uid ) )
 			Loadouts_TryGivePilotLoadout( player )
@@ -491,13 +491,13 @@ void function CallbackFuncToggleMessage( entity player )
 	string uid = player.GetUID()
 	if( !disabledPlayers.contains( uid ) )
 	{
-		SendHudMessage(player, "已关闭复活装备提示\n长按'跳跃'重新打开", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, "Respawn equipment hints disabled\nHold Jump to enable.", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		disabledPlayers.append( uid )
 		return
 	}
 	if( disabledPlayers.contains( uid ) )
 	{
-		SendHudMessage(player, "已启用复活装备提示\n长按'跳跃'关闭", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
+		SendHudMessage(player, "Respawn equipment hints enabled\nHold Jump to disable.", -1, 0.3, 255, 255, 0, 255, 0.15, 3, 0.15)
 		disabledPlayers.fastremovebyvalue( uid )
 		return
 	}
@@ -541,7 +541,7 @@ void function GiftModdedTactical( entity player )
 	if( passive2 != "" )
 		output += passive2 + "\n"
 
-	SendHudMessage(player, "装备替换：\n" + output + "\n长按'近战'切换装备类型\n长按'使用'切换至另一组装备", -1, 0.0, 255, 255, 0, 255, 0.15, 8, 0.15) // \n长按'跳跃'关闭该提示
+	SendHudMessage(player, "Equipment replacement:\n" + output + "\nHold Melee to switch equipment type\nHold Use to switch to another loadout", -1, 0.0, 255, 255, 0, 255, 0.15, 8, 0.15) // EN: \nHold Jump to dismiss this hint | PT-BR: \nSegure Pular para fechar esta dica
 }
 
 void function RearmPlayer( entity player )
@@ -602,110 +602,110 @@ array<string> function GiveMainWeapons_ReturnArray( entity player )
 			case "mp_weapon_car":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_impact_stickybomb" )
-				infoArray.append( "CAR --> 粘弹投掷CAR" )
+				infoArray.append( "CAR --> Sticky explosive throw CAR" )
 				break
 			case "mp_weapon_r97":
 				weapon.AddMod( "tediore_reload" )
-				infoArray.append( "R-97 --> 短引信投掷R97" )
+				infoArray.append( "R-97 --> Short-fuse throw R97" )
 				break
 			case "mp_weapon_alternator_smg":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_impact_bounce" )
-				infoArray.append( "转换者冲锋枪 --> 破片投掷转换者" )
+				infoArray.append( "Alternator --> Fragmentation throw Alternator" )
 				break
 			case "mp_weapon_hemlok_smg":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_impact_fuse" )
-				infoArray.append( "电能冲锋枪 --> 即爆投掷电能" )
+				infoArray.append( "Volt --> Instant-detonation throw Volt" )
 				break
 			case "mp_weapon_sniper":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_deployable_cover" )
-				infoArray.append( "克莱博-AP狙击步枪 --> 护盾投掷克莱博" )
+				infoArray.append( "Kraber-AP Sniper Rifle --> Shield-throw Kraber" )
 				break
 			case "mp_weapon_dmr":
 				array<string> mods = weapon.GetMods()
 				mods.append( "explosive_sniper" )
 				player.TakeWeaponNow( "mp_weapon_dmr" )
 				player.GiveWeapon( "mp_weapon_sniper", mods )
-				infoArray.append( "长弓精确步枪 --> 爆炸克莱博" )
+				infoArray.append( "Longbow DMR --> Explosive Kraber" )
 				break
 			case "mp_weapon_doubletake":
 				player.TakeWeaponNow( "mp_weapon_doubletake" )
 				player.GiveWeapon( "mp_weapon_peacekraber" )
-				infoArray.append( "D-2双击狙击步枪 --> 和平克莱博" )
+				infoArray.append( "D-2 Double Take --> Peacekeeper Kraber" )
 				break
 			case "mp_weapon_esaw":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_impact_phase_explosion" )
-				infoArray.append( "专注轻机枪 --> 相位爆炸投掷专注" )
+				infoArray.append( "Devotion --> Phase explosion throw Devotion" )
 				break
 			case "mp_weapon_lmg":
 				weapon.AddMod( "apex_rampage" )
-				infoArray.append( "喷火轻机枪 --> 暴走轻机枪" )
+				infoArray.append( "Spitfire --> Rampage LMG" )
 				break
 			case "mp_weapon_lstar":
 				weapon.AddMod( "lagging_lstar" )
-				infoArray.append( "L-Star能量机枪 --> 卡顿子弹L-Star(右键释放)" )
+				infoArray.append( "L-Star --> Lag rounds L-Star (right-click to release)" )
 				break
 			case "mp_weapon_rspn101":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_missile_launch" )
-				infoArray.append( "R-201卡宾枪 --> 火箭投掷R201" )
+				infoArray.append( "R-201 Carbine --> Rocket-throw R201" )
 				break
 			case "mp_weapon_rspn101_og":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_missile_launch" )
-				infoArray.append( "R-101卡宾枪 --> 火箭投掷R101" )
+				infoArray.append( "R-101 Carbine --> Rocket-throw R101" )
 				break
 			case "mp_weapon_vinson":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_deployable_stim_field" )
-				infoArray.append( "V-47平行步枪 --> 加速力场投掷平行" )
+				infoArray.append( "V-47 Flatline --> Acceleration field throw Flatline" )
 				break
 			case "mp_weapon_hemlok":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_missile_burst" )
-				infoArray.append( "汗洛BF-R --> 火箭弹群汗洛" )
+				infoArray.append( "Hemlok BF-R --> Rocket Salvo Hemlok" )
 				break
 			case "mp_weapon_g2":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_bolt_launch" )
-				infoArray.append( "G2A5 --> 飞弹投掷G2" )
+				infoArray.append( "G2A5 --> Missile-throw G2" )
 				break
 			case "mp_weapon_epg":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_impact_mine" )
-				infoArray.append( "能源炮-1 --> 地雷投掷能源炮" )
+				infoArray.append( "EPG-1 --> Mine-throw EPG" )
 				break
 			case "mp_weapon_smr":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_impact_mine" )
-				infoArray.append( "响尾蛇飞弹 --> 地雷投掷SMR" )
+				infoArray.append( "Sidewinder SMR --> Mine-throw SMR" )
 				break
 			case "mp_weapon_softball":
 				weapon.AddMod( "stickybomb_launcher" )
-				infoArray.append( "垒球榴弹枪 --> 粘性炸弹发射器(右键引爆)" )
+				infoArray.append( "Softball --> Sticky Bomb Launcher (right-click to detonate)" )
 				break
 			case "mp_weapon_shotgun":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_impact_chain_reaction" )
-				infoArray.append( "EVA-8自动霰弹枪 --> 链爆投掷EVA-8" )
+				infoArray.append( "EVA-8 Auto Shotgun --> Chain-explosion throw EVA-8" )
 				break
 			case "mp_weapon_mastiff":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_impact_chain_reaction" )
-				infoArray.append( "敖犬霰弹枪 --> 链爆投掷敖犬" )
+				infoArray.append( "Mastiff Shotgun --> Chain-explosion throw Mastiff" )
 				break
 			case "mp_weapon_wingman_n":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_knife_throw" )
-				infoArray.append( "小帮手精英 --> 飞刀投掷小帮手" )
+				infoArray.append( "Wingman Elite --> Throwing knife Wingman" )
 				break
 			case "mp_weapon_shotgun_pistol":
 				weapon.AddMod( "tediore_reload" )
 				weapon.AddMod( "tediore_nessie_throw" )
-				infoArray.append( "SA-3莫桑比克 --> 水怪投掷莫桑比克" )
+				infoArray.append( "SA-3 Mozambique --> Nessie-throw Mozambique" )
 				break
 			default:
 				infoArray.append( "" )
@@ -719,7 +719,7 @@ string function GiveTactical_ReturnString( entity player )
 {
 	string uid = player.GetUID()
 	if( !IsValid( player.GetOffhandWeapon( OFFHAND_SPECIAL ) ) )
-		return "未替换，可能网络出现波动"
+		return "Not replaced; possible network fluctuation"
 	string weaponname = player.GetOffhandWeapon( OFFHAND_SPECIAL ).GetWeaponClassName()
 	//if( !PlayerHasPassive( player, ePassives.PAS_POWER_CELL ) )
 	if( playerLoadoutType[uid] == 0 || playerLoadoutType[uid] == 2 )
@@ -735,11 +735,11 @@ string function GiveTactical_ReturnString( entity player )
 					player.SetPlayerSettingsWithMods( player.GetPlayerSettings(), settingMods )
 				}
 				player.GiveOffhandWeapon( "mp_ability_grapple", OFFHAND_SPECIAL )
-				return "隐身 --> 钩爪"
+				return "Cloak --> Grapple"
 			case "mp_weapon_deployable_cover":
 				player.TakeWeaponNow( weaponname )
 				player.GiveOffhandWeapon( "mp_titanability_gun_shield", OFFHAND_SPECIAL )
-				return "强化障壁 --> 枪盾"
+				return "Amped Wall --> Gun Shield"
 			default:
 				return ""
 		}
@@ -753,15 +753,15 @@ string function GiveTactical_ReturnString( entity player )
 			if( shouldReplace )
 			{
 				player.GiveOffhandWeapon( "mp_ability_heal", OFFHAND_SPECIAL, ["wrecking_ball"] )
-				return "兴奋剂 --> 破坏球"
+				return "Stim --> Wrecking Ball"
 			}
 			player.GiveOffhandWeapon( "mp_ability_heal", OFFHAND_SPECIAL, ["jump_pad"] )
-			return "兴奋剂 --> 动力跳板"
+			return "Stim --> Jump Pad"
 		case "mp_ability_grapple":
 			if( shouldReplace )
 			{
 				player.GiveOffhandWeapon( "mp_titanability_hover", OFFHAND_SPECIAL, ["jet_pack"] )
-				return "钩爪 --> 喷气背包(按住奔跑时按下跳跃以使用)"
+				return "Grapple --> Jetpack (hold Sprint and press Jump)"
 			}
 			if( IsPassivesDisabled() )
 			{
@@ -770,29 +770,29 @@ string function GiveTactical_ReturnString( entity player )
 				player.SetPlayerSettingsWithMods( player.GetPlayerSettings(), settingMods )
 			}
 			player.GiveOffhandWeapon( "mp_ability_grapple", OFFHAND_SPECIAL, ["zipline_gun"] )
-			return "钩爪 --> 滑索枪(需要对地图边角使用)"
+			return "Grapple --> Zipline Gun (use at map ledges)"
 		case "mp_ability_holopilot":
 			if( shouldReplace )
 			{
 				player.GiveOffhandWeapon( "mp_ability_holopilot", OFFHAND_SPECIAL, ["dead_ringer"] )
-				return "幻影铁驭 --> 死亡之铃"
+				return "Holo Pilot --> Death Bell"
 			}
 			player.GiveOffhandWeapon( "mp_ability_holopilot", OFFHAND_SPECIAL, ["holoshift"] )
-			return "幻影铁驭 --> 幻影位移"
+			return "Holo Pilot --> Holo Shift"
 		case "mp_ability_shifter":
 			if( shouldReplace )
 			{
 				player.GiveOffhandWeapon( "mp_ability_shifter", OFFHAND_SPECIAL, ["wraith_portal", "amped_tacticals"] )
-				return "相位移动 --> 传送门"
+				return "Phase Shift --> Portal"
 			}
 			player.GiveOffhandWeapon( "mp_ability_shifter", OFFHAND_SPECIAL, ["phase_rework", "amped_tacticals", "boost_strength_lv1"] )
-			return "相位移动 --> 相位回溯"
+			return "Phase Shift --> Phase Recall"
 		case "mp_weapon_grenade_sonar":
 			player.GiveOffhandWeapon( "mp_weapon_grenade_sonar", OFFHAND_SPECIAL, ["death_marker"] )
-			return "脉冲刀 --> 死亡标记"
+			return "Pulse Blade --> Death Mark"
 		case "mp_weapon_deployable_cover":
 			player.GiveOffhandWeapon( "mp_weapon_deployable_cover", OFFHAND_SPECIAL, ["deployable_dome_shield"] )
-			return "强化障壁 --> 圆顶护罩"
+			return "Amped Wall --> Dome Shield"
 		case "mp_ability_cloak":
 			if( IsPassivesDisabled() )
 			{
@@ -801,7 +801,7 @@ string function GiveTactical_ReturnString( entity player )
 				player.SetPlayerSettingsWithMods( player.GetPlayerSettings(), settingMods )
 			}
 			player.GiveOffhandWeapon( "mp_ability_grapple", OFFHAND_SPECIAL, ["zipline_gun"] )
-			return "隐身 --> 滑索枪(需要对地图边角使用)"
+			return "Cloak --> Zipline Gun (use at map ledges)"
 		default:
 			return ""
 	}
@@ -812,7 +812,7 @@ string function GiveOrdnance_ReturnString( entity player )
 {
 	string uid = player.GetUID()
 	if( !IsValid( player.GetOffhandWeapon( OFFHAND_ORDNANCE ) ) )
-		return "未替换，可能网络出现波动"
+		return "Not replaced; possible network fluctuation"
 	string weaponname = player.GetOffhandWeapon( OFFHAND_ORDNANCE ).GetWeaponClassName()
 	//if( !PlayerHasPassive( player, ePassives.PAS_ORDNANCE_PACK ) )
 	if( playerLoadoutType[uid] == 0 || playerLoadoutType[uid] == 1 )
@@ -830,7 +830,7 @@ string function GiveOrdnance_ReturnString( entity player )
 			case "mp_weapon_grenade_gravity":
 				player.TakeWeaponNow( weaponname )
 				player.GiveOffhandWeapon( "mp_weapon_grenade_gravity", OFFHAND_ORDNANCE, ["anti_gravity_star"] )
-				return "重力星 --> 反重力星"
+				return "Gravity Star --> Anti-gravity Star"
 			default:
 				return ""
 		}
@@ -845,25 +845,25 @@ string function GiveOrdnance_ReturnString( entity player )
 			if( shouldReplace )
 			{
 				player.GiveOffhandWeapon( "mp_titanability_slow_trap", OFFHAND_ORDNANCE, ["molotov"] )
-				return "电子烟雾弹 --> 燃烧瓶"
+				return "Electric Smoke Grenade --> Molotov"
 			}
 			player.GiveOffhandWeapon( "mp_titanability_slow_trap", OFFHAND_ORDNANCE, ["gas_trap"] )
-			return "电子烟雾弹 --> 毒气陷阱"
+			return "Electric Smoke Grenade --> Gas Trap"
 		case "mp_weapon_grenade_gravity":
 			player.GiveOffhandWeapon( "mp_weapon_grenade_gravity", OFFHAND_ORDNANCE, ["gravity_lift"] )
-			return "重力星 --> 重力电梯"
+			return "Gravity Star --> Gravity Lift"
 		case "mp_weapon_thermite_grenade":
 			//player.GetOffhandWeapon( OFFHAND_ORDNANCE ).AddMod( "thermite_grenade_dot" )
 			if( shouldReplace )
 			{
 				player.GiveOffhandWeapon( "mp_weapon_thermite_grenade", OFFHAND_ORDNANCE, ["flamewall_grenade"] )
-				return "飞火星 --> 火墙手雷"
+				return "Firestar --> Firewall Grenade"
 			}
 			player.GiveOffhandWeapon( "mp_weapon_thermite_grenade", OFFHAND_ORDNANCE, ["meteor_grenade"] )
-			return "飞火星 --> 铝热剂飞弹"
+			return "Firestar --> Thermite Missile"
 		case "mp_weapon_satchel":
 			player.GiveOffhandWeapon( "mp_weapon_satchel", OFFHAND_ORDNANCE, ["proximity_mine"] )
-			return "炸药包 --> 电弧地雷"
+			return "Satchel --> Arc Mine"
 		case "mp_weapon_frag_grenade":
 		case "mp_titanability_tether_trap":
 		case "mp_weapon_arc_trap":
@@ -872,16 +872,16 @@ string function GiveOrdnance_ReturnString( entity player )
 			else
 			{
 				player.GiveOffhandWeapon( "mp_titanability_tether_trap", OFFHAND_ORDNANCE, ["pilot_tether"] )
-				return "破片手雷 --> 铁驭拌线"
+				return "Frag Grenade --> Pilot Tripwire"
 			}
 		case "mp_weapon_grenade_emp":
 			if( shouldReplace )
 			{
 				player.GiveOffhandWeapon( "mp_weapon_arc_trap", OFFHAND_ORDNANCE, ["one_time_arc_trap"] )
-				return "电弧手雷 --> 电弧陷阱"
+				return "Arc Grenade --> Arc Trap"
 			}
 			player.GiveOffhandWeapon( "mp_weapon_grenade_emp", OFFHAND_ORDNANCE, ["impulse_grenade"] )
-			return "电弧手雷 --> 击飞手雷(可对自己使用)"
+			return "Arc Grenade --> Knockback Grenade (can be used on yourself)"
 		default:
 			return ""
 	}
@@ -906,24 +906,24 @@ string function GiveAntiTitan_ReturnString( entity player )
 			if( shouldReplace )
 			{
 				player.GiveWeapon( "mp_weapon_rocket_launcher", ["guided_missile", "modded_archer_ads_laser"] )
-				return "射手飞弹 --> 遥控飞弹(保持瞄准以遥控)"
+				return "Archer Missile --> Remote-controlled Missile (hold aim to control)"
 			}
 			player.GiveWeapon( "mp_weapon_rocket_launcher", ["no_lock_required"] )
-			return "射手飞弹 --> 火箭发射器"
+			return "Archer Missile --> Rocket Launcher"
 		case "mp_weapon_mgl":
 			if( shouldReplace )
 			{
 				player.GiveWeapon( "mp_weapon_mgl", ["tripwire_launcher"] )
-				return "磁能榴弹 --> 拌线部署器"
+				return "Mag Launcher --> Tripwire Deployer"
 			}
 			mods.append( "flesh_magnetic" )
 			player.GiveWeapon( "mp_weapon_mgl", mods )
-			return "磁能榴弹 --> 引力榴弹(吸引向任何单位)"
+			return "Mag Launcher --> Gravity Grenade (attracts any unit)"
 		case "mp_weapon_arc_launcher":
 			if( shouldReplace )
 			{
 				player.GiveWeapon( "mp_weapon_arc_launcher", ["smoke_launcher"] )
-				return "雷电炮 --> 烟雾发射器"
+				return "Thunderbolt --> Smoke Launcher"
 			}
 			mods.append( "at_unlimited_ammo" )
 			player.GiveWeapon( "mp_weapon_arc_launcher", mods )
@@ -949,7 +949,7 @@ string function GivePassiveSlot1_ReturnDescription( entity player )
 		//settingMods.append( "pas_wall_runner" ) //why mp don't have this?
 		player.SetPlayerSettingsWithMods( player.GetPlayerSettings(), settingMods )
 		//player.kv.gravity = 0.7 // set this in settings now
-		return "瞬间登机 --> 广东蟑螂\n不再能二段跳，但获得超强的攀爬能力"
+		return "Instant embark --> Guangdong Cockroach\nNo double jump, but greatly enhanced climbing ability"
 	}
 
 	return ""
@@ -960,12 +960,12 @@ string function GivePassiveSlot2_ReturnDescription( entity player )
 	if( PlayerHasPassive( player, ePassives.PAS_WALLHANG ) )
 	{
 		GivePassive( player, ePassives.PAS_CLOAKED_WALLHANG )
-		return "挂墙 --> 隐身挂墙"
+		return "Wallhang --> Cloaked Wallhang"
 	}
 	if( PlayerHasPassive( player, ePassives.PAS_AT_HUNTER ) )
 	{
 		GivePassive( player, ePassives.PAS_CLOAKED_WALLRUN )
-		return "泰坦猎人 --> 隐身跑墙"
+		return "Titan Hunter --> Cloaked Wallrun"
 	}
 
 	return ""
@@ -985,4 +985,73 @@ entity function GetPlayerAntiTitanWeapon( entity player )
 	}
 	return tempweapon
 }
+
+// PT-BR equivalents for commented-out literals:
+// 506 Segure Corpo a Corpo para trocar o tipo de equipamento; segure Usar para trocar o tipo de arma primária.
+// 507 Tipo de equipamento\nTática modificada
+// 508 Tipo de secundária\nArremessável modificado
+// 509 Tipo de secundária\nTática e arremessável modificados
+// 510 Tipo de secundária\nEquipamento básico
+// 511 Conjunto\nArremesso na recarga ou arma modificada\n(Mais munição restante melhora o arremesso)
+// 512 Conjunto\nArmas básicas
+// 513 Dicas de equipamento ao renascer desativadas\nSegure Pular para ativar.
+// 514 Dicas de equipamento ao renascer ativadas\nSegure Pular para desativar.
+// 515 Substituição de equipamento:\n
+// 516 \nSegure Corpo a Corpo para trocar tipo de equipamento\nSegure Usar para trocar de conjunto
+// 517 \nSegure Pular para fechar esta dica
+// 518 CAR --> CAR de arremesso adesivo
+// 519 R-97 --> R97 de arremesso com pavio curto
+// 520 Alternator --> Alternator de arremesso fragmentado
+// 521 Volt --> Volt de arremesso instantâneo
+// 522 Kraber-AP --> Kraber de arremesso de escudo
+// 523 Longbow DMR --> Kraber Explosiva
+// 524 D-2 Double Take --> Kraber Peacekeeper
+// 525 Devotion --> Devotion de arremesso explosivo de fase
+// 526 Spitfire --> ML Rampage
+// 527 L-Star --> L-Star de projéteis com atraso (botão direito para liberar)
+// 528 Carabina R-201 --> R201 de arremesso de foguete
+// 529 Carabina R-101 --> R101 de arremesso de foguete
+// 530 V-47 Flatline --> Flatline de arremesso de campo acelerador
+// 531 Hemlok BF-R --> Hemlok de Salva de Foguetes
+// 532 G2A5 --> G2 de arremesso de mísseis
+// 533 EPG-1 --> EPG de arremesso de minas
+// 534 Sidewinder SMR --> SMR de arremesso de minas
+// 535 Softball --> Lançador de Bombas Adesivas (botão direito para detonar)
+// 536 Escopeta Automática EVA-8 --> EVA-8 de arremesso explosivo em cadeia
+// 537 Escopeta Mastiff --> Mastiff de arremesso explosivo em cadeia
+// 538 Wingman Elite --> Wingman de arremesso de faca
+// 539 SA-3 Mozambique --> Mozambique de arremesso de Nessie
+// 540 Não substituído; possível instabilidade de rede
+// 541 Camuflagem --> Arpéu
+// 542 A-Wall --> Escudo de Arma
+// 543 Estimulante --> Bola de Demolição
+// 544 Estimulante --> Plataforma de Salto
+// 545 Arpéu --> Mochila a Jato (segure Correr e pressione Pular)
+// 546 Arpéu --> Arma de Tirolesa (use em bordas do mapa)
+// 547 Piloto Holográfico --> Sino da Morte
+// 548 Piloto Holográfico --> Mudança Holográfica
+// 549 Mudança de Fase --> Portal
+// 550 Mudança de Fase --> Retorno de Fase
+// 551 Lâmina de Pulso --> Marca da Morte
+// 552 A-Wall --> Escudo em Domo
+// 553 Camuflagem --> Arma de Tirolesa (use em bordas do mapa)
+// 540 Não substituído; possível instabilidade de rede
+// 554 Estrela Gravitacional --> Estrela Antigravitacional
+// 555 Granada de Fumaça Elétrica --> Molotov
+// 556 Granada de Fumaça Elétrica --> Armadilha de Gás
+// 557 Estrela Gravitacional --> Elevador Gravitacional
+// 558 Estrela de Fogo --> Granada de Parede de Fogo
+// 559 Estrela de Fogo --> Míssil de Termita
+// 560 Carga Explosiva --> Mina de Arco
+// 561 Granada de Fragmentação --> Fio de Armadilha de Piloto
+// 562 Granada de Arco --> Armadilha de Arco
+// 563 Granada de Arco --> Granada de Repulsão (pode usar em si mesmo)
+// 564 Míssil Archer --> Míssil Teleguiado (segure mira para controlar)
+// 565 Míssil Archer --> Lançador de Foguetes
+// 566 Mag Launcher --> Instalador de Fio de Armadilha
+// 567 Mag Launcher --> Granada Gravitacional (atrai qualquer unidade)
+// 568 Thunderbolt --> Lançador de Fumaça
+// 569 Entrada Instantânea --> Barata de Guangdong\nSem salto duplo, mas escalada muito aprimorada
+// 570 Suspensão na Parede --> Suspensão Camuflada
+// 571 Caçador de Titãs --> Corrida Camuflada na Parede
 */

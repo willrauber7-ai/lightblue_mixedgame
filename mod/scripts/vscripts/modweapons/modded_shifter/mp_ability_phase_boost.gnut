@@ -53,7 +53,7 @@ var function OnWeaponPrimaryAttack_ability_phase_boost( entity weapon, WeaponPri
     }
     else if( !(playerName in file.playerorigpostable) )
     {
-        SendHudMessage( player, "未能正常启动，已回复充能", -1,0.65,255,255,100,1,0,4,0 )
+        SendHudMessage( player, LB_MG_Translate( player, "Activation failed; charge restored", "Falha na ativação; carga restaurada" ), -1,0.65,255,255,100,1,0,4,0 )
         weapon.SetWeaponPrimaryClipCount( ammoMax )
     }
         
@@ -165,7 +165,7 @@ void function cooldownmngmnt (entity weapon,entity indicatorent) {
 					}
 					try 
 					{
-						SendHudMessage(weapon.GetWeaponOwner(),string(deco_x) + "秒内可进行相位回溯",-1,0.65,255,255,100,1,0,1,0)
+						SendHudMessage(weapon.GetWeaponOwner(),string(deco_x) + LB_MG_Translate( weapon.GetWeaponOwner(), " seconds to use Phase Recall", " segundos para usar Retorno de Fase" ),-1,0.65,255,255,100,1,0,1,0)
 					}
 					catch(ex0) 
 					{
@@ -197,7 +197,7 @@ void function cooldownmngmnt (entity weapon,entity indicatorent) {
 			{
 				weapon.SetWeaponPrimaryClipCount( weapon.GetWeaponPrimaryClipCountMax() )
 				file.playerrewindusedtable[playername] <- false
-				SendHudMessage(weapon.GetWeaponOwner(),"冲刺冷却完毕",-1,0.65,255,255,100,1,0,1,0) //player //text //x //y //r //g //b  /a  //fade-in s //lenght s //fade-out s
+				SendHudMessage(weapon.GetWeaponOwner(),LB_MG_Translate( weapon.GetWeaponOwner(), "Dash cooldown finished", "Recarga do impulso concluída" ),-1,0.65,255,255,100,1,0,1,0) //player //text //x //y //r //g //b  /a  //fade-in s //lenght s //fade-out s
 			} 
 			catch(ex2) 
 			{

@@ -122,7 +122,7 @@ void function OnGamePrematch_Threaded()
 	{
 		if( GetPlayerArray().len() < 4 )
 		{
-			file.canProgress = "人數不足，無法進行該模式"
+			file.canProgress = "[LBMG:487]"
 			thread MapandModeChange()
 		}
 	}
@@ -142,7 +142,7 @@ void function OnGameSuddenDeath()
 {
 	if( GetPlayerArray().len() < 2 )
 	{
-		file.canProgress = "人數不足，無法進行該階段"
+		file.canProgress = "[LBMG:500]"
 		thread MapandModeChange()
 	}
 }
@@ -165,7 +165,7 @@ void function MapandModeChange()
 	string modename = GetNextModeName( mode )
 
 	foreach( entity player in GetPlayerArray() )
-		SendHudMessage(player, file.canProgress + "\n下一輪模式為：" + modename + "\n下一張地圖為：" + mapname,  -1, 0.4, 255, 255, 255, 0, 0.15, 7, 1);
+		SendHudMessage(player, LB_MG_Render( player, file.canProgress + LB_MG_Translate( player, "\nNext round mode: ", "\nModo da próxima rodada: " ) + modename + LB_MG_Translate( player, "\nNext map: ", "\nPróximo mapa: " ) + mapname ) ,  -1, 0.4, 255, 255, 255, 0, 0.15, 7, 1);
 	wait 5
 	GameRules_ChangeMap( map, mode )
 
@@ -179,25 +179,25 @@ string function GetNextModeName( string mode )
 	switch( mode )
 	{
 		case "aitdm":
-			return "消耗戰"
+			return "[LBMG:501]"
 		case "cp":
-			return "强化據點"
+			return "[LBMG:491]"
 		case "ctf_comp":
-			return "競技奪旗"
+			return "[LBMG:502]"
 		case "ctf":
-			return "奪旗"
+			return "[LBMG:492]"
 		case "mfd":
-			return "獵殺標記"
+			return "[LBMG:493]"
 		case "lts":
-			return "泰坦殊死戰"
+			return "[LBMG:503]"
 		case "ttdm":
-			return "泰坦爭鬥"
+			return "[LBMG:504]"
 		case "at":
-			return "賞金追緝"
+			return "[LBMG:505]"
 		case "tdm":
-			return "采集機攻防"
+			return "[LBMG:498]"
 		default:
-			return "未知模式"
+			return "[LBMG:499]"
 	}
-	return "未知模式"
+	return "[LBMG:499]"
 }

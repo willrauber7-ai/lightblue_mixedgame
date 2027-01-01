@@ -51,11 +51,11 @@ const string ANSI_COLOR_YELLOW = "\x1b[38;5;11m"
 
 const array<string> CONNECTING_NOTIFICATIONS = 
 [
-	ANSI_COLOR_YELLOW + "村规PVP服务器，禁用了部分可能引起争议的装备" + ANSI_COLOR_END,
-	ANSI_COLOR_ORANGE + "武器禁用：" + ANSI_COLOR_END + "长弓DMR、喷火枪、G2、冷战榴弹、近战",
-	ANSI_COLOR_ORANGE + "技能禁用：" + ANSI_COLOR_END + "隐身、A盾",
-	ANSI_COLOR_ORANGE + "重火力禁用：" + ANSI_COLOR_END + "破片手雷、重力星、炸药包",
-	ANSI_COLOR_ORANGE + "强化卡禁用：" + ANSI_COLOR_END + "智慧手枪、铁驭哨兵",
+	ANSI_COLOR_YELLOW + "[LBMG:184]" + ANSI_COLOR_END,
+	ANSI_COLOR_ORANGE + "[LBMG:185]" + ANSI_COLOR_END + "[LBMG:186]",
+	ANSI_COLOR_ORANGE + "[LBMG:187]" + ANSI_COLOR_END + "[LBMG:188]",
+	ANSI_COLOR_ORANGE + "[LBMG:189]" + ANSI_COLOR_END + "[LBMG:190]",
+	ANSI_COLOR_ORANGE + "[LBMG:191]" + ANSI_COLOR_END + "[LBMG:192]",
 ]
 
 struct
@@ -100,7 +100,7 @@ void function IgnoreEquipmentsFilter( string ignoreType )
 void function OnClientConnected( entity player )
 {
 	foreach ( string message in CONNECTING_NOTIFICATIONS )
-		Chat_ServerPrivateMessage( player, message, false, false )
+		Chat_ServerPrivateMessage( player, LB_MG_Render( player, message ) , false, false )
 }
 
 void function OnPlayerRespawned( entity player )

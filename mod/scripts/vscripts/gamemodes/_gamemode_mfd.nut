@@ -554,5 +554,5 @@ void function SendModeRulesToPlayer_Threaded( entity player )
 {
 	wait 1
 	if( IsValid( player ) )
-		SendHudMessage( player, "僵尸猎杀标记:\n只有被标记者为人类玩家, 其余玩家作为僵尸配合人类尝试消灭敌方标记", -1, 0.35, 255, 200, 0, 0, 0.15, 10, 0.15 )
+		SendHudMessage( player, LB_MG_Translate( player, "Zombie Marked for Death:\nOnly marked players are human; the others are zombies helping their team's human eliminate the enemy mark.", "Zumbis: Marcado para Morrer\nApenas os marcados são humanos; os demais são zumbis que ajudam seu humano a eliminar o alvo inimigo." ), -1, 0.35, 255, 200, 0, 0, 0.15, 10, 0.15 )
 }

@@ -249,7 +249,7 @@ void function EMPActivateCheck( entity player )
         float timeLeft = float( player.s.lastEmpActivateTime ) + DRONE_EMP_COOLDOWN - Time()
         if( timeLeft > 0 )
         {
-            SendHudMessage( player, "无人机电子脉冲未冷却完毕\n需要: " + string( int( timeLeft ) ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
+            SendHudMessage( player, LB_MG_Translate( player, "Drone EMP not ready\nRequired: ", "PEM do drone ainda recarregando\nNecessário: " ) + string( int( timeLeft ) ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
             return
         }
         player.Signal( "ActivateDroneEMP" )

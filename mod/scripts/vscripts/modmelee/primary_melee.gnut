@@ -55,7 +55,7 @@ void function OnClientConnected( entity player )
 void function MeleeNotice( entity player )
 {
 	if ( PlayerCanSwitchOffMeleeWeapon( player ) )
-		TrySendHudMessageToPlayer( player, "按瞄准键 收回近战武器" )
+		TrySendHudMessageToPlayer( player, "Press Aim to retract melee weapon" )
 }
 
 void function SwitchOffMelee( entity player )
@@ -160,7 +160,7 @@ void function TrackPlayerFunnyMelee( entity player )
 
 	file.playerHasFunnyMelee[ player ] = true
 
-	TrySendHudMessageToPlayer( player, "按住瞄准键 收回近战武器(不可攻击)" )
+	TrySendHudMessageToPlayer( player, "Hold Aim to retract melee weapon (cannot attack)" )
 
 	OnThreadEnd
 	(

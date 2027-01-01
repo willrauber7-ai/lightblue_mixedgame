@@ -54,7 +54,7 @@ void function FakeDeathThink( entity player )
 		{
 			if( IsValid( player ) )
 			{
-				SendHudMessage( player, "假死已失效! ", -1, -0.3, 255, 255, 100, 255, 0, 2, 0 )
+				SendHudMessage( player, LB_MG_Translate( player, "Feign death expired! ", "Morte fingida expirada! " ), -1, -0.3, 255, 255, 100, 255, 0, 2, 0 )
 				EmitSoundOnEntityOnlyToPlayer( player, player, "holopilot_end_1P" )
 				StopSoundOnEntity( player, "holopilot_loop" )
 				RemoveEntityCallback_OnDamaged( player, OnFakeDeathPlayerDamaged )
@@ -63,7 +63,7 @@ void function FakeDeathThink( entity player )
 			}
 		}
 	)
-	SendHudMessage( player, "激活假死: \n下一次被击中所受伤害大幅减少, 并且留下一具假的尸体", -1, -0.2, 255, 255, 100, 255, 0, 6, 0 )
+	SendHudMessage( player, LB_MG_Translate( player, "Activate Feign Death:\nGreatly reduces damage from the next hit and leaves a fake corpse.", "Ativar Morte Fingida:\nReduz muito o dano do próximo impacto e deixa um cadáver falso." ), -1, -0.2, 255, 255, 100, 255, 0, 6, 0 )
 	EmitSoundOnEntityToTeam( player, "holopilot_loop", player.GetTeam() )
 	player.SetSkin( 0 ) // since npc_pilot_elite aren't changed skin
 	player.SetCamo( 0 )

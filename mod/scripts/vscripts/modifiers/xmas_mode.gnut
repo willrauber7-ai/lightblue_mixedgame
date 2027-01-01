@@ -139,7 +139,7 @@ void function OnPlayerRespawned( entity player )
 
     // funny things really showing up!
     thread DelayedTryRGBHighlight( player )
-    thread TitleFlash( player, ["聖誕快樂", "剩蛋快樂"] )
+    thread TitleFlash( player, ["Merry Christmas", "Merry Leftovermas"] )
     thread RainbowWeaponSkin( player )
     thread RainbowPlayerSkin( player )
     //thread HoloFlash_Loop( player, 0.3 ) // was 0.000001, almost WaitFrame()

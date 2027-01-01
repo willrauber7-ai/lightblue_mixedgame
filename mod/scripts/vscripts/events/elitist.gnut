@@ -70,7 +70,7 @@ table playersCounters = {}
     void function TrackPlayerSpeed_Threaded(){
         wait 2
         foreach (entity player in GetPlayerArray()){
-            //SendHudMessage( player, "移速过低的玩家将受到惩罚", -1, 0.4, 255, 255, 255, 255, 0.15, 3.0, 0.5 )
+            // EN: SendHudMessage( player, "Players moving too slowly will be penalized", -1, 0.4, 255, 255, 255, 255, 0.15, 3.0, 0.5 ) | PT-BR: SendHudMessage( player, "Jogadores lentos demais serão penalizados", -1, 0.4, 255, 255, 255, 255, 0.15, 3.0, 0.5 )
             GraceTimeOnRespawned(player) // Initializes
         }
         wait 3
@@ -97,7 +97,7 @@ table playersCounters = {}
                                 player.SetHealth(0)
                             }
                             else if(DamageSlowPlayersEnabled()){
-                                //SendHudMessage( player, "移速过低！已受到生命限制\n提高速度以恢复自身", -1, 0.5, 255, 255, 255, 255, 0, 3.0, 0.5 )
+                                // EN: SendHudMessage( player, "Too slow! Health limit applied\nIncrease speed to recover", -1, 0.5, 255, 255, 255, 255, 0.15, 3.0, 0.5 ) | PT-BR: SendHudMessage( player, "Lento demais! Vida limitada\nAumente a velocidade para recuperar", -1, 0.5, 255, 255, 255, 255, 0.15, 3.0, 0.5 )
                                 player.SetHealth( 5 ) // should set much lower to make everything oneshot it // player.GetMaxHealth()/10)
                             }
                         }
@@ -166,7 +166,7 @@ table playersCounters = {}
             for(int i=0; i<counter*20; i++){
                 message += "||"
             }
-            SendHudMessage( player, "生命值: [ " + message + " ]", -1, 0.8, 0, 255, 255 /*192, 192, 192*/, 255, 0, duration*2, 0 )
+            SendHudMessage( player, LB_MG_Translate( player, "Health: [ ", "Vida: [ " ) + message + " ]", -1, 0.8, 0, 255, 255 /*192, 192, 192*/, 255, 0, duration*2, 0 )
         }else if(TextCounterEnabled()){
 	    //Oh god my fingers hurts when writing this (how tf do I keep integer part only)
             SendHudMessage( player, ((counter*100)-((counter*100)%1))+"%", -1, 0.8, 192, 192, 192, 255, 0, duration*2, 0 )

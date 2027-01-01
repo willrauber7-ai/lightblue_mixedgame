@@ -92,7 +92,7 @@ var function OnWeaponPrimaryAttack_ability_zipline_gun( entity weapon, WeaponPri
         }
         else
         {
-            SendHudMessage( owner, "需要完全充满以使用滑索枪", -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
+            SendHudMessage( owner, LB_MG_Translate( owner, "Fully charged required for Zipline Gun", "Carga completa necessária para Arma de Tirolesa" ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
             return 1
         }
     }
@@ -117,7 +117,7 @@ void function OnProjectileCollision_ability_zipline_gun( entity projectile, vect
 	if ( CanTetherEntities( playerZipline.start, playerZipline.end ) )
 	{
 		EmitSoundOnEntityOnlyToPlayer( owner, owner, "Wpn_LaserTripMine_Land")
-		SendHudMessage(owner, "成功部署滑索", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
+		SendHudMessage(owner, LB_MG_Translate( owner, "Zipline deployed successfully", "Tirolesa instalada com sucesso" ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
 		if( !mods.contains( "infinite_duration_zipline" ) )
 			thread ZiplineGun_DestroyAfterTime( playerZipline, ZIPLINE_LIFETIME )
 	}
@@ -126,7 +126,7 @@ void function OnProjectileCollision_ability_zipline_gun( entity projectile, vect
 		#if SERVER
 		if( owner.IsPlayer() && IsValid( owner ) )
 		{
-			SendHudMessage(owner, "滑索部署失败，充能返还", -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
+			SendHudMessage(owner, LB_MG_Translate( owner, "Zipline deployment failed; charge restored", "Falha ao instalar tirolesa; carga restaurada" ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0)
 			owner.SetSuitGrapplePower( owner.GetSuitGrapplePower() + 100 )
 		}
 		#endif
@@ -218,13 +218,13 @@ void function StartZiplinePlacement( entity player, entity weapon ) // main cont
 
 				if ( results.success )
 				{
-					SendHudMessage( player, "滑索已放置", -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
+					SendHudMessage( player, LB_MG_Translate( player, "Zipline placed", "Tirolesa instalada" ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
 					player.SetSuitGrapplePower( max( 0, player.GetSuitGrapplePower() - powerRequired ) ) // clear usage
 					thread DelayedEnablePlacedZiplinePlayerWeapon( player )
 				}
 				else // canceled
 				{
-					SendHudMessage( player, "滑索放置已取消", -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
+					SendHudMessage( player, LB_MG_Translate( player, "Zipline placement cancelled", "Colocação da tirolesa cancelada" ), -1, -0.35, 255, 255, 100, 255, 0, 3, 0 )
 					DeployAndEnableWeapons( player )
 					//player.DeployWeapon()
 					//player.Server_TurnOffhandWeaponsDisabledOff()
@@ -268,13 +268,13 @@ void function StartZiplinePlacement( entity player, entity weapon ) // main cont
 		*/
 
 
-		string cancelHint = "\n(按下 瞄准 取消放置)"
+		string cancelHint = "\n(Press Aim to cancel placement)"
 		if ( PlayerActiveWeaponPressesAds( player ) ) // specific condition, disable cancelling
 			cancelHint = "" // remove cancel hint
 
 		if ( PlayerCanPlaceZipline( player, ignoredEnts, startPos, endPos ) )
 		{
-			SendHudMessage( player, "滑索位置：可用(按住开火放置)" + cancelHint, -1, -0.35, 255, 255, 100, 255, 0, 0.2, 0 )
+			SendHudMessage( player, LB_MG_Translate( player, "Zipline location: valid (hold Fire to place)", "Local de tirolesa: válido (segure Disparar para colocar)" ) + cancelHint, -1, -0.35, 255, 255, 100, 255, 0, 0.2, 0 )
 			proxyAnchorEnd.Highlight_SetParam( HIGHLIGHT_CONTEXT_NEUTRAL, 0, < 20, 20, 20 > ) // much more highlight it
 			if ( player.IsInputCommandHeld( IN_ATTACK ) ) // player wants to fire zipline
 			{
@@ -293,14 +293,14 @@ void function StartZiplinePlacement( entity player, entity weapon ) // main cont
 		}
 		else
 		{
-			string message = "滑索位置：不可用"
+			string message = "Zipline location: invalid"
 			float distance = Distance( startPos, endPos )
 			if ( distance < ZIPLINE_MIN_LENGTH )
-				message = "滑索位置：不可用(过近)"
+				message = "Zipline location: invalid (too close)"
 			else if ( distance > ziplineMaxDist )
-				message = "滑索位置：不可用(过远)"
+				message = "Zipline location: invalid (too far)"
 			if ( PlayerInAirMoveState( player ) )
-				message = "接触地面以放置滑索"
+				message = "Touch the ground to place zipline"
 
 			SendHudMessage( player, message + cancelHint, -1, -0.35, 255, 255, 100, 255, 0, 0.2, 0 )
 			proxyAnchorEnd.Highlight_SetParam( HIGHLIGHT_CONTEXT_NEUTRAL, 0, < 20, 0, 0 > ) // much more highlight it
